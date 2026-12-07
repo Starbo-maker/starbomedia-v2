@@ -52,6 +52,7 @@ const orgJsonLd = [
     sameAs: [
       'https://www.facebook.com/starbomedia',
       'https://www.linkedin.com/company/starbomedia/',
+      'https://www.youtube.com/channel/UCZeUHI4vR7ilgW3nfPYY6TA',
       'https://twitter.com/starbomedia',
     ],
     description:

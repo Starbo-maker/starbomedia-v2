@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { Facebook, Linkedin, Twitter, MapPin, Mail, Phone } from 'lucide-react';
+import { Facebook, Linkedin, Twitter, Youtube, MapPin, Mail, Phone } from 'lucide-react';
 import styles from './Footer.module.css';
 
 const Footer = () => {
@@ -82,6 +82,9 @@ const Footer = () => {
                     </a>
                     <a href="https://www.linkedin.com/company/starbomedia/" target="_blank" rel="noopener noreferrer" className={styles.socialLink} aria-label="LinkedIn">
                         <Linkedin size={18} />
+                    </a>
+                    <a href="https://www.youtube.com/channel/UCZeUHI4vR7ilgW3nfPYY6TA" target="_blank" rel="noopener noreferrer" className={styles.socialLink} aria-label="YouTube">
+                        <Youtube size={18} />
                     </a>
                     <a href="https://twitter.com/starbomedia" target="_blank" rel="noopener noreferrer" className={styles.socialLink} aria-label="Twitter">
                         <Twitter size={18} />
