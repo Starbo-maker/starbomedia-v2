@@ -1,0 +1,357 @@
+<article class="ucp-article" itemscope="" itemtype="https://schema.org/Article">
+
+
+  <nav aria-label="Obsah článku">
+<h2>Obsah článku</h2>
+<ol>
+<li><a href="#co-je-nano-banana-3">Čo je Nano Banana 3</a></li>
+<li><a href="#co-je-nove-v-nano-banana-3">Čo je nové v Nano Banana 3</a></li>
+<li><a href="#nano-banana-3-vs-nano-banana-2-a-nano-banana-pro">Nano Banana 3 vs. Nano Banana 2 a Nano Banana Pro</a></li>
+<li><a href="#kde-nano-banana-3-najdete-a-kolko-stoji">Kde Nano Banana 3 nájdete a koľko stojí</a></li>
+<li><a href="#ako-nano-banana-3-vyuzit-v-marketingu-a-e-commerce">Ako Nano Banana 3 využiť v marketingu a e-commerce</a></li>
+<li><a href="#co-sme-sa-naucili-na-predchodcoch-a-co-budeme-na-nano-banana">Čo sme sa naučili na predchodcoch a čo budeme na Nano Banana 3 testovať</a></li>
+<li><a href="#oznacovanie-synthid-c2pa-a-ai-act">Označovanie: SynthID, C2PA a AI Act</a></li>
+<li><a href="#co-zatial-nevieme">Čo zatiaľ nevieme</a></li>
+<li><a href="#faq">Často kladené otázky</a></li>
+<li><a href="#zaver">Záver</a></li>
+</ol>
+</nav>
+
+  <div itemprop="articleBody">
+<p>Google 8. decembra 2026 vydal Nano Banana 3, tretiu generáciu svojho obrazového modelu. Predchádzajúce verzie priniesli hlavne vyššiu kvalitu, rozlíšenie a čitateľnejší text v obraze. Trojka mení spôsob práce: obrázok už nemusíte pri každej zmene generovať nanovo, ale upravujete jednotlivé objekty, vrstvy a texty. Pre marketérov a e-shopy je to podstatnejšia zmena, než by naznačovalo číslo verzie.</p>
+<p>My v Starbomedia používame modely Nano Banana denne na bannery, produktové scény a obrázky k článkom. V lete sme ich porovnali s konkurenciou v teste so 102 obrázkami. Nano Banana 3 sme k dátumu vydania tohto článku sami ešte netestovali. V texte teda dôsledne oddeľujeme, čo Google oznámil, čo potvrdzujú dokumentácia a cenník a čo si budeme musieť overiť v praxi.</p>
+<h2 id="tl-dr">TL;DR</h2>
+<ul>
+<li><strong>Nano Banana 3</strong> je nový obrazový model od Google, vydaný 8. 12. 2026. Je dostupný v aplikácii Gemini, v Google Search, v Google Flow a cez Gemini API.</li>
+<li><strong>Hlavná novinka je úprava po častiach:</strong> výber jedného objektu ťuknutím alebo promptom, rozdelenie obrázka na vrstvy, priehľadné pozadie, prefarbenie podľa HEX kódu a pri API aj SVG s editovateľným textom.</li>
+<li><strong>V aplikácii Gemini</strong> ho majú všetci používatelia od 18 rokov. Z jedného promptu vytvoríte až 4 obrázky naraz, s predplatným Google AI Pro alebo Ultra až 10.</li>
+<li><strong>Cez API</strong> je len v platenej úrovni. Obrázok v rozlíšení 1K stojí 0,0336 $, v 2K 0,0504 $, v 4K 0,113 $ a v 8K 0,3402 $ (cenník k 9. 12. 2026). Je to rovnaká cena ako pri Nano Banana 2.1.</li>
+<li><strong>Pre e-shopy</strong> sú podľa nás najzaujímavejšie výrezy produktov, lokalizácia bannerov a série vizuálov v jednom štýle. Pri obrázkoch do Merchant Center nemažte metadáta o AI pôvode.</li>
+<li><strong>Každý obrázok nesie SynthID a C2PA.</strong> Viditeľné označenie podľa AI Act tým ale nemáte vybavené, ak ide o deepfake.</li>
+</ul>
+<h2 id="co-je-nano-banana-3">Čo je Nano Banana 3</h2>
+<p>Nano Banana 3 je model na generovanie a úpravu obrázkov od Google DeepMind. Funguje v aplikácii Gemini a v ďalších produktoch Google, vývojári ho volajú cez Gemini API pod označením <code>gemini-nano-banana-3</code>. Google ho v <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" title="oznámení z 8. decembra" target="_blank" rel="noopener noreferrer">oznámení z 8. decembra</a> opisuje ako svoj „najlepší a najpresnejší obrazový model“. Berte to ako tvrdenie výrobcu, nezávislé porovnania zatiaľ neexistujú.</p>
+<p>Podľa Google model reaguje na najčastejšie požiadavky používateľov za posledný rok: jemnejšie ovládanie, priehľadné pozadie, spoľahlivú konzistenciu postáv a úpravy, ktoré vydržia viac kôl. Prakticky to znamená posun od „vygeneruj mi obrázok“ k „uprav mi v tomto obrázku tento jeden prvok“.</p>
+<h3 id="rodina-modelov-nano-banana-od-prvej-verzie-po-nano-banana-3">Rodina modelov Nano Banana: od prvej verzie po Nano Banana 3</h3>
+<p>Nano Banana je označenie, pod ktorým Google vydáva svoje obrazové modely. Stručná história:</p>
+<ul>
+<li><strong>august 2025</strong> – pôvodný Nano Banana, prvý model zo série,</li>
+<li><strong>november 2025</strong> – Nano Banana Pro, postavený na modeli Gemini 3,</li>
+<li><strong>február 2026</strong> – Nano Banana 2, ktorý sa stal bežne dostupným modelom v aplikácii Gemini,</li>
+<li><strong>8. december 2026</strong> – Nano Banana 3.</li>
+</ul>
+<p>Medzi dvojkou a trojkou vyšla v októbri 2026 ešte verzia Nano Banana 2.1, aktualizácia dvojky. Podľa <a href="https://ai.google.dev/gemini-api/docs/changelog" title="poznámok k vydaniam Gemini API" target="_blank" rel="noopener noreferrer">poznámok k vydaniam Gemini API</a> mal Nano Banana 2 aj technický názov Gemini 3.1 Flash Image. Verzie 2.1 a 3 už Google označuje len menom Nano Banana.</p>
+<h2 id="co-je-nove-v-nano-banana-3">Čo je nové v Nano Banana 3</h2>
+<p>Novinky sa dajú rozdeliť na dve skupiny: funkcie, ktoré predchádzajúce verzie nemali vôbec, a vylepšenia toho, čo už existovalo. Všetko nižšie vychádza z <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" title="oznámenia Google" target="_blank" rel="noopener noreferrer">oznámenia Google</a> a z <a href="https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3" title="technickej dokumentácie v Google Cloud" target="_blank" rel="noopener noreferrer">technickej dokumentácie v Google Cloud</a>. Google upozorňuje, že dostupnosť konkrétnych funkcií sa líši podľa produktu.</p>
+<h3 id="uprava-jedneho-objektu-bez-zasahu-do-zvysku-sceny">Úprava jedného objektu bez zásahu do zvyšku scény</h3>
+<p>Nano Banana 3 rozpozná v obrázku jednotlivé objekty a vie určiť ich presné hranice. Objekt vyberiete ťuknutím, náčrtom alebo popisom v prompte a upravíte len ten. Zvyšok scény má podľa Google zostať úplne nedotknutý.</p>
+<p>Pre nás je to najdôležitejšia novinka. Pri predchodcoch sme každú drobnú opravu riešili celým novým pokusom alebo „edit passom“ nad celým obrázkom. Model pri ňom niekedy zmenil aj to, čo zmeniť nemal.</p>
+<h3 id="rozdelenie-obrazka-na-vrstvy">Rozdelenie obrázka na vrstvy</h3>
+<p>Plochý obrázok môžete promptom rozložiť na samostatné vrstvy: pozadie, objekty a text. Model doplní, čo bolo za jednotlivými prvkami skryté. Potom môžete posunúť produkt alebo vymeniť nadpis bez toho, aby sa rozbilo pozadie. Google Cloud v <a href="https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3" title="oznámení pre firmy" target="_blank" rel="noopener noreferrer">oznámení pre firmy</a> uvádza vrstvy pozadia, grafiky, obrázka a textu, ktoré sa dajú znova použiť v ďalších kampaniach.</p>
+<h3 id="priehladne-pozadie-a-vyrezy">Priehľadné pozadie a výrezy</h3>
+<p>Podľa <a href="https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/" title="Ars Technica" target="_blank" rel="noopener noreferrer">Ars Technica</a> vedeli doterajšie obrazové modely Google vytvárať obrázky len s pozadím. Trojka vie vrátiť PNG s priehľadným pozadím. Hodí sa na nálepky, ikony, logá a výrezy produktov. Vie tiež vystrihnúť objekt z existujúcej fotky.</p>
+<h3 id="farby-podla-hex-kodu-a-pismo-podla-nazvu">Farby podľa HEX kódu a písmo podľa názvu</h3>
+<p>Objekt môžete prefarbiť presným HEX kódom a text prepísať do iného písma tak, že písmo pomenujete. Pre značky s pevnou paletou je to praktickejšie než opisovať farbu slovami.</p>
+<h3 id="svg-s-editovatelnym-textom">SVG s editovateľným textom</h3>
+<p>V API a v Google Flow si môžete vyžiadať výstup vo formáte SVG. Dostanete vrstvený vektorový súbor, v ktorom je text živý: prepíšete ho, zmeníte štýl alebo posuniete priamo v súbore. Google k tomu uvádza aj efekty, ktoré reagujú na scénu, napríklad tiene, štítky na zakrivených povrchoch a odrazy.</p>
+<h3 id="co-sa-zlepsilo-oproti-predchodcom">Čo sa zlepšilo oproti predchodcom</h3>
+<ul>
+<li><strong>Konzistencia pri viacerých kolách úprav</strong> – model má lepšie sledovať postupné pokyny a nemeniť zvyšok kompozície.</li>
+<li><strong>Konzistencia postáv a produktov</strong> – tá istá postava alebo produkt má zostať rozpoznateľný naprieč scénami.</li>
+<li><strong>Text a lokalizácia</strong> – čitateľnejší text v obraze a preklad textu priamo v existujúcom vizuáli.</li>
+<li><strong>Kvalita a rozlíšenie</strong> – natívne výstupy v 1K a 2K, zväčšenie (upscaling) na 4K a 8K.</li>
+<li><strong>Štýl značky</strong> – jednotný vzhľad série podľa viacerých referenčných obrázkov.</li>
+<li><strong>Znalosti sveta</strong> – model sa opiera o znalosti Gemini a o webové vyhľadávanie, takže má presnejšie zobrazovať konkrétne reálne veci.</li>
+</ul>
+<p>Pri plánovaní práce sa hodia tri čísla z dokumentácie Google Cloud. Do jedného promptu môžete vložiť až 14 obrázkov. Vlastné rozmery idú približne od 512 × 512 do 2048 × 2048 px a pomer strán od 1:8 po 8:1.</p>
+<figure>
+<img src="/blog/nano-banana-3/novinky-nano-banana-3.webp" alt="Prehľad šiestich nových funkcií Nano Banana 3: výber objektu, vrstvy, priehľadné pozadie, HEX farby a písmo, SVG s editovateľným textom, upscaling do 8K" loading="lazy" width="1200" height="675">
+<figcaption>Nové funkcie Nano Banana 3 podľa Google (8. 12. 2026).</figcaption>
+</figure>
+<h2 id="nano-banana-3-vs-nano-banana-2-a-nano-banana-pro">Nano Banana 3 vs. Nano Banana 2 a Nano Banana Pro</h2>
+<p>Priame porovnanie výstupov zatiaľ nemáme a nezávislé testy deň po vydaní nie sú. Porovnať sa však dá, čo jednotlivé generácie podľa Google vedia.</p>
+<table>
+<thead><tr><th></th><th>Nano Banana 2</th><th>Nano Banana Pro</th><th>Nano Banana 3</th></tr></thead>
+<tbody>
+<tr><td>Vydanie</td><td>február 2026</td><td>november 2025</td><td>8. 12. 2026</td></tr>
+<tr><td>Výstup</td><td>plochý obrázok</td><td>plochý obrázok</td><td>obrázok, vrstvy, PNG s priehľadnosťou, SVG (API, Flow)</td></tr>
+<tr><td>Priehľadné pozadie</td><td>nie</td><td>nie</td><td>áno</td></tr>
+<tr><td>Rozdelenie na vrstvy</td><td>nie</td><td>nie</td><td>áno</td></tr>
+<tr><td>Izolácia objektu ťuknutím, náčrtom alebo promptom</td><td>–</td><td>–</td><td>áno (Google ju uvádza ako novinku)</td></tr>
+<tr><td>Prefarbenie podľa HEX, písmo podľa názvu</td><td>–</td><td>–</td><td>áno (novinka)</td></tr>
+<tr><td>Rozlíšenie</td><td>–</td><td>–</td><td>natívne 1K a 2K, upscaling do 4K a 8K</td></tr>
+<tr><td>Ako ho používame v Starbomedia</td><td>základná voľba na väčšinu vizuálov</td><td>hero obrázky k článkom</td><td>zatiaľ netestované</td></tr>
+</tbody>
+</table>
+<p>Pri Nano Banana 2 a Pro vychádzame z <a href="https://starbomedia.sk/nano-banana-2-velky-test-ai-generatorov-obrazkov" title="nášho testu generátorov">nášho testu generátorov</a> a z <a href="https://starbomedia.sk/nano-banana-pro-vs-gpt-image-2" title="porovnania Nano Banana Pro s GPT Image 2">porovnania Nano Banana Pro s GPT Image 2</a>. Rozdiel, ktorý pocítite v práci, sa týka toho, čo sa deje po vygenerovaní. Dvojka a Pro vracali hotový plochý obrázok. Trojka vracia obrázok, ktorý sa dá rozobrať na časti.</p>
+<h2 id="kde-nano-banana-3-najdete-a-kolko-stoji">Kde Nano Banana 3 nájdete a koľko stojí</h2>
+<p>Google model zavádza globálne od 8. decembra. Zavádzanie je postupné a v niektorých účtoch na Slovensku sa môže objaviť s oneskorením. Samostatné potvrdenie dostupnosti pre Slovensko či EÚ sme v oficiálnych zdrojoch nenašli. Kde ho podľa Google nájdete:</p>
+<ul>
+<li><strong>pre všetkých:</strong> aplikácia Gemini, Google Search, Gemini Notebook,</li>
+<li><strong>s predplatným Google AI Pro alebo Ultra:</strong> navyše Google Pics a Google Docs, Slides a Drive,</li>
+<li><strong>pre kreatívcov:</strong> Google Flow a nástroje partnerov ako Adobe, Figma Weave či Comfy,</li>
+<li><strong>pre vývojárov:</strong> Google AI Studio, Google Antigravity a Gemini API (len platená úroveň),</li>
+<li><strong>pre firmy:</strong> Gemini for business cez API, vybrané balíky Google Workspace a Google Ads.</li>
+</ul>
+<h3 id="gemini-nano-banana-3-v-aplikacii-gemini">Gemini Nano Banana 3 v aplikácii Gemini</h3>
+<p>Väčšina ľudí sa k modelu dostane cez aplikáciu Gemini. Google ju k vydaniu podľa <a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/" title="blogu o aplikácii Gemini" target="_blank" rel="noopener noreferrer">blogu o aplikácii Gemini</a> prerobil:</p>
+<ul>
+<li><strong>galéria šablón a štýlov</strong>, z ktorých môžete začať bez písania dlhého promptu,</li>
+<li><strong>vlastné štýly</strong> – nahráte niekoľko referenčných obrázkov alebo uložíte obľúbené farby a písma, štýl pomenujete a potom ho vyvoláte cez @zmienku, napríklad @mojaznacka; štýl môžete aj zdieľať,</li>
+<li><strong>nový editor</strong>, ktorý v obrázku rozpozná jednotlivé objekty, takže môžete označiť a upraviť konkrétny prvok,</li>
+<li><strong>priehľadné pozadie</strong> priamo pri generovaní,</li>
+<li><strong>viac variantov naraz</strong> – až 4 obrázky z jedného promptu, s predplatným Pro alebo Ultra až 10.</li>
+</ul>
+<p>Vlastné štýly sú pre malé firmy zaujímavé. Kto nemá dizajnéra, môže si štýl značky uložiť raz a používať ho na príspevky, letáky či prezentácie.</p>
+<h3 id="je-nano-banana-3-zadarmo">Je Nano Banana 3 zadarmo?</h3>
+<p>V aplikácii Gemini áno, s limitmi. Google uvádza, že prístup majú všetci používatelia od 18 rokov a limity sa líšia podľa predplatného. Presné denné limity Google k vydaniu nezverejnil.</p>
+<p>Cez API zadarmo nie je. Bezplatná úroveň Gemini API je pri Nano Banana 3 v <a href="https://ai.google.dev/gemini-api/docs/pricing" title="cenníku" target="_blank" rel="noopener noreferrer">cenníku</a> uvedená ako nedostupná. V Google AI Studio ho vyskúšate s plateným API kľúčom alebo s predplatným Google AI Pro či Ultra.</p>
+<h3 id="cena-nano-banana-3-cez-gemini-api">Cena Nano Banana 3 cez Gemini API</h3>
+<p>Podľa <a href="https://ai.google.dev/gemini-api/docs/pricing" title="cenníka Gemini API" target="_blank" rel="noopener noreferrer">cenníka Gemini API</a> k 9. 12. 2026 sa výstupné obrázky účtujú 30 $ za milión tokenov. Vstup stojí 1,50 $ za milión tokenov a text spolu s „premýšľaním“ modelu 7,50 $ za milión. Na jeden obrázok to vychádza takto:</p>
+<table>
+<thead><tr><th>Rozlíšenie</th><th>Štandard</th><th>Batch (hromadne, asynchrónne)</th></tr></thead>
+<tbody>
+<tr><td>1K</td><td style="text-align:right">0,0336 $</td><td style="text-align:right">0,0168 $</td></tr>
+<tr><td>2K</td><td style="text-align:right">0,0504 $</td><td style="text-align:right">0,0252 $</td></tr>
+<tr><td>4K</td><td style="text-align:right">0,113 $</td><td style="text-align:right">0,0567 $</td></tr>
+<tr><td>8K</td><td style="text-align:right">0,3402 $</td><td style="text-align:right">0,1701 $</td></tr>
+</tbody>
+</table>
+<p>Ide o rovnakú cenu ako pri Nano Banana 2.1, čo potvrdzuje aj <a href="https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3" title="Google Cloud" target="_blank" rel="noopener noreferrer">Google Cloud</a>. Pre predstavu: 100 bannerov v 2K vás vyjde na 5,04 $ za výstupné obrázky, k tomu sa pripočítajú vstupné tokeny a tokeny premýšľania. Pri vrstvách treba počítať s tým, že každá vrstva sa podľa dokumentácie Google Cloud účtuje ako samostatný obrázok. Štyri vrstvy v 2K teda stoja ako štyri obrázky.</p>
+<h3 id="nano-banana-3-v-google-ads">Nano Banana 3 v Google Ads</h3>
+<p>Google v oznámení uvádza Google Ads medzi miestami, kde je Nano Banana 3 pre firmy dostupný. Podrobnosti (ktoré nástroje, odkedy a v ktorých krajinách) zatiaľ nezverejnil. V Google Ads dnes generuje obrázky Asset Studio a to podľa <a href="https://support.google.com/google-ads/answer/16456563?hl=en" title="pomocníka Google Ads" target="_blank" rel="noopener noreferrer">pomocníka Google Ads</a> beží na Nano Banana Pro. <a href="https://business.google.com/us/accelerate/resources/articles/step-by-step-guide-to-new-ai-features-in-asset-studio/" title="Sprievodca Google k Asset Studio" target="_blank" rel="noopener noreferrer">Sprievodca Google k Asset Studio</a> uvádza osem jazykov a slovenčina medzi nimi nie je.</p>
+<p>Prechod Asset Studio na trojku je logický ďalší krok, no kým ho Google nepotvrdí, nepočítajte s ním. Ak dnes robíte kreatívy pre slovenské kampane, najjednoduchšia cesta k Nano Banana 3 vedie cez aplikáciu Gemini alebo cez API.</p>
+<h2 id="ako-nano-banana-3-vyuzit-v-marketingu-a-e-commerce">Ako Nano Banana 3 využiť v marketingu a e-commerce</h2>
+<p>Nasledujúce scenáre vychádzajú z funkcií, ktoré Google opisuje, a z toho, na čo dnes používame predchodcov. Nejde o overené výsledky. Sú to miesta, kde podľa nás nové funkcie ušetria najviac práce.</p>
+<h3 id="vyrezy-produktov-pre-katalog-a-reklamy">Výrezy produktov pre katalóg a reklamy</h3>
+<p>Priehľadné pozadie a vystrihnutie objektu z existujúcej fotky šetria čas pri katalógových fotkách, bannerových kompozíciách a vizuáloch na sociálne siete. Google Cloud v oznámení pre firmy cituje Shopify: natívna priehľadnosť má obchodníkom uľahčiť použitie obrázkov v e-shope aj v marketingu.</p>
+<p>Pri obrázkoch do Merchant Center platia dve pravidlá z <a href="https://support.google.com/merchants/answer/6324350?hl=en" title="pomocníka Merchant Center" target="_blank" rel="noopener noreferrer">pomocníka Merchant Center</a>:</p>
+<ul>
+<li><strong>hlavný obrázok produktu nesmie obsahovať propagačné prvky</strong> – texty, výzvy na kúpu, zľavy ani dodatočne pridané logá; takýto obrázok Google zamietne,</li>
+<li><strong>obrázky vytvorené generatívnou AI musia niesť metadáta, ktoré to označujú</strong> (napríklad IPTC DigitalSourceType) a tieto metadáta nesmiete odstrániť.</li>
+</ul>
+<p>Druhé pravidlo sa v praxi ľahko poruší nechtiac. Niektoré nástroje na kompresiu a konverziu do WebP metadáta predvolene nekopírujú. Napríklad cwebp ich bez prepínača <code>-metadata</code> do výsledného súboru neprenesie. Ak teda AI obrázky hromadne zmenšujete pred nahraním do feedu, skontrolujte, či metadáta po úprave zostávajú. Viac o obrázkoch vo feede píšeme v článku o <a href="https://starbomedia.sk/optimalizacia-google-merchant-center-a-shopping-feedu-2026" title="optimalizácii Merchant Center a Shopping feedu">optimalizácii Merchant Center a Shopping feedu</a>.</p>
+<h3 id="lokalizacia-bannerov-do-viacerych-krajin">Lokalizácia bannerov do viacerých krajín</h3>
+<p>Pre e-shopy, ktoré predávajú v CEE, je lokalizácia vizuálov zdĺhavá práca. Rovnaký banner potrebujú v slovenčine, češtine, maďarčine či rumunčine. Nano Banana 3 podľa Google vie preložiť text priamo v existujúcom vizuáli. SVG výstup s editovateľným textom zase umožňuje prepísať nadpis bez ďalšieho volania modelu.</p>
+<p>Pri predchodcoch sme lokalizáciu riešili mimo AI: text v hotovej grafike sme menili skriptom, aby ikony, farby a rozostupy zostali vo všetkých jazykoch rovnaké. SVG so živým textom vedie k rovnakému výsledku. Do kampaní ho však nasadíme až po tom, čo si overíme, ako model zvláda slovenskú, maďarskú a rumunskú diakritiku. Google zatiaľ nezverejnil zoznam podporovaných jazykov pre text v obraze.</p>
+<h3 id="serie-kreativ-v-jednom-style">Série kreatív v jednom štýle</h3>
+<p>Vlastné štýly v aplikácii Gemini a referenčné obrázky v API riešia problém, ktorý pozná každý, kto robí kreatívy pre Meta Ads: potrebujete veľa rôznych reklám, ktoré pritom vyzerajú ako jedna značka. Ak chcete testovať viac konceptov, nový model vám pomôže vytvoriť ich viac v jednotnom vizuálnom štýle. Ako pracovať s rozmanitosťou kreatív v Meta, rozoberáme v článku o <a href="https://starbomedia.sk/optimalizacia-meta-ads-kampani-2026" title="optimalizácii Meta Ads kampaní">optimalizácii Meta Ads kampaní</a>.</p>
+<p>Konzistencia produktov a postáv sa hodí aj pri sériách typu „ten istý produkt v rôznych situáciách“. Pri predchodcoch sme museli kontrolovať najmä drobné detaily produktu, napríklad text na etikete.</p>
+<h3 id="rychle-opravy-bez-pregenerovania">Rýchle opravy bez pregenerovania</h3>
+<p>Výber objektu a úprava len tej časti obrázka sa najviac prejaví pri drobných opravách. Typický príklad z našej praxe: model do pozadia dokreslí výrobok so značkou, ktorú v reklame mať nechcete, alebo knihu s nezmyselným titulom. Doteraz sme to opravovali úpravou celého obrázka a dúfali, že sa nič iné nezmení. S výberom objektu by mala stačiť oprava jedného prvku.</p>
+<h2 id="co-sme-sa-naucili-na-predchodcoch-a-co-budeme-na-nano-banana">Čo sme sa naučili na predchodcoch a čo budeme na Nano Banana 3 testovať</h2>
+<p>V júli 2026 sme porovnali štyri obrazové modely v teste so 102 obrázkami a 20 typmi zadaní. Nano Banana 2 získal priemerné hodnotenie 4,88 z 5, pred GPT Image 2 (4,40), Seedream 5.0 Pro (4,32) a Grok Image (4,11). Odvtedy je pre nás základnou voľbou na väčšinu vizuálov. Celý test nájdete v článku <a href="https://starbomedia.sk/nano-banana-2-velky-test-ai-generatorov-obrazkov" title="Nano Banana 2 vs. GPT Image 2, Seedream 5.0 a Grok">Nano Banana 2 vs. GPT Image 2, Seedream 5.0 a Grok</a>.</p>
+<p>Z produkcie máme aj zoznam slabín, na ktoré pri každom obrázku dávame pozor:</p>
+<ul>
+<li><strong>Vymyslené značky a pseudo-texty v pozadí.</strong> Nano Banana Pro nám do scén dokresľoval výrobky známych značiek alebo knihy s nezmyselnými názvami.</li>
+<li><strong>Zákaz v prompte sa objavil ako text.</strong> Pokyn typu „NO logos“ model vypísal ako nápis „NO“ priamo na výrobok. Odvtedy píšeme pokyny pozitívne, napríklad „plain blank surface“.</li>
+<li><strong>Počty a polohy objektov.</strong> Úprava existujúceho obrázka nezmenila počet objektov, ani keď sme o to žiadali. V infografike model opakovane umiestnil objekty do nesprávnych výšok, hoci prompt bol presný.</li>
+<li><strong>Dátové grafiky.</strong> Model si hodnoty prispôsobí tak, aby grafika „vyzerala rozumne“. Grafy s presnými číslami kreslíme skriptom, nie cez AI.</li>
+<li><strong>Drobný text na produkte.</strong> Pri úpravách produktových fotiek model často pokazí malé písmo na etikete.</li>
+</ul>
+<p>Google pri trojke opisuje funkcie, ktoré by mohli pomôcť pri viacerých z nich: úpravu jedného objektu, vrstvy, lepšiu konzistenciu produktov a čitateľnejší text. Či naozaj pomôžu, si overíme na sade zadaní z júlového testu. Zaujímajú nás hlavne tri veci:</p>
+<ol>
+<li>Opraví výber objektu vymyslenú značku v pozadí bez zmeny zvyšku obrázka?</li>
+<li>Zvládne text v SVG a v rastri slovenskú diakritiku tak spoľahlivo ako Nano Banana 2?</li>
+<li>Udrží etiketu produktu čitateľnú aj po troch a viac kolách úprav?</li>
+</ol>
+<p>Na dátové grafiky AI nepoužijeme ani pri trojke. Pri číslach je deterministický skript stále bezpečnejší než akýkoľvek obrazový model.</p>
+<figure>
+<img src="/blog/nano-banana-3/kontrola-ai-obrazka-pred-kampanou.webp" alt="Päť bodov kontroly AI obrázka pred použitím v reklame: značky v pozadí, text na produkte, diakritika, čísla v grafike, metadáta o AI pôvode" loading="lazy" width="1080" height="1080">
+<figcaption>Čo kontrolujeme na každom AI obrázku pred použitím v kampani.</figcaption>
+</figure>
+<h2 id="oznacovanie-synthid-c2pa-a-ai-act">Označovanie: SynthID, C2PA a AI Act</h2>
+<p>Každý obrázok, ktorý Nano Banana 3 vytvorí alebo upraví, nesie podľa Google neviditeľný vodoznak SynthID a metadáta C2PA Content Credentials. Z nich sa dá zistiť pôvod obrázka a história úprav. Pôvod overíte v aplikácii Gemini, v Google Search, v Gemini v Chrome alebo cez SynthID Detector.</p>
+<p>Pre inzerentov je dôležité, čo tieto označenia nevyriešia. Podľa usmernení Európskej komisie k článku 50 AI Act (bod 117) strojovo čitateľné označenie od výrobcu nástroja nenahrádza viditeľný štítok. Ak z Nano Banana 3 vznikne deepfake, napríklad realistický AI človek alebo scéna, ktorá pôsobí ako skutočná, povinnosť viditeľne ho označiť nesiete vy ako ten, kto ho zverejňuje. Nie každý AI obrázok je deepfake. Kedy označovať a kedy nie, podrobne rozoberáme v článku <a href="https://starbomedia.sk/ai-act-oznacovanie-ai-obsahu-v-reklame" title="Označovanie AI obsahu podľa AI Act">Označovanie AI obsahu podľa AI Act</a>.</p>
+<p>Praktické odporúčanie: metadáta z AI obrázkov nemažte. Pomáhajú platformám rozpoznať AI obsah a v Merchant Center sú pri AI obrázkoch produktov povinné.</p>
+<h2 id="co-zatial-nevieme">Čo zatiaľ nevieme</h2>
+<p>Deň po vydaní ostáva otvorených niekoľko otázok, na ktoré oficiálne zdroje neodpovedajú:</p>
+<ul>
+<li><strong>Presné limity v bezplatnej aplikácii Gemini</strong> – Google uvádza len to, že sa líšia podľa predplatného.</li>
+<li><strong>Podporované jazyky textu v obraze</strong> – zoznam Google pri vydaní nezverejnil a slovenčinu, češtinu a maďarčinu treba overiť.</li>
+<li><strong>Nasadenie v Google Ads</strong> – Google ho spomína, ale bez detailov o Asset Studio a o trhoch.</li>
+<li><strong>Výkon v nezávislých testoch</strong> – porovnania s GPT Image a ďalšími modelmi zatiaľ pochádzajú len od Google a jeho partnerov.</li>
+</ul>
+<p>Článok aktualizujeme, keď Google doplní informácie a keď dokončíme vlastný test.</p>
+<section id="faq">
+<h2>Často kladené otázky</h2>
+<details>
+<summary>Čo je Nano Banana 3?</summary>
+<p>Nano Banana 3 je obrazový model od Google na generovanie a úpravu obrázkov, vydaný 8. decembra 2026. Oproti predchodcom vie upravovať jednotlivé objekty, rozdeliť obrázok na vrstvy, vytvárať priehľadné pozadie a v API aj SVG s editovateľným textom.</p>
+</details>
+<details>
+<summary>Kto vyvíja Google Nano Banana a kde ho vyskúšam?</summary>
+<p>Modely Nano Banana vyvíja Google DeepMind. Nano Banana 3 vyskúšate v aplikácii Gemini, v Google Search a v Gemini Notebook, s predplatným Google AI Pro alebo Ultra aj v Google Docs, Slides a Drive. Vývojári ho nájdu v Google AI Studio a v Gemini API.</p>
+</details>
+<details>
+<summary>Je Nano Banana 3 zadarmo?</summary>
+<p>V aplikácii Gemini áno, pre používateľov od 18 rokov a s limitmi podľa predplatného. Z jedného promptu vytvoríte až 4 obrázky, s Google AI Pro alebo Ultra až 10. Cez Gemini API je model len v platenej úrovni.</p>
+</details>
+<details>
+<summary>Koľko stojí Nano Banana 3 cez API?</summary>
+<p>Podľa cenníka Gemini API k 9. 12. 2026 stojí obrázok v 1K 0,0336 $, v 2K 0,0504 $, v 4K 0,113 $ a v 8K 0,3402 $. Pri dávkovom spracovaní (Batch) je cena polovičná. K tomu sa pripočítajú vstupné tokeny a tokeny premýšľania.</p>
+</details>
+<details>
+<summary>Aký je rozdiel medzi Nano Banana 3 a Nano Banana 2?</summary>
+<p>Nano Banana 2 vracia hotový plochý obrázok, každú zmenu riešite novým generovaním alebo úpravou celého obrázka. Nano Banana 3 rozpozná jednotlivé objekty, vie obrázok rozdeliť na vrstvy, pracuje s priehľadným pozadím a natívne generuje v 1K a 2K s možnosťou zväčšenia až na 8K.</p>
+</details>
+<details>
+<summary>Môžem obrázky z Nano Banana 3 použiť v reklame?</summary>
+<p>Áno, ale skontrolujte pravidlá platformy a AI Act. Hlavný obrázok produktu v Merchant Center nesmie obsahovať propagačné prvky a AI obrázky tam musia niesť metadáta o AI pôvode. Ak ide o deepfake, musíte ho podľa AI Act viditeľne označiť.</p>
+</details>
+<details>
+<summary>Funguje Nano Banana 3 v slovenčine?</summary>
+<p>Google pri vydaní nezverejnil, v ktorých jazykoch Nano Banana 3 spoľahlivo píše text priamo do obrázka. Slovenskú diakritiku v obraze pred použitím v kampani skontrolujte. Nano Banana 2 ju v našom teste zvládal správne.</p>
+</details>
+</section>
+<h2 id="zaver">Záver</h2>
+<p>Nano Banana 3 nie je len kvalitnejší generátor. Mení spôsob práce s obrázkom: namiesto opakovaného generovania upravujete konkrétne objekty, vrstvy a texty. Pre e-shopy a marketérov to môže ušetriť najviac času pri výrezoch produktov, lokalizácii a sériách kreatív. Zatiaľ však poznáme len oznámenie Google a dokumentáciu.</p>
+<p>Kým nedokončíme vlastný test, odporúčame model skúšať na interných vizuáloch a do kampaní nasadzovať postupne, s rovnakou kontrolou ako pri predchodcoch: značky v pozadí, text na produkte, diakritika a čísla. Ak chcete pomôcť s AI kreatívami pre Google Ads alebo Meta Ads, <a href="https://starbomedia.sk/kontakt" title="ozvite sa nám">ozvite sa nám</a>.</p>
+
+  </div>
+</article>
+
+<!-- Meta tagy pre CMS (vložiť do <head>) -->
+<!--
+<meta name="description" content="Nano Banana 3 od Google vie upravovať jednotlivé objekty, vrstvy a priehľadné pozadie. Čo je nové, koľko stojí a ako ho využiť v marketingu a e-shope.">
+<title>Nano Banana 3: čo prináša nový AI model od Google</title>
+<link rel="canonical" href="https://starbomedia.sk/nano-banana-3">
+-->
+
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Nano Banana 3: čo prináša nový obrazový model od Google a ako ho využiť v marketingu",
+    "description": "Nano Banana 3 od Google vie upravovať jednotlivé objekty, vrstvy a priehľadné pozadie. Čo je nové, koľko stojí a ako ho využiť v marketingu a e-shope.",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "inLanguage": "sk",
+    "author": [
+      {
+        "@type": "Organization",
+        "name": "Starbomedia",
+        "url": "https://starbomedia.sk"
+      },
+      {
+        "@type": "Person",
+        "name": "Peter Štrbo",
+        "jobTitle": "CEO a zakladateľ, Starbomedia",
+        "url": "https://starbomedia.sk/tim-starbomedia",
+        "knowsAbout": [
+          "Google Ads",
+          "Meta Ads",
+          "AI v marketingu",
+          "AI generovanie obrázkov"
+        ]
+      }
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "Starbomedia",
+      "url": "https://starbomedia.sk",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://starbomedia.sk/logo.png"
+      }
+    },
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://starbomedia.sk/blog/nano-banana-3/hero-nano-banana-3.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://starbomedia.sk/nano-banana-3"
+    },
+    "keywords": "nano banana 3, nano banana, gemini nano banana, nano banana pro, nano banana 2, nano banana zadarmo, nano banana cena, google ai obrázky"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Čo je Nano Banana 3?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nano Banana 3 je obrazový model od Google na generovanie a úpravu obrázkov, vydaný 8. decembra 2026. Oproti predchodcom vie upravovať jednotlivé objekty, rozdeliť obrázok na vrstvy, vytvárať priehľadné pozadie a v API aj SVG s editovateľným textom."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kto vyvíja Google Nano Banana a kde ho vyskúšam?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Modely Nano Banana vyvíja Google DeepMind. Nano Banana 3 vyskúšate v aplikácii Gemini, v Google Search a v Gemini Notebook, s predplatným Google AI Pro alebo Ultra aj v Google Docs, Slides a Drive. Vývojári ho nájdu v Google AI Studio a v Gemini API."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Je Nano Banana 3 zadarmo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "V aplikácii Gemini áno, pre používateľov od 18 rokov a s limitmi podľa predplatného. Z jedného promptu vytvoríte až 4 obrázky, s Google AI Pro alebo Ultra až 10. Cez Gemini API je model len v platenej úrovni."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Koľko stojí Nano Banana 3 cez API?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Podľa cenníka Gemini API k 9. 12. 2026 stojí obrázok v 1K 0,0336 $, v 2K 0,0504 $, v 4K 0,113 $ a v 8K 0,3402 $. Pri dávkovom spracovaní (Batch) je cena polovičná. K tomu sa pripočítajú vstupné tokeny a tokeny premýšľania."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Aký je rozdiel medzi Nano Banana 3 a Nano Banana 2?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nano Banana 2 vracia hotový plochý obrázok, každú zmenu riešite novým generovaním alebo úpravou celého obrázka. Nano Banana 3 rozpozná jednotlivé objekty, vie obrázok rozdeliť na vrstvy, pracuje s priehľadným pozadím a natívne generuje v 1K a 2K s možnosťou zväčšenia až na 8K."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Môžem obrázky z Nano Banana 3 použiť v reklame?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Áno, ale skontrolujte pravidlá platformy a AI Act. Hlavný obrázok produktu v Merchant Center nesmie obsahovať propagačné prvky a AI obrázky tam musia niesť metadáta o AI pôvode. Ak ide o deepfake, musíte ho podľa AI Act viditeľne označiť."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Funguje Nano Banana 3 v slovenčine?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Google pri vydaní nezverejnil, v ktorých jazykoch Nano Banana 3 spoľahlivo píše text priamo do obrázka. Slovenskú diakritiku v obraze pred použitím v kampani skontrolujte. Nano Banana 2 ju v našom teste zvládal správne."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Domov",
+        "item": "https://starbomedia.sk/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://starbomedia.sk/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Nano Banana 3: čo prináša nový obrazový model od Google a ako ho využiť v marketingu"
+      }
+    ]
+  }
+]
+</script>
