@@ -1,0 +1,350 @@
+<article class="ucp-article" itemscope="" itemtype="https://schema.org/Article">
+
+  <nav aria-label="Obsah článku">
+<h2>Obsah článku</h2>
+<ol>
+<li><a href="#odkial-su-data">Odkiaľ sú dáta</a></li>
+<li><a href="#kolko-klikov-prinasaju-ai-overviews-a-ai-mode">Koľko klikov prinášajú AI Overviews a AI Mode</a></li>
+<li><a href="#kolko-navstev-prinasa-chatgpt-a-dalsie-ai-nastroje">Koľko návštev prináša ChatGPT a ďalšie AI nástroje</a></li>
+<li><a href="#ai-v-googli-vs-chatgpt-kto-posiela-viac-ludi">AI v Googli vs. ChatGPT: kto posiela viac ľudí</a></li>
+<li><a href="#navstevy-z-ai-a-objednavky">Návštevy z AI a objednávky</a></li>
+<li><a href="#preco-vam-google-analytics-ukazuje-z-chatgpt-menej-nez-v-sku">Prečo vám Google Analytics ukazuje z ChatGPT menej, než v skutočnosti je</a></li>
+<li><a href="#co-hovoria-data-openai-o-slovakoch">Čo hovoria dáta OpenAI o Slovákoch</a></li>
+<li><a href="#ako-zmerat-navstevnost-z-ai-na-vlastnom-webe">Ako zmerať návštevnosť z AI na vlastnom webe</a></li>
+<li><a href="#co-z-toho-vyplyva-pre-e-shopy">Čo z toho vyplýva pre e-shopy</a></li>
+<li><a href="#metodika-a-limity">Metodika a limity</a></li>
+<li><a href="#faq">Často kladené otázky</a></li>
+</ol>
+</nav>
+
+  <div itemprop="articleBody">
+<p>„Koľko k nám chodí ľudí z AI?" Túto otázku dostávame od klientov čoraz častejšie. Odpoveď závisí od toho, kde sa pozriete. Google Analytics ukáže z ChatGPT a ďalších AI nástrojov zvyčajne menej než jedno percento návštev. Search Console pritom od decembra ukazuje aj kliky z AI v samotnom Googli a tých je podľa našich dát niekoľkonásobne viac.</p>
+<p>My v Starbomedia sme preto obe čísla zmerali na tých istých weboch. Zobrali sme 50 webov našich klientov, prevažne e-shopov zo Slovenska, Česka, Maďarska a ďalších trhov. Za november 2026 sme spočítali kliky z AI Overviews a AI Mode zo Search Console a návštevy a objednávky z ChatGPT, Gemini a ďalších nástrojov z Google Analytics 4. Vývoj sme pozreli od júna.</p>
+<h2 id="tl-dr">TL;DR</h2>
+<ul>
+<li><strong>Na weboch našich klientov ide každý desiaty klik z Googlu cez AI.</strong> V novembri 2026 prišlo cez AI Overviews a AI Mode 10,5 % klikov z Googlu. Typický web (medián) mal 16,1 %.</li>
+<li><strong>Podiel rýchlo rastie.</strong> Na rovnakých 46 weboch stúpol z 5,9 % v júni na 10,5 % v novembri. Klikov z AI pribudlo 2,6-násobne, všetkých klikov z Googlu o 49 %.</li>
+<li><strong>ChatGPT a ďalšie AI nástroje priviedli 0,82 % zapojených návštev a 1,28 % objednávok.</strong> ChatGPT z toho tvorí 95 %.</li>
+<li><strong>AI v Googli priviedla približne 3,5-krát viac zapojených návštev než všetky AI nástroje spolu</strong>, keď kliky prepočítame na návštevy.</li>
+<li><strong>Návštevy z AI nástrojov končia objednávkou častejšie:</strong> 4,60 objednávky na 100 zapojených návštev oproti 2,95 na celom webe. AI však nemusí byť dôvodom kúpy.</li>
+<li><strong>Google Analytics návštevy z AI v Googli neoddelí</strong> a návštevy z ChatGPT podhodnocuje. Podľa merania SISTRIX sa v októbri 2026 časť z nich mohla zobraziť ako priama návštevnosť.</li>
+</ul>
+<h2 id="odkial-su-data">Odkiaľ sú dáta</h2>
+<p>Vzorku tvoria všetky weby klientov, ku ktorým máme prístup do Search Console a ktoré mali v novembri 2026 viac ako 300 klikov z Googlu. Je ich 50. Je medzi nimi 45 e-shopov a 5 webov služieb (klinika, predaj áut, reality, hotel a výskumný ústav). 28 webov je slovenských, 7 českých, 6 maďarských a 9 z ďalších krajín. Mená klientov neuvádzame.</p>
+<p>Pracovali sme s tromi zdrojmi:</p>
+<ul>
+<li><strong>Search Console, report Generatívna AI.</strong> Kliky z AI Overviews a AI Mode za november sme zapísali z rozhrania 3. decembra. 13. decembra sme ich stiahli znova cez API a všetkých 50 webov sa zhodovalo na klik. Z API je aj vývoj od júna.</li>
+<li><strong>Google Analytics 4.</strong> Ku 46 webom máme prístup do GA4. Rátali sme zapojené návštevy (engaged sessions), teda návštevy, pri ktorých človek na webe niečo urobil. Odfiltrovali sme tým automatizovanú návštevnosť, ktorú sme na dvoch veľkých weboch našli v jesennom rozbore.</li>
+<li><strong>OpenAI Signals v3.0.</strong> Verejný súbor dát o tom, na čo ľudia používajú ChatGPT podľa krajín. Používame ho ako kontext, nie ako meranie návštev.</li>
+</ul>
+<p>Podrobnosti a limity sú na konci článku.</p>
+<h2 id="kolko-klikov-prinasaju-ai-overviews-a-ai-mode">Koľko klikov prinášajú AI Overviews a AI Mode</h2>
+<p>V novembri 2026 dostalo 50 webov z Googlu spolu 343 683 klikov. <strong>36 201 z nich, teda 10,5 %, prišlo z AI Overviews alebo AI Mode.</strong> Ide o kliky na odkaz na váš web priamo v AI odpovedi.</p>
+<figure>
+<img src="/blog/navstevnost-z-ai/ai-kliky-vyvoj-2026.webp" alt="Graf: podiel klikov z AI Overviews a AI Mode na 46 weboch od júna do novembra 2026 stúpol z 5,9 % na 10,5 %" loading="lazy" width="1200" height="675">
+<figcaption>Podiel klikov z AI Overviews a AI Mode na rovnakých 46 weboch, jún až november 2026. Zdroj: Search Console API.</figcaption>
+</figure>
+<p>Celkový podiel pritom sťahujú najväčšie weby. Päť webov s najviac klikmi malo z AI 4,0 až 9,3 %, spolu 7,6 %. Zvyšných 45 webov malo spolu 17,8 %. Preto je dôležitejší <strong>medián: 16,1 %</strong>. Polovica webov má podiel medzi 11,1 a 21,4 %, 16 webov je nad 20 %. Rozsah je od 1,4 % po 35,1 %.</p>
+<p>Rozdiel medzi veľkými a menšími webmi súvisí podľa nás s tým, na aké hľadania weby dostávajú kliky. Veľké e-shopy ich majú veľa z hľadania konkrétnych produktov a kategórií. V našom júlovom teste 23 dopytov z jednej kategórie e-shopu sa AI Overview zobrazil pri 10 z 11 návodových otázok („ako často kosiť trávnik") a pri 0 z 12 nákupných („najlepšia robotická kosačka"). Ide o malú vzorku, smer však sedí s rozdielom medzi veľkými a menšími webmi.</p>
+<h3 id="podiel-klikov-z-ai-stupol-od-juna-z-5-9-na-10-5">Podiel klikov z AI stúpol od júna z 5,9 % na 10,5 %</h3>
+<p>Aby sa obdobia dali porovnať, pozreli sme 46 webov, ktoré mali kliky vo všetkých mesiacoch. Je to iná skupina 46 webov než tá, pri ktorej máme GA4:</p>
+<table>
+<thead><tr><th>Mesiac 2026</th><th>Kliky z Googlu</th><th>Z toho z AI</th><th>Podiel AI</th></tr></thead>
+<tbody>
+<tr><td>jún</td><td style="text-align:right">229 687</td><td style="text-align:right">13 565</td><td style="text-align:right">5,9 %</td></tr>
+<tr><td>júl</td><td style="text-align:right">237 909</td><td style="text-align:right">15 041</td><td style="text-align:right">6,3 %</td></tr>
+<tr><td>august</td><td style="text-align:right">235 122</td><td style="text-align:right">15 545</td><td style="text-align:right">6,6 %</td></tr>
+<tr><td>september</td><td style="text-align:right">280 094</td><td style="text-align:right">19 288</td><td style="text-align:right">6,9 %</td></tr>
+<tr><td>október</td><td style="text-align:right">292 481</td><td style="text-align:right">23 936</td><td style="text-align:right">8,2 %</td></tr>
+<tr><td>november</td><td style="text-align:right">341 945</td><td style="text-align:right">35 941</td><td style="text-align:right">10,5 %</td></tr>
+</tbody>
+</table>
+<p><em>Zdroj: Search Console API, report Generatívna AI (AI Overviews a AI Mode), typ vyhľadávania Web, 46 webov.</em></p>
+<p>Klikov z AI je v novembri 2,6-krát viac než v júni, všetkých klikov z Googlu o 49 % viac. Len medzi októbrom a novembrom pribudlo klikov z AI o 50 %. Časť nárastu počtu klikov súvisí s predvianočnou sezónou, všetkých klikov z Googlu bolo v novembri o 17 % viac než v októbri. Podiel AI však rástol aj v letných mesiacoch, keď sa celkové kliky takmer nehýbali.</p>
+<p>Z týchto dát nevieme povedať, či kliky z AI prišli namiesto bežných organických výsledkov, alebo navyše. Report Generatívna AI je súčasťou celkových klikov typu Web (<a href="https://support.google.com/webmasters/answer/16984139" title="Search Console Help" target="_blank" rel="noopener noreferrer">Search Console Help</a>), takže tie isté kliky sú zahrnuté aj v bežnom prehľade výkonnosti.</p>
+<h3 id="cesko-a-madarsko-su-dalej-ako-slovensko">Česko a Maďarsko sú ďalej ako Slovensko</h3>
+<table>
+<thead><tr><th>Krajina webu</th><th>Webov</th><th>Podiel AI na klikoch</th><th>Medián webov</th></tr></thead>
+<tbody>
+<tr><td>Slovensko</td><td style="text-align:right">28</td><td style="text-align:right">9,1 %</td><td style="text-align:right">14,8 %</td></tr>
+<tr><td>Česko</td><td style="text-align:right">7</td><td style="text-align:right">19,5 %</td><td style="text-align:right">22,1 %</td></tr>
+<tr><td>Maďarsko</td><td style="text-align:right">6</td><td style="text-align:right">24,3 %</td><td style="text-align:right">26,3 %</td></tr>
+<tr><td>ostatné</td><td style="text-align:right">9</td><td style="text-align:right">16,6 %</td><td style="text-align:right">16,3 %</td></tr>
+</tbody>
+</table>
+<p>Slovenský súčet opäť sťahujú najväčšie e-shopy, preto pozerajte aj medián. Aj ten je na Slovensku nižší než v Česku a Maďarsku. Webov z týchto krajín je však len 7 a 6, takže rozdiel berte ako smer, nie ako presné číslo.</p>
+<p>Podobne vychádza aj rozdelenie podľa typu webu. 45 e-shopov malo z AI 10,1 % klikov, 5 webov služieb 18,6 %. Pri piatich weboch je to skôr postreh než pravidlo.</p>
+<h3 id="z-ai-odpovedi-sa-klika-castejsie-nez-by-ste-cakali">Z AI odpovedí sa kliká častejšie, než by ste čakali</h3>
+<p>Odkaz v AI odpovedi nemusí znamenať horší preklik. V novembri bolo priemerné CTR z AI 4,66 %, pri všetkých výsledkoch Google 3,56 %. <strong>Vyššie CTR z AI malo 44 z 50 webov.</strong> Google pri spustení klikov v Search Console uviedol, že vyššie CTR z AI funkcií má polovica webov, ktoré v nich majú denné zobrazenia (<a href="https://blog.google/products-and-platforms/products/search/discovery-updates-insights/" title="Google, 1. 12. 2026" target="_blank" rel="noopener noreferrer">Google, 1. 12. 2026</a>). V našej vzorke je ten podiel vyšší.</p>
+<p>Jedno vysvetlenie je, že AI odpoveď časť ľudí „vyfiltruje" a na web klikne ten, kto chce viac než zhrnutie. Nemáme však dáta, ktoré by to dokázali.</p>
+<h2 id="kolko-navstev-prinasa-chatgpt-a-dalsie-ai-nastroje">Koľko návštev prináša ChatGPT a ďalšie AI nástroje</h2>
+<p>Z Google Analytics 4 sme pre 46 webov vytiahli návštevy, ktorých zdrojom bol ChatGPT, Gemini, Perplexity, Claude, Copilot a ďalšie AI nástroje. Platené reklamy v ChatGPT sme vyradili, k tomu viac nižšie.</p>
+<p><strong>V novembri 2026 prišlo z AI nástrojov 7 981 zapojených návštev, čo je 0,82 % všetkých zapojených návštev.</strong> Medián webu je 0,81 %. Nad 1 % sa dostalo 16 zo 46 webov, najvyšší podiel bol 4,81 %.</p>
+<p>Takmer všetko je ChatGPT:</p>
+<table>
+<thead><tr><th>Nástroj</th><th>Zapojené návštevy</th><th>Podiel</th></tr></thead>
+<tbody>
+<tr><td>ChatGPT</td><td style="text-align:right">7 579</td><td style="text-align:right">95,0 %</td></tr>
+<tr><td>Gemini (gemini.google.com)</td><td style="text-align:right">369</td><td style="text-align:right">4,6 %</td></tr>
+<tr><td>Perplexity</td><td style="text-align:right">30</td><td style="text-align:right">0,4 %</td></tr>
+<tr><td>Claude a ostatné</td><td style="text-align:right">3</td><td style="text-align:right">0,0 %</td></tr>
+</tbody>
+</table>
+<p>Gemini v tejto tabuľke je samostatný chatbot na gemini.google.com, nie AI v Google vyhľadávaní. Tú Search Console aj GA4 vedú inak, viac v časti o meraní.</p>
+<h2 id="ai-v-googli-vs-chatgpt-kto-posiela-viac-ludi">AI v Googli vs. ChatGPT: kto posiela viac ľudí</h2>
+<p>Na 46 weboch, ku ktorým máme Search Console aj GA4, sme v novembri namerali:</p>
+<ul>
+<li><strong>AI v Googli:</strong> 35 328 klikov z AI Overviews a AI Mode (10,5 % klikov z Googlu),</li>
+<li><strong>AI nástroje:</strong> 12 909 návštev, z toho 7 981 zapojených (0,82 % zapojených návštev).</li>
+</ul>
+<p>Klik v Search Console a návšteva v GA4 nie sú to isté. Preto sme ich prepočítali cez bežnú organickú návštevnosť z Googlu, ktorú vidia oba nástroje. Na jeden klik zo Search Console pripadlo v GA4 1,26 návštevy z „google / organic" a 0,78 zapojenej návštevy.</p>
+<p><strong>Po tomto prepočte priviedla AI v Googli 3,4-krát viac návštev a 3,5-krát viac zapojených návštev než všetky AI nástroje spolu.</strong> Bez prepočtu je to 2,7-násobok klikov voči návštevám. Ide o odhad, ktorý predpokladá, že sa ľudia z AI odpovedí v Googli správajú podobne ako ľudia z bežných výsledkov.</p>
+<figure>
+<img src="/blog/navstevnost-z-ai/ai-google-vs-chatgpt-2026.webp" alt="Graf: AI Overviews a AI Mode priviedli v novembri 2026 približne 3,5-krát viac zapojených návštev než ChatGPT a ďalšie AI nástroje" loading="lazy" width="1200" height="675">
+<figcaption>AI v Googli vs. AI nástroje na tých istých 46 weboch, november 2026. Zdroj: Search Console, GA4.</figcaption>
+</figure>
+<p>Pre e-shop z toho plynie jednoduchý záver. <strong>Ak chcete vedieť, koľko ľudí k vám privádza AI, začnite v Search Console, nie v Google Analytics.</strong> Kanál „AI Assistant" v GA4 ukazuje menšiu časť.</p>
+<h2 id="navstevy-z-ai-a-objednavky">Návštevy z AI a objednávky</h2>
+<p>Z AI nástrojov prišlo v novembri na 46 webov 367 objednávok. Je to 1,28 % všetkých objednávok a 1,43 % tržieb. Podiel na objednávkach je vyšší než podiel na návštevách (0,82 %).</p>
+<table>
+<thead><tr><th>Zdroj návštevy</th><th>Objednávky na 100 zapojených návštev</th></tr></thead>
+<tbody>
+<tr><td>AI nástroje (ChatGPT, Gemini…)</td><td style="text-align:right">4,60</td></tr>
+<tr><td>celý web</td><td style="text-align:right">2,95</td></tr>
+<tr><td>organické výsledky Google</td><td style="text-align:right">2,46</td></tr>
+</tbody>
+</table>
+<p>Výsledok nestojí len na jednom webe. Najväčší web má 34 % všetkých návštev z AI nástrojov. Bez neho vychádza 4,20 objednávky na 100 návštev z AI oproti 2,97 na celom webe. Zo 9 webov, ktoré mali z AI aspoň 10 objednávok, malo vyšší pomer z AI 7.</p>
+<p>Dve veci si treba pri čítaní uvedomiť:</p>
+<ul>
+<li><strong>GA4 tu pripisuje objednávku poslednému zdroju návštevy.</strong> Že nákup prebehol v návšteve z ChatGPT, neznamená, že ho ChatGPT spôsobil. Človek mohol mať o produkte jasno už predtým a ChatGPT použil len na poslednú kontrolu.</li>
+<li><strong>Do riadku „organické výsledky Google" spadajú aj kliky z AI Overviews a AI Mode.</strong> Ich konverzie samostatne nevidno, lebo GA4 ich od bežných organických výsledkov neoddelí.</li>
+</ul>
+<p>Zo samotného čísla 4,60 by sme preto nerobili záver, že ChatGPT „konvertuje lepšie". Jedno možné vysvetlenie je, že na web z AI odpovede prichádzajú ľudia, ktorí už vedia, čo chcú kúpiť. Overiť to z týchto dát nevieme.</p>
+<h2 id="preco-vam-google-analytics-ukazuje-z-chatgpt-menej-nez-v-sku">Prečo vám Google Analytics ukazuje z ChatGPT menej, než v skutočnosti je</h2>
+<h3 id="ai-v-googli-je-v-ga4-schovana-v-organike">AI v Googli je v GA4 schovaná v organike</h3>
+<p>Google Analytics má od mája 2026 samostatný kanál <strong>AI Assistant</strong> (<a href="https://support.google.com/analytics/answer/9164320" title="GA4, Novinky" target="_blank" rel="noopener noreferrer">GA4, Novinky</a>). Patria doň návštevy z ChatGPT, Gemini, Deepseek, Copilotu či Groku. Google pri ňom výslovne uvádza, že <strong>nezahŕňa AI Overviews a AI Mode</strong>. Tie spadajú do kanála Organic Search (<a href="https://support.google.com/analytics/answer/9756891" title="GA4 Help – predvolené kanály" target="_blank" rel="noopener noreferrer">GA4 Help – predvolené kanály</a>).</p>
+<p>V praxi to znamená, že väčšina „AI návštev" je v GA4 neviditeľná. Kliky z AI v Googli zistíte len v Search Console.</p>
+<h3 id="cast-navstev-z-chatgpt-skonci-v-priamej-navstevnosti">Časť návštev z ChatGPT skončí v priamej návštevnosti</h3>
+<p>Analytické nástroje vrátane GA4 spoznajú návštevu z ChatGPT podľa odkazujúcej stránky (referrer) alebo podľa parametra <code>utm_source=chatgpt.com</code>, ktorý ChatGPT pridáva k odkazom. Keď chýba oboje, návšteva sa zaradí medzi priame.</p>
+<p>V októbri 2026 to nastalo pri časti odkazov. Podľa merania nástroja SISTRIX mali do 8. októbra parameter všetky odkazy v odpovediach ChatGPT. Od 9. do 15. októbra ho malo len 1 až 24 % odkazov, 16. októbra 42 % a od 17. októbra opäť 99 až 100 %. Odkazy v novom formáte odpovedí navyše neposielajú referrer, takže bez parametra sa návšteva javí ako priama (<a href="https://www.sistrix.com/blog/chatgpt-october-gpt-6-utm-sources/" title="SISTRIX, 30. 10. 2026" target="_blank" rel="noopener noreferrer">SISTRIX, 30. 10. 2026</a>).</p>
+<p>Do toho patria aj mobilné aplikácie. Odkazy otvorené v aplikácii AI nástroja zvyčajne prichádzajú bez referreru. Analytický nástroj Parse.ly preto odporúča brať čísla návštev z AI ako minimum (<a href="https://docs.parse.ly/user-handbook/dashboard/traffic-menu/referrers-tab/find-and-analyze-ai-referral-traffic/" title="Parse.ly" target="_blank" rel="noopener noreferrer">Parse.ly</a>).</p>
+<p>Na šiestich veľkých weboch z našej vzorky to vyzerá takto. V týždni od 14. septembra prišlo z ChatGPT 6 495 návštev, v týždni od 12. októbra 771. V novembri to bolo priemerne 2 024 návštev týždenne. Pokles však začal už koncom septembra, teda pred výpadkom parametra. Časť poklesu tak môže vysvetľovať výpadok, zvyšok však nie.</p>
+<figure>
+<img src="/blog/navstevnost-z-ai/chatgpt-tyzdenne-2026.webp" alt="Graf: týždenné návštevy z ChatGPT na šiestich weboch od augusta do decembra 2026 s vyznačeným výpadkom parametra utm_source" loading="lazy" width="1200" height="675">
+<figcaption>Návštevy z ChatGPT po týždňoch na šiestich veľkých weboch zo vzorky. Zdroj: GA4, výpadok parametra podľa SISTRIX.</figcaption>
+</figure>
+<p>Ak vám v októbri ChatGPT v GA4 klesol a priama návštevnosť stúpla, označte si dni 9. až 16. októbra v reporte poznámkou. Kým tento týždeň nezohľadníte, z porovnania október vs. september nerobte závery.</p>
+<h3 id="platene-reklamy-v-chatgpt-sa-miesaju-s-odporucaniami">Platené reklamy v ChatGPT sa miešajú s odporúčaniami</h3>
+<p>Od októbra 2026 sa v GA4 našich klientov objavuje aj zdroj <code>chatgpt</code> s médiom <code>cpc</code> alebo <code>paid</code>. Ide o kliky na platené reklamy, nie o to, že vás ChatGPT odporučil. Ak AI návštevnosť filtrujete regulárnym výrazom na „chatgpt", tieto návštevy zachytíte tiež.</p>
+<p>Stalo sa to aj nám. V internej analýze z 11. decembra sme ich mali v AI návštevách započítané. V novembri išlo o 512 zapojených návštev na 4 weboch, 6,3 % všetkých zapojených návštev zo zdrojov s „chatgpt" v názve. Pre tento článok sme ich vyradili. Ako reklamy v ChatGPT fungujú, opisujeme v článku o <a href="https://starbomedia.sk/chatgpt-ads-stredna-europa-slovensko" title="ChatGPT Ads na Slovensku">ChatGPT Ads na Slovensku</a>.</p>
+<h2 id="co-hovoria-data-openai-o-slovakoch">Čo hovoria dáta OpenAI o Slovákoch</h2>
+<p>OpenAI zverejnil v októbri 2026 tretiu verziu súboru OpenAI Signals. Vychádza z klasifikácie milióna správ mesačne v osobných účtoch ChatGPT používateľov od 18 rokov, bez firemných účtov. Dáta sú zverejnené pod licenciou CC BY 4.0 a pre ochranu súkromia majú pridaný šum (<a href="https://openai.com/signals/data-download/" title="OpenAI Signals" target="_blank" rel="noopener noreferrer">OpenAI Signals</a>).</p>
+<p>Pre Slovensko z nich za tretí štvrťrok 2026 (priemer mesačných podielov) vychádza:</p>
+<ul>
+<li><strong>29,4 % správ Slovákov je hľadanie informácií</strong> (vrátane otázok na produkty a recepty). Celosvetovo je to 20,1 %. Z 13 krajín, ktoré sme porovnávali, majú vyšší podiel len Slovinsko a Chorvátsko.</li>
+<li><strong>Tento rozdiel nespôsobuje len to, že Slováci používajú ChatGPT menej na prácu.</strong> Pracovných správ je na Slovensku 20,7 %, vo svete 30,7 %. Aj keď pracovné správy vynecháme, hľadanie informácií tvorí na Slovensku 32,2 %, vo svete 23,0 %.</li>
+<li><strong>Písanie textov tvorí 15,1 % správ</strong>, vo svete 21,2 %.</li>
+<li><strong>V počte správ na obyvateľa je Slovensko 60. zo 173 krajín.</strong> V prvom štvrťroku 2025 bolo 49.</li>
+</ul>
+<p>Podľa dát OpenAI teda Slováci ChatGPT nepoužívajú najviac, ale keď ho otvoria, častejšie v ňom niečo hľadajú. Do návštevnosti webov sa to zatiaľ nepremieta. Slovenské weby v našej vzorke majú z AI v Googli menší podiel klikov než české a maďarské. V internej analýze sme navyše pri e-shopoch, ktoré predávajú v oboch krajinách, nenašli vyšší podiel návštev z AI nástrojov zo Slovenska než z Česka. Signals hovoria o tom, aké otázky ľudia kladú, nie o tom, koľko z nich príde na web.</p>
+<h2 id="ako-zmerat-navstevnost-z-ai-na-vlastnom-webe">Ako zmerať návštevnosť z AI na vlastnom webe</h2>
+<h3 id="search-console-ai-overviews-a-ai-mode">Search Console: AI Overviews a AI Mode</h3>
+<ol>
+<li>V Search Console otvorte <strong>Výkonnosť → Výsledky vyhľadávania → Generatívna umelá inteligencia</strong>.</li>
+<li>Zapnite kartu s celkovými kliknutiami a nastavte celý mesiac. Typ vyhľadávania nechajte Web (text).</li>
+<li>Rovnaké obdobie otvorte v bežnom prehľade (kliknite priamo na <strong>Výsledky vyhľadávania</strong>) a vydeľte kliky z AI všetkými klikmi. Získate podiel, ako ho uvádzame v tomto článku.</li>
+</ol>
+<p>Report obsahuje kliky a zobrazenia z AI Overviews a AI Mode, nie z aplikácie Gemini (<a href="https://support.google.com/webmasters/answer/16984139" title="Search Console Help" target="_blank" rel="noopener noreferrer">Search Console Help</a>). Kliky a CTR pribudli 1. decembra 2026 (<a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights" title="Google Search Central" target="_blank" rel="noopener noreferrer">Google Search Central</a>). Od 9. decembra ich viete stiahnuť aj cez API s parametrom <code>scope: generativeAi</code>. Dáta sú k dispozícii od 18. mája 2026 (<a href="https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms" title="Google Search Central" target="_blank" rel="noopener noreferrer">Google Search Central</a>). Ako s Search Console začať, opisujeme v <a href="https://starbomedia.sk/google-search-console-navod" title="návode pre začiatočníkov">návode pre začiatočníkov</a>.</p>
+<h3 id="google-analytics-4-chatgpt-a-dalsie-nastroje">Google Analytics 4: ChatGPT a ďalšie nástroje</h3>
+<ol>
+<li>Otvorte <strong>Prehľady → Životný cyklus → Akvizícia → Akvizícia návštevnosti</strong>. V predvolenej dimenzii <strong>Hlavná skupina kanálov relácie</strong> nájdete riadok <strong>AI Assistant</strong> s návštevami z ChatGPT, Gemini a ďalších nástrojov.</li>
+<li>Pridajte sekundárnu dimenziu so zdrojom a médiom relácie a skontrolujte, či medzi AI zdrojmi nie je <code>chatgpt / cpc</code> alebo <code>chatgpt / paid</code>. To sú platené reklamy.</li>
+<li>Ak si robíte vlastnú skupinu kanálov alebo filter, platené médiá z AI kanála vylúčte.</li>
+<li>Čísla z GA4 berte ako minimum. Sledujte vývoj z mesiaca na mesiac a pri poklese pozrite, či súčasne nestúpla priama návštevnosť.</li>
+</ol>
+<h2 id="co-z-toho-vyplyva-pre-e-shopy">Čo z toho vyplýva pre e-shopy</h2>
+<p>Z dát vyvodzujeme štyri praktické veci:</p>
+<ul>
+<li><strong>Najväčší „AI kanál" je stále Google.</strong> Ak riešite viditeľnosť v AI, začnite pri AI Overviews a AI Mode. Google uvádza, že stoja na rovnakých systémoch hodnotenia ako klasické vyhľadávanie, takže doterajšie odporúčania pre SEO platia ďalej (<a href="https://developers.google.com/search/blog/2026/12/the-ai-search-conversation" title="Google Search Central" target="_blank" rel="noopener noreferrer">Google Search Central</a>). Viac o rozdieloch v článkoch <a href="https://starbomedia.sk/ai-overviews-kompletny-sprievodca/" title="AI Overviews – kompletný sprievodca">AI Overviews – kompletný sprievodca</a> a <a href="https://starbomedia.sk/rezim-ai-google" title="Režim AI v Google">Režim AI v Google</a>.</li>
+<li><strong>Sledujte podiel klikov z AI každý mesiac.</strong> Ak u vás rastie podobne ako v našej vzorke, rozhodujú o ňom stránky, ktoré AI v Googli cituje. V reporte Generatívna AI si zoraďte stránky podľa klikov a pozrite, ktoré z nich AI cituje a čo majú spoločné.</li>
+<li><strong>Neodpisujte stránky s návodmi a radami.</strong> V našom malom teste (23 dopytov z jednej kategórie) sa AI Overviews zobrazovali hlavne pri návodových otázkach, nie pri hľadaní konkrétneho produktu. V reporte Generatívna AI si overte, či to platí aj pre váš web: pozrite, či kliky z AI zbierajú skôr obsahové, alebo produktové stránky.</li>
+<li><strong>ChatGPT neprepisujte na nulu, ale ani ho nepreceňujte.</strong> Je to menej ako 1 % návštev, no tieto návštevy mali v našej vzorke vyšší pomer objednávok (4,60 oproti 2,95 na 100 zapojených návštev). Príčinu z dát určiť nevieme. Ako vybudovať viditeľnosť v AI nástrojoch, opisujeme v článku <a href="https://starbomedia.sk/geo-vs-seo/" title="GEO vs. SEO">GEO vs. SEO</a>.</li>
+</ul>
+<h2 id="metodika-a-limity">Metodika a limity</h2>
+<ul>
+<li><strong>Vzorka nie je reprezentatívna za slovenský trh.</strong> Ide o weby našich klientov, prevažne e-shopy. Pri inom type webov, napríklad médiách alebo B2B službách, môžu byť podiely iné.</li>
+<li><strong>Search Console:</strong> report Generatívna AI, typ vyhľadávania Web, november 2026, 50 vlastníctiev. Kontrola rozhranie vs. API: zhoda pri 50 z 50 webov. Vývoj jún – november z API na 46 weboch, ktoré mali kliky vo všetkých mesiacoch.</li>
+<li><strong>GA4:</strong> 46 webov (4 weby nemáme v GA4; je to iná skupina 46 webov než pri vývoji od júna), november 2026, len návštevy na doméne daného webu (filter hostName). AI nástroje = zdroj obsahuje chatgpt, openai, gemini, perplexity, copilot, claude a ďalšie. Vylúčená platená reklama v ChatGPT: zdroj chatgpt s médiom cpc alebo paid a zdroj chatgpt_ads. Zapojené návštevy kvôli automatizovanej návštevnosti na dvoch weboch.</li>
+<li><strong>Prepočet klikov na návštevy</strong> (1,26 a 0,78) vychádza zo všetkých organických klikov Google na 46 weboch. Pre AI odpovede môže byť pomer iný.</li>
+<li><strong>Objednávky:</strong> metrika transactions v GA4, priradenie k zdroju návštevy, v ktorej nákup prebehol.</li>
+<li><strong>OpenAI Signals:</strong> podiely správ, nie počty používateľov. Mesačné hodnoty za Slovensko kolíšu, medziročné rozdiely okolo 2 percentuálnych bodov sú v rámci šumu. Údaj za štvrťrok je priemer mesačných podielov.</li>
+</ul>
+<section id="faq">
+<h2>Často kladené otázky</h2>
+<details>
+<summary>Koľko návštev prichádza na weby z AI?</summary>
+<p>Záleží, čo rátate. Na 50 weboch našich klientov prišlo v novembri 2026 cez AI Overviews a AI Mode 10,5 % klikov z Googlu, pri typickom webe 16,1 %. Z ChatGPT a ďalších AI nástrojov prišlo 0,82 % zapojených návštev. Po prepočte priviedla AI v Googli približne 3,5-krát viac zapojených návštev než AI nástroje spolu.</p>
+</details>
+<details>
+<summary>Vidím návštevy z AI Overviews v Google Analytics?</summary>
+<p>Nie samostatne. GA4 zaraďuje kliky z AI Overviews a AI Mode do kanála Organic Search spolu s bežnými organickými výsledkami. Samostatne ich ukazuje len Search Console v reporte Generatívna umelá inteligencia.</p>
+</details>
+<details>
+<summary>Čo je kanál AI Assistant v Google Analytics 4?</summary>
+<p>Predvolený kanál, ktorý GA4 zaviedol v máji 2026. Zahŕňa návštevy z AI nástrojov ako ChatGPT, Gemini, Copilot či Deepseek. Nezahŕňa AI Overviews ani AI Mode v Google vyhľadávaní.</p>
+</details>
+<details>
+<summary>Prečo mi v októbri 2026 klesla návštevnosť z ChatGPT?</summary>
+<p>Čiastočne pre zmenu v ChatGPT. Od 9. do 15. októbra chýbal väčšine odkazov parameter <code>utm_source=chatgpt.com</code>. Keďže odkazy v novom formáte neposielajú ani referrer, návštevy sa v analytike mohli zobraziť ako priame. Od 17. októbra má parameter opäť takmer každý odkaz. Na weboch našich klientov však pokles začal už koncom septembra, takže výpadok vysvetľuje len časť.</p>
+</details>
+<details>
+<summary>Prinášajú návštevy z ChatGPT viac objednávok?</summary>
+<p>V našej vzorke áno, pri ChatGPT a ďalších AI nástrojoch spolu (ChatGPT tvorí 95 % týchto návštev). Bolo to 4,60 objednávky na 100 zapojených návštev oproti 2,95 na celom webe, a vyšší pomer malo 7 z 9 webov s aspoň 10 objednávkami z AI. GA4 však objednávku pripisuje poslednému zdroju návštevy. Nedá sa z toho určiť, či o nákupe rozhodla odpoveď ChatGPT.</p>
+</details>
+<details>
+<summary>Ako zistím kliky z AI Mode v Search Console?</summary>
+<p>Otvorte Výkonnosť → Výsledky vyhľadávania → Generatívna umelá inteligencia a zapnite kartu s celkovými kliknutiami. Report spája AI Overviews a AI Mode, oddelene ich nezobrazuje. Od decembra 2026 sú tieto dáta dostupné aj cez API.</p>
+</details>
+</section>
+
+  </div>
+</article>
+
+<!-- Meta tagy pre CMS (vložiť do <head>) -->
+<!--
+<meta name="description" content="Koľko návštev prinášajú AI Overviews, AI Mode a ChatGPT? Dáta z 50 webov za november 2026: podiel klikov, objednávky a chyby v meraní.">
+<title>Návštevnosť z AI: Google vs. ChatGPT v dátach z 50 webov</title>
+<link rel="canonical" href="https://starbomedia.sk/navstevnost-z-ai">
+-->
+
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Návštevnosť z AI v roku 2026: koľko ľudí posiela Google a koľko ChatGPT",
+    "description": "Koľko návštev prinášajú AI Overviews, AI Mode a ChatGPT? Dáta z 50 webov za november 2026: podiel klikov, objednávky a chyby v meraní.",
+    "datePublished": "2026-12-13",
+    "dateModified": "2026-12-13",
+    "inLanguage": "sk",
+    "author": [
+      {
+        "@type": "Organization",
+        "name": "Starbomedia",
+        "url": "https://starbomedia.sk"
+      },
+      {
+        "@type": "Person",
+        "name": "Peter Štrbo",
+        "jobTitle": "CEO a zakladateľ, Starbomedia",
+        "url": "https://starbomedia.sk/tim-starbomedia",
+        "knowsAbout": [
+          "Google Ads",
+          "SEO",
+          "GEO",
+          "AI vo vyhľadávaní",
+          "e-commerce"
+        ]
+      }
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "Starbomedia",
+      "url": "https://starbomedia.sk",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://starbomedia.sk/logo.png"
+      }
+    },
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://starbomedia.sk/blog/navstevnost-z-ai/hero-navstevnost-z-ai.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://starbomedia.sk/navstevnost-z-ai"
+    },
+    "keywords": "návštevnosť z AI, AI Overviews, AI Mode, ChatGPT návštevnosť, Search Console generatívna AI, AI Assistant GA4, kliky z AI, GEO"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Koľko návštev prichádza na weby z AI?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Záleží, čo rátate. Na 50 weboch našich klientov prišlo v novembri 2026 cez AI Overviews a AI Mode 10,5 % klikov z Googlu, pri typickom webe 16,1 %. Z ChatGPT a ďalších AI nástrojov prišlo 0,82 % zapojených návštev. Po prepočte priviedla AI v Googli približne 3,5-krát viac zapojených návštev než AI nástroje spolu."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Vidím návštevy z AI Overviews v Google Analytics?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nie samostatne. GA4 zaraďuje kliky z AI Overviews a AI Mode do kanála Organic Search spolu s bežnými organickými výsledkami. Samostatne ich ukazuje len Search Console v reporte Generatívna umelá inteligencia."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Čo je kanál AI Assistant v Google Analytics 4?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Predvolený kanál, ktorý GA4 zaviedol v máji 2026. Zahŕňa návštevy z AI nástrojov ako ChatGPT, Gemini, Copilot či Deepseek. Nezahŕňa AI Overviews ani AI Mode v Google vyhľadávaní."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Prečo mi v októbri 2026 klesla návštevnosť z ChatGPT?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Čiastočne pre zmenu v ChatGPT. Od 9. do 15. októbra chýbal väčšine odkazov parameter utm_source=chatgpt.com. Keďže odkazy v novom formáte neposielajú ani referrer, návštevy sa v analytike mohli zobraziť ako priame. Od 17. októbra má parameter opäť takmer každý odkaz. Na weboch našich klientov však pokles začal už koncom septembra, takže výpadok vysvetľuje len časť."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Prinášajú návštevy z ChatGPT viac objednávok?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "V našej vzorke áno, pri ChatGPT a ďalších AI nástrojoch spolu (ChatGPT tvorí 95 % týchto návštev). Bolo to 4,60 objednávky na 100 zapojených návštev oproti 2,95 na celom webe, a vyšší pomer malo 7 z 9 webov s aspoň 10 objednávkami z AI. GA4 však objednávku pripisuje poslednému zdroju návštevy. Nedá sa z toho určiť, či o nákupe rozhodla odpoveď ChatGPT."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Ako zistím kliky z AI Mode v Search Console?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Otvorte Výkonnosť → Výsledky vyhľadávania → Generatívna umelá inteligencia a zapnite kartu s celkovými kliknutiami. Report spája AI Overviews a AI Mode, oddelene ich nezobrazuje. Od decembra 2026 sú tieto dáta dostupné aj cez API."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Domov",
+        "item": "https://starbomedia.sk/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://starbomedia.sk/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Návštevnosť z AI v roku 2026: koľko ľudí posiela Google a koľko ChatGPT"
+      }
+    ]
+  }
+]
+</script>
