@@ -97,7 +97,7 @@ export default function FacebookAdsPage() {
                                 </div>
                                 <div>
                                     <div style={{ fontSize: 'var(--fs-stat)', fontWeight: 800, color: '#059669' }}>84+</div>
-                                    <div style={{ fontSize: '0.9rem', fontWeight: 600 }}>Spokojných klientov</div>
+                                    <div style={{ fontSize: '0.9rem', fontWeight: 600 }}>Klientov od roku 2012</div>
                                 </div>
                             </div>
                         </div>

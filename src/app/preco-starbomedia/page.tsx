@@ -7,13 +7,13 @@ import styles from '../service.module.css';
 
 export const metadata = {
     title: 'Prečo Starbomedia — čísla namiesto sľubov | Starbomedia',
-    description: '14 rokov správy kampaní, priemerná spolupráca 5 rokov, 40+ klientov na 13 trhoch CEE a 10 M €+ ročného rozpočtu. Meranie vrátane server-side taggingu nastavujeme sami.',
+    description: '14 rokov správy kampaní, priemerná spolupráca 5 rokov, 40+ aktívnych klientov na 13 trhoch CEE a 10 M €+ ročného rozpočtu. Meranie vrátane server-side taggingu nastavujeme sami.',
 };
 
 const FAKTY = [
     { icon: <CalendarDays size={22} color="#8b5cf6" />, hodnota: '14 rokov', popis: 'správy reklamných kampaní' },
     { icon: <Clock size={22} color="#f04e24" />, hodnota: '5 rokov', popis: 'priemerná dĺžka spolupráce s klientom' },
-    { icon: <Users size={22} color="#3b82f6" />, hodnota: '40+', popis: 'klientov' },
+    { icon: <Users size={22} color="#3b82f6" />, hodnota: '40+', popis: 'aktívnych klientov (od roku 2012 viac ako 84)' },
     { icon: <Globe2 size={22} color="#10b981" />, hodnota: '13 trhov', popis: 'SK, CZ, HU, PL, RO, DE, AT, HR, SI, IT, FR, BE, BG' },
     { icon: <Wallet size={22} color="#f59e0b" />, hodnota: '10 M €+', popis: 'ročný mediálny rozpočet, ktorý spravujeme' },
     { icon: <MessageSquare size={22} color="#8b5cf6" />, hodnota: 'do 24 hodín', popis: 'odozva na bežnú požiadavku' },

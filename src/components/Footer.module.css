@@ -122,3 +122,12 @@
         text-align: left;
     }
 }
+/* Odkazy na profily v katalógoch agentúr – nenápadne, v štýle copyrightu */
+.profiles a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.profiles a:hover {
+    text-decoration: underline;
+}

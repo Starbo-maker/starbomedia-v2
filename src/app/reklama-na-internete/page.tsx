@@ -94,7 +94,7 @@ export default function ReklamaNaInternetePage() {
                                 </div>
                                 <div>
                                     <div style={{ fontSize: 'var(--fs-stat)', fontWeight: 800, color: '#2563eb' }}>84+</div>
-                                    <div style={{ fontSize: '0.9rem', fontWeight: 600 }}>Klientov, 269+ kampaní</div>
+                                    <div style={{ fontSize: '0.9rem', fontWeight: 600 }}>Klientov od roku 2012, 269+ kampaní</div>
                                 </div>
                             </div>
                             <p style={{ fontSize: '0.8rem', color: '#64748b', marginTop: '2rem', lineHeight: 1.5 }}>

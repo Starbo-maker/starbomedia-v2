@@ -83,7 +83,7 @@ export default function SeoPage() {
                                 </div>
                                 <div>
                                     <div style={{ fontSize: 'var(--fs-stat)', fontWeight: 800, color: '#059669' }}>84+</div>
-                                    <div style={{ fontSize: '0.9rem', fontWeight: 600 }}>Klientov v starostlivosti</div>
+                                    <div style={{ fontSize: '0.9rem', fontWeight: 600 }}>Klientov od roku 2012</div>
                                 </div>
                                 <div>
                                     <div style={{ fontSize: 'var(--fs-stat)', fontWeight: 800, color: '#2563eb' }}>13</div>

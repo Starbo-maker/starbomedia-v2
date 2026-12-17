@@ -74,6 +74,13 @@ const Footer = () => {
                     © {currentYear} Starbo Media s.r.o.
                     <span style={{ margin: '0 0.5rem' }}>•</span>
                     <Link href="/ochrana-osobnych-udajov">Ochrana súkromia</Link>
+                    <span style={{ margin: '0 0.5rem' }}>•</span>
+                    <span className={styles.profiles}>
+                        Nájdete nás aj na{' '}
+                        <a href="https://clutch.co/profile/starbomedia" target="_blank" rel="noopener">Clutch</a>,{' '}
+                        <a href="https://www.sortlist.com/agency/starbomedia" target="_blank" rel="noopener">Sortlist</a> a{' '}
+                        <a href="https://www.pickanagency.com/agencies/starbomedia" target="_blank" rel="noopener">pickanagency</a>
+                    </span>
                 </div>
 
                 <div className={styles.socials}>

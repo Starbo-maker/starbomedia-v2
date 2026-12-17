@@ -53,7 +53,7 @@ export default function Home() {
                   <strong>{REVIEW_AGGREGATE.rating.toFixed(1).replace('.', ',')}</strong> na Google ({REVIEW_AGGREGATE.count} recenzií)
                 </a>
               </li>
-              <li><strong>84+</strong> klientov</li>
+              <li><strong>84+</strong> klientov od roku 2012</li>
               <li><ShieldCheck size={16} color="#8b5cf6" aria-hidden="true" /> Google Partner</li>
             </ul>
           </div>
@@ -221,7 +221,7 @@ export default function Home() {
         <div className={styles.statsContainer}>
           <div>
             <span className={styles.statNumber}>84+</span>
-            <span className={styles.statLabel}>Spokojných klientov</span>
+            <span className={styles.statLabel}>Klientov od roku 2012</span>
           </div>
           <div>
             <span className={styles.statNumber}>10 M€+</span>
