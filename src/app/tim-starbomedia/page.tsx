@@ -14,10 +14,8 @@ const TEAM: { name: string; role: string; photo?: string }[] = [
     { name: 'Dávid Barczi', role: 'Online marketing konzultant', photo: '/team/david-barczi.webp' },
     { name: 'Tatiana Takáčová', role: 'Online marketing konzultant & grafička', photo: '/team/tatiana-takacova.webp' },
     { name: 'Monika Alaxinová', role: 'Online marketing konzultant', photo: '/team/monika-alaxinova.webp' },
-    { name: 'Marek Hollý', role: 'Online marketing konzultant', photo: '/team/marek-holly.webp' },
     { name: 'Daniel Špendla', role: 'Online marketing konzultant' },
     { name: 'Miroslava Štrbová', role: 'Account manager' },
-    { name: 'Natália Hrneková', role: 'Content marketing specialist' },
 ];
 
 const TEAM_COLORS = ['#8b5cf6', '#ec4899', '#3b82f6', '#10b981', '#f59e0b', '#06b6d4', '#ef4444', '#7c3aed'];
