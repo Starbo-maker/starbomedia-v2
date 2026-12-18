@@ -16,6 +16,8 @@ const TEAM: { name: string; role: string; photo?: string }[] = [
     { name: 'Monika Alaxinová', role: 'Online marketing konzultant', photo: '/team/monika-alaxinova.webp' },
     { name: 'Daniel Špendla', role: 'Online marketing konzultant' },
     { name: 'Miroslava Štrbová', role: 'Account manager' },
+    { name: 'Šimon Macháč', role: 'Marketing specialist' },
+    { name: 'Lea Tomášková', role: 'Social media manager' },
 ];
 
 const TEAM_COLORS = ['#8b5cf6', '#ec4899', '#3b82f6', '#10b981', '#f59e0b', '#06b6d4', '#ef4444', '#7c3aed'];
