@@ -16,7 +16,7 @@
 
 <p>V januári 2026 Google predstavil novinku, ktorá mení pravidlá hry v online obchode. Volá sa <strong>Universal Commerce Protocol</strong> (UCP) a jeho cieľom je vytvoriť spoločný jazyk medzi umelou inteligenciou a eshopmi. Namiesto toho, aby zákazník prechádzal desiatky stránok, porovnával ceny a ručne zadával objednávku, to za neho urobí AI agent – priamo v prostredí Google vyhľadávania alebo aplikácie Gemini.</p>
 
-<p>Tento článok sme pôvodne napísali v marci 2026, dva mesiace po oznámení. Odvtedy Google zverejnil presné názvy konverzačných atribútov, spustil nákup v AI Mode v USA, predstavil spoločný košík Universal Cart a vypol staré Content API. V septembri 2026 sme preto článok prepísali tak, aby ste v ňom našli to, čo platí dnes, nie to, čo sa v januári len sľubovalo.</p>
+<p>Tento článok sme pôvodne napísali v marci 2026, dva mesiace po oznámení. Odvtedy Google zverejnil presné názvy konverzačných atribútov, spustil nákup v AI Mode v USA, predstavil spoločný košík Universal Cart a vypol staré Content API. V novembri 2026 pridal podporu UCP aj Shoptet. Článok sme preto aktualizovali tak, aby ste v ňom našli to, čo platí dnes, nie to, čo sa v januári len sľubovalo.</p>
 
 <h2 id="tldr">TL;DR – Zhrnutie v 5 bodoch</h2>
 
@@ -25,7 +25,7 @@
   <li><strong>Nákup priamo v AI Mode a Gemini beží od jari 2026 v USA.</strong> Kanada a Austrália sú ohlásené, Spojené kráľovstvo do konca roka 2026. Pre EÚ, Slovensko ani Česko Google termín neoznámil.</li>
   <li><strong>Vrstva objavovania funguje aj u nás už dnes.</strong> AI Mode, AI Overviews a Gemini čítajú produktové dáta z Merchant Center. Google v júni 2026 zdokumentoval šesť konverzačných atribútov: question_and_answer, related_product, popularity_rank, item_group_title, variant_option a document_link.</li>
   <li><strong>SEO sa mení na správu produktových dát</strong> – AI si vyberá produkty podľa úplnosti a presnosti informácií vo feede a na webe, nie podľa hustoty kľúčových slov.</li>
-  <li><strong>CEE platformy stále čakajú</strong> – Shoptet ani Upgates k septembru 2026 natívnu integráciu UCP neoznámili. Most predstavuje Shopify Catalog cez Agentic plan a zjednodušený onboarding cez Merchant Center, ktorý Google pridal v marci.</li>
+  <li><strong>Shoptet už UCP podporuje</strong> – od novembra 2026 je súčasťou platformy na všetkých tarifoch. Prvé využitie je na českom Zboží.cz, kde AI pripraví objednávku a zákazník ju dokončí v eshope. Pri Upgates sme oznámenie o UCP do 23. decembra 2026 nenašli.</li>
 </ul>
 
 <figure>
@@ -136,17 +136,21 @@
 
 <h3>Pripravenosť lokálnych platforiem</h3>
 
-<p>Tu nastáva problém. Najpoužívanejšie e-commerce platformy v Česku a na Slovensku – <strong>Shoptet</strong> (27 700+ aktívnych eshopov, tretina celého CZ/SK trhu) a <strong>Upgates</strong> (1 500+ eshopov) – <strong>ani k septembru 2026 natívnu integráciu UCP neoznámili</strong>.</p>
+<p><strong>Shoptet</strong> 10. novembra 2026 <a href="https://blog.shoptet.cz/agentni-nakupovani/" title="Shoptet: agentné nakupovanie a UCP" target="_blank" rel="noopener noreferrer">oznámil podporu UCP</a> priamo v platforme. Platí pre všetky eshopy bez ohľadu na tarif, netreba inštalovať doplnok ani nič zapínať v administrácii. Pri platforme <strong>Upgates</strong> sme podobné oznámenie do 23. decembra 2026 nenašli.</p>
 
-<p>UCP ekosystém sa sústredí na Shopify-natívnych obchodníkov a veľkých globálnych retailerov. Pre Shopify obchodníkov je integrácia prakticky automatická – celý proces sa riadi z Shopify Admin cez funkciu Agentic Storefronts. Google v marci 2026 zjednodušil onboarding obchodníkov do UCP priamo cez Merchant Center s cieľom pripojiť „obchodníkov všetkých veľkostí“, no to sa zatiaľ týka trhov, kde checkout beží.</p>
+<p>Prvou službou, ktorá UCP na Shoptete využíva, je české <strong>Zboží.cz</strong>. Zákazník klikne na „Připravit nákup“, AI vyplní objednávku vrátane dopravy a zákazník ju v eshope skontroluje a zaplatí. AI nákup sama nezaplatí ani neodošle. Eshop na to potrebuje aktívne prepojenie so Sklikom a službu Seznam Nákupy cez produktový feed. Seznam funkciu sprístupňuje postupne, takže splnenie podmienok neznamená okamžité spustenie.</p>
 
-<p>Pre eshopy na Shoptete alebo Upgates existuje <strong>prechodné riešenie</strong>: Shopify otvoril svoj Catalog pre všetky značky cez <strong>Agentic plan</strong>. To znamená, že aj eshop na Shoptete môže využiť Shopify infraštruktúru na predaj cez AI kanály bez toho, aby musel migrovať celý obchod.</p>
+<p>V decembri 2026 ponúkalo nákup s pomocou AI na Zboží.cz <a href="https://www.mediaguru.cz/agentni-nakupovani-na-zbozi-cz-vyuziva-pres-ctyri-tisice-e-shopu" title="MediaGuru: agentné nakupovanie na Zboží.cz" target="_blank" rel="noopener noreferrer">viac ako 4 000 eshopov</a>. Podľa interných dát Seznamu s ním zákazníci dokončia objednávku približne dvakrát častejšie než pri bežnom prechode do eshopu. Funkciu si však môžu častejšie vyberať ľudia, ktorí sú už rozhodnutí, preto si prínos overte na vlastných číslach.</p>
 
-<p>Je to však len dočasný most. Dlhodobá otázka znie: budú lokálne platformy implementovať UCP natívne, alebo sa stanú neviditeľnými pre AI agentov?</p>
+<p>Nákup priamo v Googli je iný prípad. Tam sa UCP zatiaľ sústredí na obchodníkov na Shopify a veľké globálne reťazce. Pre Shopify obchodníkov je integrácia prakticky automatická – celý proces sa riadi z Shopify Admin cez funkciu Agentic Storefronts. Google v marci 2026 zjednodušil onboarding obchodníkov do UCP priamo cez Merchant Center s cieľom pripojiť „obchodníkov všetkých veľkostí“, no to sa zatiaľ týka trhov, kde checkout beží.</p>
+
+<p>Pre eshopy na platformách bez vlastnej podpory UCP existuje <strong>prechodné riešenie</strong>: Shopify otvoril svoj Catalog pre všetky značky cez <strong>Agentic plan</strong>. Aj eshop na inej platforme tak môže využiť Shopify infraštruktúru na predaj cez AI kanály bez toho, aby musel migrovať celý obchod.</p>
+
+<p>Ak vaša platforma UCP zatiaľ nepodporuje, opýtajte sa dodávateľa, či a kedy ho plánuje pridať. Podpora v platforme vám ušetrí vlastný vývoj.</p>
 
 <h3>Jazykové a lokalizačné výzvy</h3>
 
-<p>CEE región je mozaika jazykov a kultúr. UCP checkout dnes funguje v angličtine v USA. Pre slovenských, českých a poľských obchodníkov to znamená:</p>
+<p>CEE región je mozaika jazykov a kultúr. Nákup cez UCP priamo v Googli dnes funguje v angličtine v USA. Pre slovenských, českých a poľských obchodníkov to znamená:</p>
 
 <ul>
   <li><strong>Produktové dáta v lokálnom jazyku musia byť úplné</strong> – AI Mode a Gemini už dnes odpovedajú po slovensky a čítajú slovenský feed. Angličtina navyše nezaškodí, ale nie je podmienkou.</li>
@@ -155,13 +159,13 @@
 </ul>
 
 <figure>
-  <img src="/blog/universal-commerce-protocol-ucp-od-google-co-to-znamena-pre-seo-a-e-commerce-v-roku-2026/infografika_cee_ucp_pripravenost.webp" alt="Mapa strednej Európy zobrazujúca pripravenosť eshopových platforiem na Universal Commerce Protocol" width="1280" height="1280" loading="lazy" decoding="async">
-  <figcaption>Pripravenosť CEE platforiem na UCP: Shopify áno, Shoptet a Upgates zatiaľ nie</figcaption>
+  <img src="/blog/universal-commerce-protocol-ucp-od-google-co-to-znamena-pre-seo-a-e-commerce-v-roku-2026/infografika_cee_ucp_pripravenost.webp" alt="Kontrolný zoznam ôsmich bodov pripravenosti eshopu na UCP: feedy, Schema.org, GTIN, fotky, doručenie, Google Pay, synchronizácia dát a atribúty produktu" width="1280" height="1280" loading="lazy" decoding="async">
+  <figcaption>Kontrolný zoznam: 8 bodov pripravenosti eshopu na UCP</figcaption>
 </figure>
 
 <h2 id="ako-sa-pripravit">Ako sa pripraviť na UCP – praktický návod pre marketérov</h2>
 
-<p>Aj keď UCP checkout zatiaľ v CEE nie je dostupný, vrstva objavovania beží. Obchodníci, ktorí budú mať dáta v poriadku, sú v AI odpovediach už dnes a budú prví v rade, keď sa otvorí aj nákup.</p>
+<p>Nákup priamo v Googli zatiaľ v CEE dostupný nie je, vrstva objavovania však beží. Obchodníci, ktorí budú mať dáta v poriadku, sú v AI odpovediach už dnes a budú prví v rade, keď sa otvorí aj nákup.</p>
 
 <h3>Technická príprava</h3>
 
@@ -199,7 +203,7 @@ Klasický model atribúcie prestáva fungovať. Zákaznícka cesta teraz zahŕň
 
   <details>
     <summary>Je UCP dostupný na Slovensku a v Česku?</summary>
-    <p>Nákup priamo v AI Mode a Gemini zatiaľ nie. Beží v USA u vybraných obchodníkov, Google ohlásil Kanadu, Austráliu a do konca 2026 Spojené kráľovstvo. Pre EÚ termín nie je. Vrstva objavovania, teda čítanie vášho feedu a konverzačných atribútov v AI odpovediach, funguje aj na Slovensku už dnes.</p>
+    <p>V Česku čiastočne áno: eshopy na Shoptete majú podporu UCP v platforme a na Zboží.cz vie AI pripraviť objednávku, ktorú zákazník dokončí v eshope. Nákup priamo v AI Mode a Gemini zatiaľ dostupný nie je. Beží v USA u vybraných obchodníkov, Google ohlásil Kanadu, Austráliu a do konca 2026 Spojené kráľovstvo. Pre EÚ termín nie je. Vrstva objavovania, teda čítanie vášho feedu a konverzačných atribútov v AI odpovediach, funguje aj na Slovensku už dnes.</p>
   </details>
 
   <details>
@@ -209,7 +213,7 @@ Klasický model atribúcie prestáva fungovať. Zákaznícka cesta teraz zahŕň
 
   <details>
     <summary>Musím migrovať eshop na Shopify, aby som mohol využiť UCP?</summary>
-    <p>Nie nevyhnutne. Shopify otvoril svoj Catalog cez Agentic plan pre značky na akejkoľvek platforme. Okrem toho Google poskytuje referenčnú implementáciu aj pre WooCommerce a BigCommerce. Pre Shoptet a Upgates zatiaľ natívna podpora neexistuje.</p>
+    <p>Nie nevyhnutne. Shopify otvoril svoj Catalog cez Agentic plan pre značky na akejkoľvek platforme. Okrem toho Google poskytuje referenčnú implementáciu aj pre WooCommerce a BigCommerce. Shoptet má podporu UCP priamo v platforme od novembra 2026, na všetkých tarifoch a bez nastavovania. Pri Upgates sme oznámenie o UCP do 23. decembra 2026 nenašli.</p>
   </details>
 
   <details>
