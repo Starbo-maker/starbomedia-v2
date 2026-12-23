@@ -152,6 +152,11 @@
     color: var(--accent);
 }
 
+/* Odkazy na nadpisy (obsah článku, #kotvy): nadpis nesmie skončiť pod pevným menu. */
+.entry [id] {
+    scroll-margin-top: 7rem;
+}
+
 .entry h2 {
     font-size: 1.7rem;
     font-weight: 700;
