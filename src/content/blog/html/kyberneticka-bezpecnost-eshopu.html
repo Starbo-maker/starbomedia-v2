@@ -1,0 +1,395 @@
+<article class="ucp-article" itemscope="" itemtype="https://schema.org/Article">
+
+  <nav aria-label="Obsah článku">
+<h2>Obsah článku</h2>
+<ol>
+<li><a href="#co-sa-deje-a-preco-prave-teraz">Čo sa deje a prečo práve teraz</a></li>
+<li><a href="#co-nbu-a-sk-cert-odporucaju-a-co-neodporucaju">Čo NBÚ a SK-CERT odporúčajú a čo neodporúčajú</a></li>
+<li><a href="#styri-incidenty-z-decembra-a-co-si-z-nich-odniest">Štyri incidenty z decembra a čo si z nich odniesť</a></li>
+<li><a href="#ake-incidenty-hrozia-beznemu-e-shopu-a-firme">Aké incidenty hrozia bežnému e-shopu a firme</a></li>
+<li><a href="#kyberneticka-bezpecnost-na-prenajatej-platforme-a-na-vlastno">Kybernetická bezpečnosť na prenajatej platforme a na vlastnom riešení</a></li>
+<li><a href="#kontrolny-zoznam-dnes-v-januari-a-pravidelne">Kontrolný zoznam: dnes, v januári a pravidelne</a></li>
+<li><a href="#kyberneticky-utok-na-e-shop-co-robit-v-prvych-hodinach">Kybernetický útok na e-shop: čo robiť v prvých hodinách</a></li>
+<li><a href="#faq">Často kladené otázky</a></li>
+<li><a href="#zacnite-pristupmi">Začnite prístupmi</a></li>
+</ol>
+</nav>
+
+  <div itemprop="articleBody">
+<p>Národný bezpečnostný úrad 18. decembra 2026 vyzval firmy a úrady, aby pred sviatkami preverili svoje systémy. Deň predtým zatvoril po kybernetickom útoku všetky slovenské stanice Orlen a neznáma osoba sa dostala k časti údajov zákazníkov e-shopu Muziker. Ak máte e-shop alebo firemný web, ponúka sa otázka: máme niečo vypnúť?</p>
+<p>E-shop zvyčajne nie. Zabudnutú testovaciu verziu webu, účet bývalého kolegu alebo starý doplnok áno.</p>
+<p>V Starbomedii sa venujeme reklame a SEO, nie sme bezpečnostná firma. S prístupmi do reklamných účtov, webov a analytiky však pracujeme každý deň. Prešli sme pôvodné varovania úradov, vyjadrenia napadnutých firiem a návody platforiem a vybrali z nich to, čo zvládne bežný e-shop alebo menšia firma.</p>
+<p><strong>Upozornenie:</strong> článok je všeobecný prehľad verejných odporúčaní k 23. decembru 2026. Nenahrádza odborníka na kybernetickú bezpečnosť. Technické zásahy a riešenie konkrétneho incidentu s ním alebo so svojím správcom vždy vopred prejdite.</p>
+<h2 id="tl-dr">TL;DR</h2>
+<ul>
+<li><strong>Vypnúť e-shop NBÚ nežiada.</strong> Odporúča odpojiť systémy, ktoré na svoju úlohu internet nepotrebujú.</li>
+<li><strong>Rozhoduje rýchlosť.</strong> Útočníci používajú umelú inteligenciu na hľadanie slabých miest. Podľa NBÚ im môže stačiť niekoľko minút.</li>
+<li><strong>Slabé miesta sú väčšinou obyčajné:</strong> predvolené heslo, zabudnutá aplikácia, nepoužívaný účet, ktorý stále funguje.</li>
+<li><strong>Začnite štyrmi vecami:</strong> dvojstupňové overenie, zrušenie starých prístupov, aktualizácie a meno človeka, ktorý bude cez sviatky dostupný.</li>
+<li><strong>Pri zmene čísla účtu na faktúre zavolajte dodávateľovi</strong> na číslo, ktoré už poznáte.</li>
+<li><strong>Pri úniku osobných údajov plynie lehota.</strong> Ak je pravdepodobné riziko pre ľudí, porušenie sa oznamuje úradu do 72 hodín od zistenia.</li>
+</ul>
+<h2 id="co-sa-deje-a-preco-prave-teraz">Čo sa deje a prečo práve teraz</h2>
+<p>Od 14. do 22. decembra vyšli štyri varovania, ktoré hovoria veľmi podobné veci:</p>
+<table>
+<thead><tr><th>Dátum</th><th>Kto</th><th>Na čo upozornil</th></tr></thead>
+<tbody>
+<tr><td>14. 12. 2026</td><td><a href="https://www.sk-cert.sk/sk/mimoriadne-varovanie-pred-zvysenym-rizikom-kybernetickych-utokov-202612/index.html" title="SK-CERT" target="_blank" rel="noopener noreferrer">SK-CERT</a> (centrum kybernetickej bezpečnosti pri NBÚ)</td><td>Aktívne zneužívané chyby v rozšírených technológiách, napríklad v PHP, NGINX a Apache</td></tr>
+<tr><td>16. 12. 2026</td><td><a href="https://cert.europa.eu/blog/close-the-doors-before-the-break" title="CERT-EU" target="_blank" rel="noopener noreferrer">CERT-EU</a> (tím pre inštitúcie EÚ)</td><td>Útoky, ktoré umelá inteligencia vedie takmer samostatne</td></tr>
+<tr><td>18. 12. 2026</td><td><a href="https://www.nbu.gov.sk/upozornenie-nbu-organizacie-by-mali-bezodkladne-preverit-a-obmedzit-svoje-systemy/" title="NBÚ" target="_blank" rel="noopener noreferrer">NBÚ</a></td><td>Menej ľudí v práci počas sviatkov a vyššie riziko incidentov</td></tr>
+<tr><td>22. 12. 2026</td><td><a href="https://www.acn.gov.it/portale/w/festivita-natalizie-l-agenzia-per-la-cybersicurezza-nazionale-rilancia-l-allerta-sugli-attacchi-fatti-con-l-intelligenza-artificiale-agentica-" title="ACN" target="_blank" rel="noopener noreferrer">ACN</a> (talianska agentúra)</td><td>Riziko aj pre malé a stredné firmy, nielen pre veľké organizácie</td></tr>
+</tbody>
+</table>
+<p>WordPress, PrestaShop aj Magento sú napísané v PHP a zvyčajne bežia na serveroch Apache alebo NGINX. Varovanie SK-CERT je určené najmä prevádzkovateľom základných služieb, no aj iným organizáciám. Firme s vlastným webom sa oplatí spýtať správcu, či sa jej týka.</p>
+<h3 id="kyberneticky-utok-s-pomocou-ai-nova-je-rychlost-nie-technika">Kybernetický útok s pomocou AI: nová je rýchlosť, nie technika</h3>
+<p>CERT-EU opisuje techniky ako staré známe. Zmenila sa rýchlosť a rozsah. Podľa jeho skúseností dnes nástroje s umelou inteligenciou vyskúšajú aj drobné slabiny, ktorým sa predtým nikto nevenoval.</p>
+<p>Medzi „dverami“, ktorými útočníci prechádzajú, CERT-EU menuje predvolené heslo, zabudnutú aplikáciu dostupnú z internetu, nepoužívaný účet, ktorý stále funguje, a prístupový kľúč ponechaný na nesprávnom mieste.</p>
+<h2 id="co-nbu-a-sk-cert-odporucaju-a-co-neodporucaju">Čo NBÚ a SK-CERT odporúčajú a čo neodporúčajú</h2>
+<p>Z niektorých titulkov sa mohlo zdať, že treba vypnúť všetko. V <a href="https://www.nbu.gov.sk/upozornenie-nbu-organizacie-by-mali-bezodkladne-preverit-a-obmedzit-svoje-systemy/" title="upozornení NBÚ" target="_blank" rel="noopener noreferrer">upozornení NBÚ</a> to nie je. Úrad odporúča zvážiť, ktoré systémy cez sviatky naozaj potrebujete, a odpojiť alebo vypnúť tie, ktoré na svoju úlohu internet nepotrebujú.</p>
+<p>E-shopy NBÚ výslovne nespomína. E-shop však internet na svoju úlohu potrebuje, takže podľa nás do tejto skupiny nepatrí. Tabuľka je náš výklad odporúčaní NBÚ a SK-CERT pre bežnú firmu:</p>
+<table>
+<thead><tr><th>Systém</th><th>Potrebuje internet?</th><th>Čo s ním cez sviatky</th></tr></thead>
+<tbody>
+<tr><td>E-shop alebo firemný web</td><td>Áno</td><td>Nechať bežať, aktualizovaný a s dostupným správcom</td></tr>
+<tr><td>Administrácia vlastného webu</td><td>Len pre pár ľudí</td><td>Obmedziť prístup, zapnúť dvojstupňové overenie</td></tr>
+<tr><td>Testovacia alebo stará verzia webu</td><td>Zvyčajne nie</td><td>Vypnúť, alebo aspoň zamknúť heslom</td></tr>
+<tr><td>Vzdialený prístup do firemnej siete</td><td>Podľa potreby</td><td>Nevystavovať priamo na internet, používať VPN</td></tr>
+<tr><td>Interný server či evidencia v prázdnej kancelárii</td><td>Zvyčajne nie</td><td>Odpojiť, ak ho nikto nebude používať</td></tr>
+</tbody>
+</table>
+<p><strong>Jedna výnimka platí aj pre e-shop.</strong> Ak sa objaví závažná chyba v systéme, na ktorom beží, a oprava ešte neexistuje alebo ju nemáte nasadenú, NBÚ odporúča zvážiť dočasné odstavenie. Rozhodnite o tom so správcom webu. CERT-EU k tomu dodáva, že niekoľkohodinová preventívna odstávka stojí oveľa menej než útok, ktorý službu vyradí na týždne.</p>
+<p>NBÚ zdôrazňuje aj organizačnú vec: firma má mať vopred určeného človeka, ktorý na incident zareaguje aj počas sviatkov a môže systém odstaviť. Pri malom e-shope to môže byť majiteľ s telefónnym číslom na správcu webu a hosting.</p>
+<h2 id="styri-incidenty-z-decembra-a-co-si-z-nich-odniest">Štyri incidenty z decembra a čo si z nich odniesť</h2>
+<p>Vybrali sme prípady, ku ktorým existuje vyjadrenie samotnej firmy. Stav je k 23. decembru 2026 a vyšetrovanie sa môže posunúť.</p>
+<table>
+<thead><tr><th>Firma</th><th>Čo je potvrdené</th><th>Ponaučenie pre bežný e-shop</th></tr></thead>
+<tbody>
+<tr><td>Muziker</td><td>Neoprávnený prístup k časti údajov zákazníkov, 17. 12.</td><td>Pripravte si, ako odhlásite zákazníkov a čo im napíšete</td></tr>
+<tr><td>IKEA</td><td>Únik u externého poskytovateľa recenzií</td><td>Spíšte si, kto má údaje vašich zákazníkov</td></tr>
+<tr><td>Heureka Group</td><td>Neoprávnený prístup do časti systémov pre e-shopy, 18. 12.</td><td>Majte prehľad o prepojeniach a kľúčoch</td></tr>
+<tr><td>Orlen</td><td>Útok na poľský koncern, 17. 12. zatvorené stanice na Slovensku</td><td>Majte plán, ako fungovať bez systému</td></tr>
+</tbody>
+</table>
+<h3 id="muziker-podvodna-sms-moze-obsahovat-spravne-udaje">Muziker: podvodná SMS môže obsahovať správne údaje</h3>
+<p>Neznáma osoba získala 17. decembra prístup k časti údajov zákazníkov. Išlo o mená, kontakty, adresy a objednávky, v niektorých prípadoch aj o heslá v nečitateľnej forme a čísla účtov z reklamácií (<a href="https://news.refresher.sk/218926-Slovensky-e-shop-Muziker-hlasi-unik-dat-zakaznikov-Utocnik-sa-dostal-k-adresam-aj-cislam-uctov" title="Refresher" target="_blank" rel="noopener noreferrer">Refresher</a>, <a href="https://www.pravda.sk/spravy/domace/clanok/2103435-zakaznici-znameho-e-shopu-by-mali-spozorniet-hackeri-sa-dostali-k-ich-udajom-hrozia-aj-podvodne-spravy" title="Pravda" target="_blank" rel="noopener noreferrer">Pravda</a>). Platobných kariet sa incident podľa firmy netýka. Počet dotknutých ľudí ani spôsob prieniku firma neuviedla.</p>
+<p>Muziker prístup zablokoval, odhlásil všetkých zákazníkov, zrušil odkazy na obnovenie hesla a informoval banky aj Úrad na ochranu osobných údajov. Zákazníkov upozornil, že aj podvodná SMS o doplatku za doručenie môže obsahovať správne údaje o objednávke.</p>
+<p>So správcom si vopred dohodnite, ako sa dajú vo vašom e-shope naraz odhlásiť všetci zákazníci a kto to pri incidente urobí.</p>
+<h3 id="ikea-udaje-unikli-u-dodavatela-recenzii">IKEA: údaje unikli u dodávateľa recenzií</h3>
+<p>IKEA potvrdila narušenie u externého poskytovateľa hodnotení a recenzií (<a href="https://www.denik.cz/cesko/ikea-muziker-heureka-hackeri-zautocili-na-e-shopy-unikla-data-zakazniku/" title="Deník.cz" target="_blank" rel="noopener noreferrer">Deník.cz</a>). Týka sa mien či prezývok, e-mailov a údajov o objednávkach, ku ktorým zákazníci napísali recenziu v roku 2024 alebo skôr.</p>
+<p>Bežný e-shop posiela údaje zákazníkov viacerým službám: na recenzie, mailing, doručenie, účtovníctvo. Ak niektorú nepoužívate, zrušte prepojenie a požiadajte o vymazanie údajov.</p>
+<h3 id="heureka-group-utok-na-systemy-pre-internetove-obchody">Heureka Group: útok na systémy pre internetové obchody</h3>
+<p>Heureka Group zaznamenala 18. decembra neoprávnený prístup do časti systémov, ktoré slúžia internetovým obchodom. Podľa <a href="https://heureka.group/cs/p/bezpecnostni-incident-v-systemech-pro-internetove-obchody" title="vyjadrenia firmy" target="_blank" rel="noopener noreferrer">vyjadrenia firmy</a> sa týkal obmedzeného počtu obchodov, tie firma kontaktovala priamo a nikto neprišiel o peniaze. Službu Heureka Marketplace po opravách znovu spustila 23. decembra.</p>
+<p>Prehľad o tom, aké prístupové kľúče ste vydali externým službám, sa hodí aj obchodu, ktorého sa incident netýkal.</p>
+<h3 id="orlen-vypadok-zatvoril-aj-prevadzky">Orlen: výpadok zatvoril aj prevádzky</h3>
+<p>Orlen po útoku zatvoril všetky čerpacie stanice na Slovensku (<a href="https://spravy.stvr.sk/2026/12/orlen-zatvoril-vsetky-cerpacie-stanice-na-slovensku-dovodom-je-kyberneticky-utok/" title="STVR" target="_blank" rel="noopener noreferrer">STVR</a>). Samoobslužné obnovil do soboty 19. decembra, prvých šesť obsluhovaných otvoril v nedeľu (<a href="https://www.ta3.com/slovensko/clanok/1089289/orlen-po-kyberutoku-obnovil-samoobsluzne-pumpy-velke-stanice-s-obchodmi-zostavaju-zatvorene" title="ta3" target="_blank" rel="noopener noreferrer">ta3</a>). V médiách sa objavilo podozrenie na ruských hackerov. Potvrdené nie je.</p>
+<p>Pre e-shop je užitočná otázka: ako vybavíte objednávky, ak dva dni nepôjde skladový systém? SK-CERT odporúča mať funkčné plány obnovy a overiť si, že v praxi fungujú.</p>
+<h2 id="ake-incidenty-hrozia-beznemu-e-shopu-a-firme">Aké incidenty hrozia bežnému e-shopu a firme</h2>
+<h3 id="hacknuty-reklamny-ucet-na-googli-alebo-facebooku">Hacknutý reklamný účet na Googli alebo Facebooku</h3>
+<p>Reklamný účet má uloženú platobnú kartu, históriu a dôveru platformy. Spoločnosť <a href="https://www.mimecast.com/resources/threat-intelligence/ad-account-theft/" title="Mimecast" target="_blank" rel="noopener noreferrer">Mimecast</a>, ktorá krádeže účtov sleduje štyri roky, upozorňuje, že útočníci často stoja viac o samotný účet než o rozpočet. Starší účet s čistou históriou sa dá predať.</p>
+<p>Po prevzatí si útočník pridá vlastných správcov a spustí svoje reklamy. Získať firemný účet Meta späť môže podľa Mimecastu trvať mesiace.</p>
+<p>Čo skontrolovať:</p>
+<ul>
+<li><strong>Dvojstupňové overenie pre všetkých.</strong> V Meta Business Suite ho zapnete v <a href="https://www.facebook.com/business/help/280940009201586" title="nastaveniach portfólia" target="_blank" rel="noopener noreferrer">nastaveniach portfólia</a> voľbou pre každého, nielen pre správcov.</li>
+<li><strong>Aspoň dvaja ľudia s plnou kontrolou.</strong> <a href="https://www.facebook.com/business/help/216940652189296" title="Meta" target="_blank" rel="noopener noreferrer">Meta</a> to odporúča, aby firma o prístup neprišla s odchodom jedného človeka.</li>
+<li><strong>Zoznam ľudí a správcovských účtov.</strong> <a href="https://support.google.com/google-ads/answer/2375456?hl=en" title="Google" target="_blank" rel="noopener noreferrer">Google</a> radí pravidelne kontrolovať prístupy, odstrániť neaktívnych používateľov a dať každému len najnižší potrebný prístup.</li>
+<li><strong>Povolené e-mailové domény v Google Ads.</strong> Nastavenie zabráni pozvaniu ľudí s adresou mimo vašej firmy. Ak vám účet spravuje agentúra, najprv sa s ňou dohodnite.</li>
+</ul>
+<p>Agentúre dávajte prístup cez jej správcovský účet, nie svoje heslo. Čo všetko si s ňou dohodnúť vopred, sme spísali v článku <a href="https://starbomedia.sk/ako-vybrat-ppc-agenturu-checklist-2026" title="ako vybrať PPC agentúru">ako vybrať PPC agentúru</a>.</p>
+<h3 id="phishing-falosne-vyzvy-o-zablokovanom-ucte">Phishing: falošné výzvy o zablokovanom účte</h3>
+<p>Phishing je podvod, pri ktorom sa útočník vydáva za dôveryhodnú firmu a chce od vás prihlasovacie údaje. Správcom stránok chodí typicky správa o porušení pravidiel s odkazom na „odvolanie“ a krátkou lehotou. V scenári, ktorý opisuje Mimecast, je to 24 hodín.</p>
+<p>Portál HOAX.sk upozornil na takéto správy v Messengeri od údajnej podpory Meta (<a href="https://www.startitup.sk/tisice-slovakov-na-ne-denne-naletia-facebook-zaplavuju-manipulativne-prispevky-ktore-ta-dojmu-a-potom-okradnu/" title="Startitup" target="_blank" rel="noopener noreferrer">Startitup</a>, apríl 2025). Podľa neho Meta varovania cez Messenger neposiela, skutočné upozornenie nájdete po prihlásení do účtu. Google zasa uvádza, že vás kontaktuje len z domény @google.com.</p>
+<p><strong>Najjednoduchšia obrana je neklikať.</strong> Otvorte si účet sami, cez uloženú záložku alebo ručne zadanú adresu. Ak je problém skutočný, uvidíte ho tam.</p>
+<p>Overovací kód sám osebe nestačí. V scenári Mimecastu ho obeť zadala do falošnej stránky spolu s heslom. SK-CERT odporúča vyhnúť sa kódom cez SMS a voliť spôsoby odolné voči takémuto podvodu, napríklad fyzický bezpečnostný kľúč.</p>
+<h3 id="faktura-so-zmenenym-cislom-uctu">Faktúra so zmeneným číslom účtu</h3>
+<p>Podvodník sa dostane do e-mailovej komunikácie a pošle faktúru v mene dodávateľa. Zmenené je len číslo účtu (<a href="https://touchit.sk/pozor-na-falosne-faktury-firmy-mozu-prist-o-desat-tisice/674067/" title="TOUCHIT" target="_blank" rel="noopener noreferrer">TOUCHIT</a> podľa VÚB). Faktúra môže byť inak na nerozoznanie od pravej.</p>
+<p>Každú zmenu účtu si overte telefonicky. <a href="https://www.europol.europa.eu/sites/default/files/documents/sk_0.pdf" title="Europol" target="_blank" rel="noopener noreferrer">Europol</a> upozorňuje na dôležitý detail: nepoužívajte kontakt z listu alebo e-mailu, ktorý o zmenu žiada, ale údaje z predchádzajúcej komunikácie. Od určitej sumy sa oplatí, aby platbu schvaľovali dvaja ľudia.</p>
+<p>Rovnako postupujte pri súrnej prosbe „od šéfa“. Talianska ACN radí overiť neobvyklú žiadosť iným kanálom aj vtedy, keď ju sprevádza hlas alebo video. Aj tie dnes dokáže vytvoriť umelá inteligencia.</p>
+<h3 id="unik-osobnych-udajov-zakaznikov">Únik osobných údajov zákazníkov</h3>
+<p>K úniku nemusí dôjsť na vašom webe. Údaje môžu uniknúť u dodávateľa, z prevzatej e-mailovej schránky alebo z exportu objednávok, ktorý ostal v zdieľanom priečinku. Čím menej údajov držíte, tým menej ich môže uniknúť.</p>
+<p>Prejdite si exporty a zdieľané tabuľky a zmažte tie, ktoré už nepotrebujete a nemusíte ich uchovávať zo zákona. Povinnosti po úniku opisujeme nižšie, v časti o prvých hodinách.</p>
+<h3 id="neaktualizovany-web-a-doplnky">Neaktualizovaný web a doplnky</h3>
+<p>NBÚ odporúča nasadiť bezpečnostné opravy čo najskôr, najmä na systémoch dostupných z internetu. Dokumentácia <a href="https://developer.wordpress.org/advanced-administration/security/hardening/" title="WordPressu" target="_blank" rel="noopener noreferrer">WordPressu</a> odporúča používať najnovšiu verziu, aktualizovať doplnky a tie, ktoré nepoužívate, zmazať.</p>
+<p>Aktuálny príklad je Magento a Adobe Commerce. Adobe vydalo 7. septembra opravu chyby CVE-2026-75650, ktorú útočníci už zneužívali. Samotná oprava nestačí: <a href="https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/announcements/commerce-apsb26-146" title="Adobe" target="_blank" rel="noopener noreferrer">Adobe</a> žiada vymeniť aj šifrovací kľúč a prístupové údaje, ktoré ním boli chránené, vrátane tých k platobnej bráne. Ak máte e-shop na Magente, spýtajte sa správcu na bulletin APSB26-146.</p>
+<h3 id="pristupy-byvalych-ludi-a-dodavatelov">Prístupy bývalých ľudí a dodávateľov</h3>
+<p>Kolega odišiel pred dvoma rokmi, agentúra sa zmenila, grafik potreboval prístup na týždeň. Účty pritom ľahko ostanú aktívne. NBÚ aj SK-CERT odporúčajú nepoužívané účty odstrániť a preveriť, kam sa dostanú dodávatelia.</p>
+<p>Skontrolujte aspoň tieto miesta: administráciu webu, hosting a doménu, firemný e-mail, Google Ads, Meta, Google Analytics, Search Console, Merchant Center a mailingový nástroj. Spoločné heslo, ktoré pozná viac ľudí, nahraďte samostatnými účtami.</p>
+<h3 id="zabudnute-testovacie-weby">Zabudnuté testovacie weby</h3>
+<p>Pri redizajne vzniká kópia webu na adrese typu test.vasweb.sk. Po spustení sa na ňu ľahko zabudne, aktualizácie sa zastavia a v databáze môžu ostať skutočné objednávky.</p>
+<p>Zákaz v súbore robots.txt nie je ochrana. <a href="https://developers.google.com/search/docs/crawling-indexing/robots/intro?hl=en" title="Google" target="_blank" rel="noopener noreferrer">Google</a> výslovne píše, že na skrytie stránky treba iný spôsob, napríklad heslo. Nepotrebnú kópiu zrušte aj s databázou. Predtým si so správcom overte, že na nej nič nezávisí.</p>
+<h2 id="kyberneticka-bezpecnost-na-prenajatej-platforme-a-na-vlastno">Kybernetická bezpečnosť na prenajatej platforme a na vlastnom riešení</h2>
+<p>Zoznam úloh závisí od toho, na čom web beží. Na prenajatej platforme sa o jadro systému a servery stará prevádzkovateľ. Uvádza to <a href="https://www.shoptet.sk/prenajom-e-shopov/" title="Shoptet" target="_blank" rel="noopener noreferrer">Shoptet</a> aj <a href="https://help.shopify.com/en/manual/privacy-and-security/account-security/compliance-reports" title="Shopify" target="_blank" rel="noopener noreferrer">Shopify</a>. Vám ostávajú prístupy, doplnky a údaje. Pri vlastnom riešení (WordPress s WooCommerce, PrestaShop, Magento) je na vás alebo na vašom správcovi všetko.</p>
+<table>
+<thead><tr><th>Oblasť</th><th>Prenajatá platforma</th><th>Vlastné riešenie</th></tr></thead>
+<tbody>
+<tr><td>Aktualizácie jadra a servera</td><td>Prevádzkovateľ</td><td>Vy alebo správca</td></tr>
+<tr><td>Doplnky a prepojenia</td><td>Vy</td><td>Vy alebo správca</td></tr>
+<tr><td>Úpravy šablóny a vložené kódy</td><td>Vy</td><td>Vy alebo správca</td></tr>
+<tr><td>Zálohy</td><td>Overte si, čo prevádzkovateľ zálohuje a vie obnoviť</td><td>Vy alebo správca</td></tr>
+<tr><td>Účty, heslá, dvojstupňové overenie</td><td>Vy</td><td>Vy</td></tr>
+<tr><td>Reklamné účty, e-mail, faktúry</td><td>Vy</td><td>Vy</td></tr>
+</tbody>
+</table>
+<h3 id="shoptet-a-shopify-zacnite-uctami-spravcov">Shoptet a Shopify: začnite účtami správcov</h3>
+<p>V <a href="https://podpora.shoptet.sk/spravcovia-obchodu/" title="Shoptete" target="_blank" rel="noopener noreferrer">Shoptete</a> otvorte Nastavenia → Administrácia → Správcovia obchodu. Pri každom účte vidíte úroveň oprávnenia, či má zapnuté dvojfázové overenie a kedy sa naposledy prihlásil. V rovnakej časti je zoznam prihlásení a log akcií za posledných 90 dní. Dvojfázové overenie je povinné len pre účty typu Partner, Shoptet ho však odporúča všetkým.</p>
+<p><a href="https://help.shopify.com/en/manual/privacy-and-security/account-security" title="Shopify" target="_blank" rel="noopener noreferrer">Shopify</a> chce, aby mal každý vlastný účet s konkrétnymi právami a majiteľ svoje prihlásenie s nikým nezdieľal. <a href="https://help.shopify.com/en/manual/your-account/users/security/two-step-authentication" title="Dvojstupňové overenie" target="_blank" rel="noopener noreferrer">Dvojstupňové overenie</a> môžete v nastaveniach používateľov vyžadovať. Spôsob overenia si potom každý nastaví na svojom účte.</p>
+<h3 id="wordpress-prestashop-a-magento-kto-je-vas-spravca">WordPress, PrestaShop a Magento: kto je váš správca?</h3>
+<p>Pri vlastnom riešení potrebujete poznať odpoveď na tri otázky:</p>
+<ol>
+<li>Kto aktualizuje systém a doplnky a ako rýchlo po vydaní opravy?</li>
+<li>Kde sú zálohy a kedy sa z nich naposledy skúšala obnova?</li>
+<li>Komu zavolať, keď web prestane fungovať v sobotu večer?</li>
+</ol>
+<p>CERT-EU odporúča opraviť systémy dostupné z internetu do jedného dňa od vydania opravy. NBÚ hovorí o nasadení čo najskôr, ideálne hneď po vydaní. Dohodnite si so správcom, kto opravy sleduje a ako rýchlo ich nasadí.</p>
+<p>Ak správcu nemáte a web nikto roky neaktualizoval, nájdite si ho.</p>
+<h2 id="kontrolny-zoznam-dnes-v-januari-a-pravidelne">Kontrolný zoznam: dnes, v januári a pravidelne</h2>
+<p>Zoznam si môžete vytlačiť alebo poslať správcovi. Označili sme, čo sa týka len vlastného riešenia.</p>
+<h3 id="dnes-kym-ste-este-v-praci">Dnes, kým ste ešte v práci</h3>
+<ul class="checklist" style="list-style:none;padding-left:0">
+<li>☐ Zapnúť dvojstupňové overenie na e-maile, v administrácii webu, v Google a Meta účtoch.</li>
+<li>☐ Zrušiť prístupy ľuďom a firmám, s ktorými už nespolupracujete.</li>
+<li>☐ Určiť, kto je cez sviatky dostupný, a spísať mu kontakty na správcu webu, hosting a banku.</li>
+<li>☐ Povedať kolegom, že zmenu čísla účtu a súrne platby treba overiť telefonicky.</li>
+<li>☐ Vypnúť alebo zamknúť testovacie verzie webu a systémy, ktoré cez sviatky nikto nepotrebuje.</li>
+<li>☐ Vlastné riešenie: nainštalovať bezpečnostné aktualizácie a pred nimi spraviť zálohu.</li>
+<li>☐ Vlastné riešenie: overiť, že posledná záloha existuje a je uložená mimo servera s webom.</li>
+</ul>
+<p>CERT-EU odporúča mať pri rýchlom nasadzovaní opráv pripravené testovanie aj návrat k predošlej verzii. Aktualizáciu preto nerobte bez zálohy a bez správcu.</p>
+<h3 id="v-januari-ked-je-na-to-pokoj">V januári, keď je na to pokoj</h3>
+<ul class="checklist" style="list-style:none;padding-left:0">
+<li>☐ Spísať všetky systémy, domény, testovacie weby a kto za ne zodpovedá.</li>
+<li>☐ Spísať dodávateľov, ktorí majú údaje vašich zákazníkov, a zrušiť nepotrebné prepojenia.</li>
+<li>☐ Nahradiť spoločné heslá samostatnými účtami a zaviesť správcu hesiel.</li>
+<li>☐ Odstrániť nepoužívané doplnky, šablóny a staré prístupové kľúče.</li>
+<li>☐ Vyskúšať obnovu webu zo zálohy.</li>
+<li>☐ Skontrolovať so správcom e-mailu nastavenie SPF a DKIM, ktoré sťažujú posielanie správ vo vašom mene.</li>
+<li>☐ Napísať jednostranový plán: komu volať, čo vypnúť, čo povedať zákazníkom.</li>
+</ul>
+<h3 id="pravidelne">Pravidelne</h3>
+<ul class="checklist" style="list-style:none;padding-left:0">
+<li>☐ Priebežne: bezpečnostné opravy systému a doplnkov hneď po vydaní.</li>
+<li>☐ Kontrola, kto má prístup do webu a reklamných účtov, a pohľad do histórie zmien.</li>
+<li>☐ Hlásenia v Search Console, časť Bezpečnostné problémy.</li>
+<li>☐ Plánovaná skúška obnovy zo zálohy.</li>
+<li>☐ Pri odchode človeka alebo zmene dodávateľa: zrušenie prístupov.</li>
+</ul>
+<p>Ako často kontroly robiť, si dohodnite so správcom podľa toho, ako váš web funguje. <a href="https://support.google.com/webmasters/answer/9044101?hl=en" title="Search Console" target="_blank" rel="noopener noreferrer">Search Console</a> ukáže, ak Google na webe našiel napadnutý obsah alebo škodlivý kód. Ako ju nastaviť, nájdete v našom <a href="https://starbomedia.sk/google-search-console-navod" title="návode na Google Search Console">návode na Google Search Console</a>.</p>
+<h2 id="kyberneticky-utok-na-e-shop-co-robit-v-prvych-hodinach">Kybernetický útok na e-shop: čo robiť v prvých hodinách</h2>
+<p>Poradie sa môže líšiť podľa toho, čo sa stalo. Pri podvodnej platbe začnite bankou. <strong>Pri podozrení na útok na web alebo server volajte hneď na začiatku správcu alebo odborníka na kybernetickú bezpečnosť</strong> a kroky robte s ním. Zoznam nižšie je prehľad verejných odporúčaní, nie návod na každý prípad.</p>
+<ol>
+<li><strong>Zastavte šírenie, no nemažte stopy.</strong> SK-CERT odporúča zasiahnutý systém izolovať a zaistiť dôkazy. Pri útoku ransomwarom <a href="https://www.cisa.gov/stopransomware/ive-been-hit-ransomware" title="CISA" target="_blank" rel="noopener noreferrer">CISA</a> radí odpojiť zariadenie od siete a vypnúť ho len vtedy, keď sa odpojiť nedá. Vypnutím sa môžu stratiť dôkazy.</li>
+<li><strong>Zmeňte heslá z čistého zariadenia.</strong> Začnite e-mailom, cez ktorý sa dajú obnoviť ostatné účty. Britské <a href="https://www.ncsc.gov.uk/guidance/recovering-a-hacked-account" title="NCSC" target="_blank" rel="noopener noreferrer">NCSC</a> odporúča skontrolovať v ňom aj pravidlá preposielania a odhlásiť všetky zariadenia. Po vyčistení webu zmeňte heslá do jeho administrácie ešte raz, odporúča to aj <a href="https://wordpress.org/documentation/article/faq-my-site-was-hacked/" title="WordPress" target="_blank" rel="noopener noreferrer">WordPress</a>.</li>
+<li><strong>Vymeňte aj prístupové kľúče.</strong> CERT-EU upozorňuje, že jediný zabudnutý kľúč alebo účet útočníkovi stačí na návrat. Kľúče, ktoré mohli uniknúť, zneplatnite hneď priamo u danej služby, napríklad v platobnej bráne. Nové uložte na web až vtedy, keď je slabé miesto opravené.</li>
+<li><strong>Pri podvodnej platbe volajte hneď banke.</strong> Podvod nahláste aj polícii, a to aj vtedy, keď ste o peniaze neprišli. Radí to aj Europol.</li>
+<li><strong>Zapisujte si čas a kroky.</strong> Kedy ste problém zistili, čo ste videli, čo ste urobili. Budete to potrebovať pre platformu, políciu aj úrad.</li>
+<li><strong>Zistite, či boli dotknuté osobné údaje.</strong> Od toho závisia vaše povinnosti.</li>
+</ol>
+<figure>
+<img src="/blog/kyberneticka-bezpecnost-eshopu/prve-hodiny-po-utoku.webp" alt="Infografika: šesť krokov po kybernetickom útoku – zastaviť šírenie, zmeniť heslá, vymeniť kľúče, zavolať banke, zapisovať kroky, preveriť osobné údaje" loading="lazy" width="1200" height="675">
+<figcaption>Šesť krokov v prvých hodinách po kybernetickom útoku.</figcaption>
+</figure>
+<h3 id="ked-je-napadnuty-reklamny-ucet">Keď je napadnutý reklamný účet</h3>
+<p>V Google Ads účet čo najskôr <a href="https://support.google.com/google-ads/answer/9355975?hl=en" title="nahláste ako napadnutý" target="_blank" rel="noopener noreferrer">nahláste ako napadnutý</a>. Ak máte prístup, pripravte si z histórie zmien časy neoprávnených úprav a ID neznámych správcovských účtov. Ak Google neoprávnenú aktivitu potvrdí, účet dočasne pozastaví, odstráni neoprávnených používateľov a pošle záznam zmien správcom na schválenie. Kým o zázname nerozhodnete, v účte ručne nič neupravujte, úpravy sa neuložia.</p>
+<p>Pri účte Facebook alebo Instagram začnite na <a href="https://www.facebook.com/business/help/583427765324458" title="stránke Meta pre napadnuté účty" target="_blank" rel="noopener noreferrer">stránke Meta pre napadnuté účty</a>. V e-shope na Shopify kontaktujte priamo podporu platformy.</p>
+<p>Pozor na „špecialistov“ na obnovu účtu. Podľa Mimecastu sa na nich obete krádeží často obracajú a oni si pod zámienkou obnovy vypýtajú platbu vopred.</p>
+<h3 id="ked-unikli-osobne-udaje-72-hodin">Keď unikli osobné údaje: 72 hodín</h3>
+<p>Právne posúdenie patrí vášmu právnikovi alebo zodpovednej osobe pre ochranu údajov. Základné pravidlá podľa <a href="https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/obligations_en" title="Európskej komisie" target="_blank" rel="noopener noreferrer">Európskej komisie</a> sú tieto:</p>
+<ul>
+<li>Ak porušenie pravdepodobne predstavuje riziko pre práva a slobody ľudí, firma ho oznámi dozornému orgánu bez zbytočného odkladu, najneskôr do 72 hodín od zistenia.</li>
+<li>Ak je riziko vysoké, treba informovať aj dotknutých ľudí. Existujú výnimky, napríklad ak boli údaje účinne chránené.</li>
+<li>Ak údaje spracúvate pre inú firmu, oznámite jej každé porušenie.</li>
+</ul>
+<p>Na Slovensku je dozorným orgánom Úrad na ochranu osobných údajov. Porušenie prijíma cez <a href="https://dataprotection.gov.sk/sk/prevadzkovatelia/oznamenie-poruseni-ochrany-osobnych-udajov/" title="elektronický formulár" target="_blank" rel="noopener noreferrer">elektronický formulár</a> na portáli slovensko.sk. <strong>Portál má byť od 24. do 26. decembra 2026 nedostupný</strong> (<a href="https://www.teraz.sk/slovensko/nases-posilnuje-bezpecnost-slovensko/1017453-clanok.html" title="TASR" target="_blank" rel="noopener noreferrer">TASR</a>). Náhradný spôsob podania si zistite vopred, cez sviatky sa na úrad nemusíte dovolať.</p>
+<section id="faq">
+<h2>Často kladené otázky</h2>
+<details>
+<summary>Máme cez sviatky vypnúť e-shop?</summary>
+<p>Výzva NBÚ to nežiada. Odporúča odpojiť systémy, ktoré internet na svoju úlohu nepotrebujú, a e-shop ho potrebuje. Mal by však byť aktualizovaný a mať dostupného správcu. Dočasné odstavenie zvážte, ak sa objaví závažná chyba vo vašom systéme a nemáte nasadenú opravu.</p>
+</details>
+<details>
+<summary>Čo je kybernetická bezpečnosť?</summary>
+<p>Je to súbor opatrení, ktoré chránia systémy, siete a údaje pred útokom, výpadkom a zneužitím. V malej firme ide hlavne o prístupy, aktualizácie, zálohy a o to, aby ľudia rozpoznali podvodnú správu.</p>
+</details>
+<details>
+<summary>Čo je phishing a ako ho rozpoznať?</summary>
+<p>Phishing je podvodná správa, v ktorej sa útočník vydáva za banku, úrad alebo platformu a chce od vás citlivé údaje. Podľa <a href="https://www.eset.com/sk/phishing/" title="ESETu" target="_blank" rel="noopener noreferrer">ESETu</a> naň upozorňuje naliehavosť, nečakaná správa, žiadosť o osobné údaje a podozrivá doména odosielateľa. Chýbajúce pravopisné chyby nie sú zárukou, že je správa pravá.</p>
+</details>
+<details>
+<summary>Čo je ransomware a ako sa pred ním chrániť?</summary>
+<p>Ransomware je škodlivý program, ktorý zamkne zariadenie alebo zašifruje dáta a žiada výkupné. <a href="https://www.eset.com/sk/ransomware/" title="ESET" target="_blank" rel="noopener noreferrer">ESET</a> odporúča pravidelne zálohovať, mať aspoň jednu úplnú zálohu odpojenú od siete a udržiavať softvér aktuálny. Zaplatenie obnovu dát nezaručuje.</p>
+</details>
+<details>
+<summary>Čo je dvojfaktorové overenie a ktoré je najlepšie?</summary>
+<p>Pri prihlásení okrem hesla potvrdíte aj druhý údaj, napríklad kód z aplikácie. SK-CERT odporúča vyhnúť sa SMS a používať spôsoby odolné voči podvodom, napríklad fyzický kľúč. Google opisuje dvojstupňové overenie ako jednoduchý spôsob ochrany účtu pred krádežou hesla.</p>
+</details>
+<details>
+<summary>Čo robiť, keď mám hacknutý účet na Facebooku?</summary>
+<p>Začnite na stránke Meta pre napadnuté účty, zmeňte heslo k Facebooku aj k e-mailu a zapnite dvojstupňové overenie. Potom skontrolujte, kto má prístup do firemného portfólia, a pozrite spustené reklamy. Ak máte pri účte uloženú kartu, kontaktujte aj banku.</p>
+</details>
+<details>
+<summary>Kam nahlásiť kybernetický útok alebo phishing?</summary>
+<p>Incident môžete nahlásiť cez <a href="https://www.sk-cert.sk/sk/rady-a-navody/nahlasit-incident/index.html" title="formulár SK-CERT" target="_blank" rel="noopener noreferrer">formulár SK-CERT</a>, ktorý prijíma aj hlásenia od verejnosti. Podvod a krádež peňazí nahláste polícii a banke. Firmy, na ktoré sa vzťahuje zákon o kybernetickej bezpečnosti, majú vlastný spôsob hlásenia cez systém JISKB.</p>
+</details>
+<details>
+<summary>Ako často zálohovať e-shop?</summary>
+<p>Návody, z ktorých vychádzame, jednotný interval neurčujú. CISA odporúča zálohovať automaticky a pravidelne a obnovu skúšať. Konkrétny interval si dohodnite so správcom. SK-CERT odporúča pravidlo 3-2-1: podľa <a href="https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data" title="CISA" target="_blank" rel="noopener noreferrer">CISA</a> sú to tri kópie, na dvoch rôznych typoch úložiska a jedna mimo firmy.</p>
+</details>
+</section>
+<h2 id="zacnite-pristupmi">Začnite prístupmi</h2>
+<p>Ak máte dnes len pol hodiny, otvorte si zoznam ľudí s prístupom do webu, e-mailu a reklamných účtov. Zrušte tých, ktorí tam nemajú čo robiť, a ostatných požiadajte o dvojstupňové overenie.</p>
+<p>Ostatné úlohy si dajte do kalendára na druhý januárový týždeň, s menom človeka pri každej z nich.</p>
+<p><em>Stav informácií k 23. decembru 2026. Konkrétnu situáciu preberte s odborníkom na kybernetickú bezpečnosť, pri úniku osobných údajov aj s právnikom.</em></p>
+
+  </div>
+</article>
+
+<!-- Meta tagy pre CMS (vložiť do <head>) -->
+<!--
+<meta name="description" content="Kybernetická bezpečnosť po varovaní NBÚ: čo úrad odporúča, čo ukázali decembrové incidenty a kontrolný zoznam pre e-shopy a firmy.">
+<title>Kybernetická bezpečnosť e-shopu a firmy: čo urobiť teraz</title>
+<link rel="canonical" href="https://starbomedia.sk/kyberneticka-bezpecnost-eshopu">
+-->
+
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Kybernetická bezpečnosť e-shopu a firmy: čo urobiť dnes, v januári a pravidelne",
+    "description": "Kybernetická bezpečnosť po varovaní NBÚ: čo úrad odporúča, čo ukázali decembrové incidenty a kontrolný zoznam pre e-shopy a firmy.",
+    "datePublished": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "inLanguage": "sk",
+    "author": [
+      {
+        "@type": "Organization",
+        "name": "Starbomedia",
+        "url": "https://starbomedia.sk"
+      },
+      {
+        "@type": "Person",
+        "name": "Peter Štrbo",
+        "jobTitle": "CEO a zakladateľ, Starbomedia",
+        "url": "https://starbomedia.sk/tim-starbomedia",
+        "knowsAbout": [
+          "Google Ads",
+          "SEO",
+          "e-commerce"
+        ]
+      }
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "Starbomedia",
+      "url": "https://starbomedia.sk",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://starbomedia.sk/logo.png"
+      }
+    },
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://starbomedia.sk/blog/kyberneticka-bezpecnost-eshopu/hero-kyberneticka-bezpecnost-eshopu.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://starbomedia.sk/kyberneticka-bezpecnost-eshopu"
+    },
+    "keywords": "kybernetická bezpečnosť, kybernetický útok, phishing, ransomware, únik osobných údajov, bezpečnosť e-shopu, NBÚ, SK-CERT, dvojstupňové overenie"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Máme cez sviatky vypnúť e-shop?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Výzva NBÚ to nežiada. Odporúča odpojiť systémy, ktoré internet na svoju úlohu nepotrebujú, a e-shop ho potrebuje. Mal by však byť aktualizovaný a mať dostupného správcu. Dočasné odstavenie zvážte, ak sa objaví závažná chyba vo vašom systéme a nemáte nasadenú opravu."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Čo je kybernetická bezpečnosť?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Je to súbor opatrení, ktoré chránia systémy, siete a údaje pred útokom, výpadkom a zneužitím. V malej firme ide hlavne o prístupy, aktualizácie, zálohy a o to, aby ľudia rozpoznali podvodnú správu."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Čo je phishing a ako ho rozpoznať?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Phishing je podvodná správa, v ktorej sa útočník vydáva za banku, úrad alebo platformu a chce od vás citlivé údaje. Podľa ESETu naň upozorňuje naliehavosť, nečakaná správa, žiadosť o osobné údaje a podozrivá doména odosielateľa. Chýbajúce pravopisné chyby nie sú zárukou, že je správa pravá."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Čo je ransomware a ako sa pred ním chrániť?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ransomware je škodlivý program, ktorý zamkne zariadenie alebo zašifruje dáta a žiada výkupné. ESET odporúča pravidelne zálohovať, mať aspoň jednu úplnú zálohu odpojenú od siete a udržiavať softvér aktuálny. Zaplatenie obnovu dát nezaručuje."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Čo je dvojfaktorové overenie a ktoré je najlepšie?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pri prihlásení okrem hesla potvrdíte aj druhý údaj, napríklad kód z aplikácie. SK-CERT odporúča vyhnúť sa SMS a používať spôsoby odolné voči podvodom, napríklad fyzický kľúč. Google opisuje dvojstupňové overenie ako jednoduchý spôsob ochrany účtu pred krádežou hesla."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Čo robiť, keď mám hacknutý účet na Facebooku?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Začnite na stránke Meta pre napadnuté účty, zmeňte heslo k Facebooku aj k e-mailu a zapnite dvojstupňové overenie. Potom skontrolujte, kto má prístup do firemného portfólia, a pozrite spustené reklamy. Ak máte pri účte uloženú kartu, kontaktujte aj banku."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kam nahlásiť kybernetický útok alebo phishing?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Incident môžete nahlásiť cez formulár SK-CERT, ktorý prijíma aj hlásenia od verejnosti. Podvod a krádež peňazí nahláste polícii a banke. Firmy, na ktoré sa vzťahuje zákon o kybernetickej bezpečnosti, majú vlastný spôsob hlásenia cez systém JISKB."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Ako často zálohovať e-shop?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Návody, z ktorých vychádzame, jednotný interval neurčujú. CISA odporúča zálohovať automaticky a pravidelne a obnovu skúšať. Konkrétny interval si dohodnite so správcom. SK-CERT odporúča pravidlo 3-2-1: podľa CISA sú to tri kópie, na dvoch rôznych typoch úložiska a jedna mimo firmy."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Domov",
+        "item": "https://starbomedia.sk/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://starbomedia.sk/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Kybernetická bezpečnosť e-shopu a firmy: čo urobiť dnes, v januári a pravidelne"
+      }
+    ]
+  }
+]
+</script>
