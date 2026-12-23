@@ -1,0 +1,338 @@
+<article class="ucp-article" itemscope="" itemtype="https://schema.org/Article">
+
+  <nav aria-label="Obsah článku">
+<h2>Obsah článku</h2>
+<ol>
+<li><a href="#co-je-ard-agentic-resource-discovery">Čo je ARD (Agentic Resource Discovery)</a></li>
+<li><a href="#co-obsahuje-subor-ard-json">Čo obsahuje súbor ard.json</a></li>
+<li><a href="#pomoze-ard-json-poziciam-v-googli">Pomôže ard.json pozíciám v Googli?</a></li>
+<li><a href="#kolko-webov-ard-pouziva">Koľko webov ARD používa</a></li>
+<li><a href="#co-sme-zistili-na-weboch-klientov-a-v-registroch">Čo sme zistili na weboch klientov a v registroch</a></li>
+<li><a href="#ard-ucp-webmcp-a-llms-txt-aky-je-medzi-nimi-rozdiel">ARD, UCP, WebMCP a llms.txt: aký je medzi nimi rozdiel</a></li>
+<li><a href="#kedy-ma-ard-pre-firmu-zmysel">Kedy má ARD pre firmu zmysel</a></li>
+<li><a href="#co-urobit-namiesto-ard-json">Čo urobiť namiesto ard.json</a></li>
+<li><a href="#faq">Často kladené otázky</a></li>
+</ol>
+</nav>
+
+  <div itemprop="articleBody">
+<p>Na LinkedIne sa v decembri šíri príspevok, že Google práve vydal nový štandard ARD. Podľa neho má byť súbor <code>ard.json</code> akýmsi robots.txt a sitemapou pre AI agentov. Súbor naozaj existuje, stoja za ním Google, Microsoft aj Amazon a od 17. decembra 2026 má prvú ostrú verziu špecifikácie. Väčšina e-shopov ho však podľa nás zatiaľ nepotrebuje.</p>
+<p>My v Starbomedia sme si prečítali celú špecifikáciu, skontrolovali vyše 20 webov našich klientov a vyskúšali, čo nájdu vyhľadávače, ktoré s ARD už pracujú. V článku nájdete, na čo súbor slúži, kedy sa oplatí a čo má pre e-shop v najbližších mesiacoch väčší zmysel.</p>
+<h2 id="tl-dr">TL;DR</h2>
+<ul>
+<li><strong>Súbor podľa ARD (Agentic Resource Discovery) je zoznam technických nástrojov, ktoré môže AI agent na vašom webe použiť,</strong> napríklad API na vyhľadávanie produktov. API je rozhranie, cez ktoré si dáta vymieňajú programy. Samotné produkty, články ani kategórie sa v ňom neuvádzajú.</li>
+<li><strong>Ak nemáte nástroj, ktorý môže cudzí AI agent zavolať, súbor nepotrebujete.</strong> Nemali by ste v ňom čo uviesť.</li>
+<li><strong>Na pozície v Googli nemá vplyv.</strong> Google v príručke píše, že podobné súbory Vyhľadávanie nepoužíva a viditeľnosti ani nepomôžu, ani neuškodia.</li>
+<li><strong>Používa ho zlomok webov.</strong> Z takmer 100 000 najnavštevovanejších domén malo začiatkom decembra <code>ard.json</code> 113 a <code>ai-catalog.json</code>, druhý názov toho istého katalógu, 217. Z webov našich klientov ho nemal ani jeden.</li>
+<li><strong>E-shopy na Shoptete už majú niečo praktickejšie:</strong> podporu UCP, cez ktorú vie agent pripraviť nákup. Prvé využitie má na českom Zboží.cz.</li>
+<li><strong>Ak súbor nasadíte, dajte rovnaký obsah na dve adresy:</strong> <code>/.well-known/ai-catalog.json</code> aj <code>/.well-known/ard.json</code>.</li>
+</ul>
+<h2 id="co-je-ard-agentic-resource-discovery">Čo je ARD (Agentic Resource Discovery)</h2>
+<p>ARD je otvorená špecifikácia, podľa ktorej firma na vlastnej doméne zverejní, aké služby ponúka AI agentom. Agent je program, ktorý za človeka nielen odpovedá, ale aj koná: vyhľadá produkt, overí dostupnosť alebo pripraví objednávku. Na to potrebuje nástroje a ARD rieši, ako ich nájde.</p>
+<p>Google ju <a href="https://developers.googleblog.com/announcing-the-agentic-resource-discovery-specification/" title="predstavil 17. júna 2026" target="_blank" rel="noopener noreferrer">predstavil 17. júna 2026</a> spolu s partnermi. <a href="https://raw.githubusercontent.com/ards-project/ard-spec/main/spec/ard.md" title="Verzia 1.0" target="_blank" rel="noopener noreferrer">Verzia 1.0</a> vyšla 17. decembra 2026 a medzi autormi sú ľudia z Googlu, Hugging Face a Amazonu. Prispeli aj Microsoft, GitHub, Cisco, Nvidia, Salesforce či Vercel. OpenAI a Anthropic, teda firmy za ChatGPT a Claude, v zozname prispievateľov nie sú.</p>
+<p>Do katalógu patria napríklad:</p>
+<ul>
+<li><strong>MCP server</strong> – rozhranie, cez ktoré sa AI aplikácia <a href="https://modelcontextprotocol.io/docs/getting-started/intro" title="pripojí k externému systému" target="_blank" rel="noopener noreferrer">pripojí k externému systému</a>, napríklad k vyhľadávaniu vo vašom katalógu,</li>
+<li><strong>iný AI agent</strong>, ktorému sa dá zadať úloha,</li>
+<li><strong>skill</strong> – balík inštrukcií, podľa ktorých agent zvládne konkrétnu činnosť,</li>
+<li><strong>bežné API</strong> s návodom pre programátorov.</li>
+</ul>
+<h3 id="ako-ard-funguje-v-styroch-krokoch">Ako ARD funguje v štyroch krokoch</h3>
+<ol>
+<li>Firma zverejní na svojej doméne katalóg, teda malý súbor vo formáte JSON.</li>
+<li>Registre, ktoré fungujú ako vyhľadávače pre agentov, katalóg prečítajú a zapíšu si ho do svojho zoznamu.</li>
+<li>Agent sa registra opýta bežnou vetou, čo potrebuje, a dostane zoradený zoznam nástrojov.</li>
+<li>Agent sa k vybranému nástroju pripojí priamo. ARD do samotného použitia už nezasahuje.</li>
+</ol>
+<figure>
+<img src="/blog/ard-agentic-resource-discovery/ako-funguje-ard.webp" alt="Schéma: firma zverejní katalóg, register ho zaindexuje, agent sa opýta registra a potom sa pripojí priamo k nástroju firmy" loading="lazy" width="1200" height="675">
+<figcaption>Ako funguje ARD: katalóg, register, agent a priame pripojenie k nástroju. Podľa špecifikácie ARD 1.0.</figcaption>
+</figure>
+<p>Dôležitý je druhý krok. Keď agent hľadá nový nástroj, pýta sa registra. Súbor priamo na vašom webe si načíta vtedy, keď už vašu doménu pozná. Kto vás nepozná a používa register, v ktorom nie ste, ten vás cez ARD nenájde.</p>
+<h2 id="co-obsahuje-subor-ard-json">Čo obsahuje súbor ard.json</h2>
+<p>Takto by mohol vyzerať katalóg obchodu s bežeckou obuvou, ktorý má vlastný MCP server na vyhľadávanie produktov. Obchod je vymyslený, štruktúru sme overili oproti oficiálnej schéme ARD.</p>
+<pre style="margin:16px 0 24px;overflow-x:auto;background:#f6f6f6;border:1px solid #dadce0;border-radius:8px;padding:16px;font-size:14px;line-height:1.5"><code class="language-json">{
+  "specVersion": "1.0",
+  "host": { "displayName": "Váš obchod" },
+  "entries": [
+    {
+      "identifier": "urn:air:vasobchod.sk:vyhladavanie",
+      "displayName": "Vyhľadávanie produktov vo Vašom obchode",
+      "type": "application/mcp-server-card+json",
+      "url": "https://www.vasobchod.sk/mcp/server-card.json",
+      "description": "Vyhľadá bežeckú obuv podľa veľkosti, ceny a dostupnosti na sklade.",
+      "representativeQueries": [
+        "nájdi bežecké topánky do 120 eur, veľkosť 43",
+        "ktoré trailové topánky sú skladom na Slovensku"
+      ]
+    }
+  ]
+}</code></pre>
+<p>Povinné sú podľa špecifikácie tri veci: <code>identifier</code> (stály názov záznamu), <code>type</code> (o aký druh nástroja ide) a buď <code>url</code>, alebo <code>data</code>. Prvé je odkaz na popis nástroja, druhé popis vložený priamo do súboru. Túto časť pripraví programátor.</p>
+<p>Pre nájdenie je najdôležitejšie pole <code>representativeQueries</code>. Je to dva až päť príkladov viet, ktorými by si človek nástroj vypýtal. Povinné nie je, ale záznam bez neho sa podľa špecifikácie vyhľadávaním nájsť nedá. Píšte doň reč zákazníka, nie interné názvy.</p>
+<h3 id="ard-json-alebo-ai-catalog-json">ard.json alebo ai-catalog.json?</h3>
+<p>Zverejnite rovnaký súbor pod oboma názvami. Odporúčanie sa počas roka 2026 dvakrát zmenilo a návody na internete sa rozchádzajú:</p>
+<table>
+<thead><tr><th>Kedy</th><th>Odporúčaný názov</th></tr></thead>
+<tbody>
+<tr><td>jún 2026, prvý návrh</td><td><code>ai-catalog.json</code></td></tr>
+<tr><td>august 2026, verzia 0.91</td><td><code>ard.json</code></td></tr>
+<tr><td>december 2026, verzia 1.0</td><td>nové weby <code>ai-catalog.json</code>, programy musia čítať oba</td></tr>
+</tbody>
+</table>
+<p>Mätie to aj oficiálne zdroje. <a href="https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/" title="Článok Googlu zo 14. decembra" target="_blank" rel="noopener noreferrer">Článok Googlu zo 14. decembra</a> ešte odporúča ako hlavný <code>ard.json</code>, tri dni nato vyšla verzia 1.0 s opačným odporúčaním pre nové weby. Rovnaký obsah na oboch adresách vyhovie obom.</p>
+<h2 id="pomoze-ard-json-poziciam-v-googli">Pomôže ard.json pozíciám v Googli?</h2>
+<p>Nie. Google v <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" title="príručke o optimalizácii pre AI vo vyhľadávaní" target="_blank" rel="noopener noreferrer">príručke o optimalizácii pre AI vo vyhľadávaní</a> píše, že na zobrazenie vo Vyhľadávaní vrátane jeho AI funkcií netreba vytvárať nové strojovo čitateľné súbory, teda súbory určené pre programy. Vyhľadávanie ich samo nepoužíva. Ak si ich vytvoríte pre iné služby, viditeľnosti to neuškodí ani nepomôže. ARD tam nie je spomenuté menovite, menuje sa llms.txt a „podobné súbory“.</p>
+<p>Zmätok vznikol okolo nástroja Lighthouse, ktorý kontroluje kvalitu webu. Od verzie 13.5 zo septembra 2026 vie skontrolovať aj ARD katalóg. Kontrola patrí do <a href="https://www.searchenginejournal.com/google-lighthouse-ai-agent-resource-discovery-audit/590274/" title="experimentálnej časti pre AI agentov" target="_blank" rel="noopener noreferrer">experimentálnej časti pre AI agentov</a>, oddelenej od SEO. Ak súbor nemáte, výsledok je „Not applicable“ a <a href="https://developer.chrome.com/docs/lighthouse/agentic-browsing/ard" title="skóre sa nezmení" target="_blank" rel="noopener noreferrer">skóre sa nezmení</a>.</p>
+<p><strong>Ak vám niekto pošle audit, v ktorom je chýbajúci <code>ard.json</code> označený ako chyba SEO, je to nesprávne.</strong> Pýtajte sa, aký nástroj má súbor popisovať.</p>
+<h3 id="citaju-ho-chatgpt-claude-alebo-gemini">Čítajú ho ChatGPT, Claude alebo Gemini?</h3>
+<p>Vyhlásenie, že by tieto aplikácie čítali ARD katalógy priamo z webov, sme v dokumentácii ich výrobcov nenašli. Zodpovedá tomu aj jediné meranie, ktoré poznáme. Poľská SEO špecialistka Ewelina Podrez-Siama <a href="https://podrez.pl/en/ard-json/" title="prešla záznamy servera na svojich 8 weboch" target="_blank" rel="noopener noreferrer">prešla záznamy servera na svojich 8 weboch</a>. Od 1. do 20. novembra zaznamenala 194 požiadaviek na oba súbory a 192 z nich spustili kontrolné nástroje Lighthouse a WebPageTest. Roboty ChatGPT, Claude, Gemini ani Perplexity si súbor nevypýtali ani raz, a to ani v prvých 18 dňoch decembra. Vtedy prišla jediná požiadavka z aplikácie Claude pre Windows.</p>
+<p>Ide o malú vzorku obsahových webov, ktoré súbor nemajú. O e-shope s vlastným MCP serverom veľa nehovorí.</p>
+<h2 id="kolko-webov-ard-pouziva">Koľko webov ARD používa</h2>
+<p>Spoločnosť Desvela každý mesiac kontroluje 100 000 najnavštevovanejších domén sveta. V <a href="https://desvela.ai/census/" title="decembrovom vydaní" target="_blank" rel="noopener noreferrer">decembrovom vydaní</a> so zberom z 2. decembra 2026 našla skutočný <code>ard.json</code> na 113 doménach a <code>ai-catalog.json</code> na 217, z toho 200 platných. Pre porovnanie, starší <code>llms.txt</code> malo 8 132 domén.</p>
+<figure>
+<img src="/blog/ard-agentic-resource-discovery/ard-rozsirenie-december-2026.webp" alt="Graf: llms.txt má 8 132 zo 100 000 najnavštevovanejších domén, ai-catalog.json 217 a ard.json 113" loading="lazy" width="1200" height="675">
+<figcaption>Počet domén so súbormi pre AI spomedzi 99 998 skontrolovaných. Zdroj: Desvela, december 2026.</figcaption>
+</figure>
+<p>Medzi tými, ktorí katalóg majú, sú GitHub, Fiverr, Notion alebo Shop.app od Shopify. Pozreli sme sa do katalógov GitHubu, Fiverru a Shop.app: každý obsahuje jediný záznam, odkaz na MCP server. Aj to ukazuje, pre koho je ARD určené. Najprv musí existovať nástroj, až potom má zmysel ho ohlásiť.</p>
+<h2 id="co-sme-zistili-na-weboch-klientov-a-v-registroch">Čo sme zistili na weboch klientov a v registroch</h2>
+<p>Dňa 23. decembra 2026 sme skontrolovali vyše 20 webov našich klientov, prevažne e-shopov, a aj ten náš. Hľadali sme oba názvy súboru, odkaz v kóde úvodnej stránky a riadok <code>Agentmap</code> v robots.txt, súbore s pokynmi pre roboty. Aj tak sa dá katalóg ohlásiť. <strong>ARD katalóg nemal ani jeden web, ani starbomedia.sk.</strong></p>
+<p>Potom sme sa na veľmi konkrétne veci opýtali troch verejných registrov: GitHub Agent Finder, Desvela a Ora. Pri každej otázke sme pozreli prvých päť výsledkov.</p>
+<table>
+<thead><tr><th>Otázka</th><th>Čo registre vrátili</th></tr></thead>
+<tbody>
+<tr><td>kúpiť masážny stôl online</td><td>ani jeden obchod s masážnymi stolmi; medzi výsledkami bola štatistika Katalánska aj periodická tabuľka prvkov</td></tr>
+<tr><td>kúpiť bežecké topánky na Slovensku</td><td>ani jeden obchod s topánkami; najbližšie bol organizátor trailových behov z Texasu</td></tr>
+<tr><td>SEO audit webu</td><td>v registri GitHubu päť nástrojov na kontrolu webu</td></tr>
+<tr><td>reporty z Google Ads</td><td>v registri GitHubu návody Googlu na prácu s Google Ads API</td></tr>
+</tbody>
+</table>
+<p>V našom teste sa registre osvedčili pri otázkach na nástroje, nie pri nákupe. Na naše dve nákupné otázky nevrátili ani jeden slovenský obchod. Test bol malý a výsledky registrov sa menia, berte ho ako snímku jedného dňa.</p>
+<p>Zaujímavý je práve ten Texas. Texas Outlaw Running organizuje behy a v katalógu má štyri záznamy: MCP server, nákupné rozhranie UCP, zoznam API a llms.txt. Register Desvela vrátil na otázku o bežeckých topánkach všetky štyri. Aj menšia firma sa teda do registra dostane, ak má čo ponúknuť. Zároveň je vidieť, že register zatiaľ nerozlíši predajcu topánok od organizátora pretekov.</p>
+<h2 id="ard-ucp-webmcp-a-llms-txt-aky-je-medzi-nimi-rozdiel">ARD, UCP, WebMCP a llms.txt: aký je medzi nimi rozdiel</h2>
+<p>Skratky sa ľahko pletú. Každá rieši niečo iné:</p>
+<table>
+<thead><tr><th>Čo to je</th><th>Na čo slúži</th><th>Kto to pre e-shop rieši</th></tr></thead>
+<tbody>
+<tr><td><strong>ARD</strong></td><td>aby agent zistil, že váš nástroj existuje</td><td>vývojár, ak nástroj máte</td></tr>
+<tr><td><strong>UCP</strong></td><td>aby agent v e-shope našiel produkt a pripravil nákup</td><td>e-shopová platforma</td></tr>
+<tr><td><strong>WebMCP</strong></td><td>aby agent v prehliadači použil funkcie otvorenej stránky</td><td>vývojár webu</td></tr>
+<tr><td><strong>llms.txt</strong></td><td>aby jazykový model dostal stručnú mapu obsahu</td><td>správca obsahu</td></tr>
+<tr><td><strong>produktový feed</strong></td><td>aby Google a porovnávače poznali produkty, ceny a dostupnosť</td><td>e-shop a agentúra</td></tr>
+</tbody>
+</table>
+<p>Podrobnejšie sme písali o <a href="https://starbomedia.sk/universal-commerce-protocol-ucp-od-google-co-to-znamena-pre-seo-a-e-commerce-v-roku-2026" title="UCP od Googlu">UCP od Googlu</a> aj o <a href="https://starbomedia.sk/webmcp-ako-pripravit-web-na-ai-agentov" title="WebMCP, ktoré máme nasadené na vlastnom webe">WebMCP, ktoré máme nasadené na vlastnom webe</a>.</p>
+<h3 id="preco-je-pre-e-shop-na-shoptete-zaujimavejsie-ucp">Prečo je pre e-shop na Shoptete zaujímavejšie UCP</h3>
+<p>UCP (Universal Commerce Protocol) je spoločný jazyk medzi AI agentom a pokladňou e-shopu. Shoptet <a href="https://blog.shoptet.cz/agentni-nakupovani/" title="10. novembra 2026 oznámil" target="_blank" rel="noopener noreferrer">10. novembra 2026 oznámil</a>, že ho zabudoval priamo do platformy, bez ohľadu na tarif a bez nastavovania. Pri kontrole sme to videli naživo: všetky e-shopy na Shoptete v našej vzorke mali verejný UCP profil, teda súbor, ktorým obchod oznamuje podporu UCP. Na jednom sme cez neho vyskúšali vyhľadávanie slova „olej“ a vrátilo produkty aj s cenami.</p>
+<p>Prvé využitie je na Zboží.cz. Zákazník klikne na „Připravit nákup“, AI pripraví objednávku s dopravou a údajmi a človek ju v e-shope skontroluje a zaplatí. Podľa <a href="https://www.mediaguru.cz/agentni-nakupovani-na-zbozi-cz-vyuziva-pres-ctyri-tisice-e-shopu" title="MediaGuru" target="_blank" rel="noopener noreferrer">MediaGuru</a> funkciu ponúka vyše 4 000 e-shopov. Seznam uvádza, že zákazníci s ňou dokončia objednávku približne dvakrát častejšie než pri bežnom prechode do e-shopu. Sú to interné dáta Seznamu a funkciu si môžu častejšie vyberať ľudia, ktorí už sú rozhodnutí. Prínos si overte na vlastných číslach.</p>
+<h2 id="kedy-ma-ard-pre-firmu-zmysel">Kedy má ARD pre firmu zmysel</h2>
+<p>Rozhodnúť sa dá podľa jednej otázky: <strong>máme verejný nástroj, ktorý môže cudzí AI agent zavolať?</strong></p>
+<table>
+<thead><tr><th>Vaša situácia</th><th>Čo urobiť s ARD</th></tr></thead>
+<tbody>
+<tr><td>E-shop bez UCP, verejného API a MCP servera</td><td>nič, sledovať vývoj</td></tr>
+<tr><td>E-shop na Shoptete s UCP</td><td>UCP sa do katalógu dá zapísať, zatiaľ to však nepovažujeme za potrebné; najprv ho využite na Zboží.cz, ak predávate v Česku</td></tr>
+<tr><td>E-shop alebo služba s verejným MCP serverom</td><td>zverejniť katalóg, ide o malý súbor</td></tr>
+<tr><td>Softvér, rezervačný systém alebo dáta s verejným API</td><td>zverejniť katalóg a sledovať registre</td></tr>
+<tr><td>Firemný web alebo blog</td><td>nič</td></tr>
+</tbody>
+</table>
+<p>Ak nástroj máte, samotný katalóg veľa práce nie je. Tvorca Drupalu Dries Buytaert ho k vyhľadávaniu na svojom blogu <a href="https://dri.es/helping-agents-discover-my-site-search-with-agentic-resource-discovery" title="pridal za menej ako hodinu" target="_blank" rel="noopener noreferrer">pridal za menej ako hodinu</a>. Popis API už mal hotový. O svojom blogu zároveň napísal, že ho pravdepodobne nepotrebuje, a väčší prínos čaká pri obchodoch, reštauráciách a úradoch.</p>
+<p>Drahšia časť je nástroj samotný: kto ho postaví, zabezpečí a bude udržiavať. <strong>Stavať MCP server len na to, aby ste mali čo dať do katalógu, neodporúčame.</strong></p>
+<h3 id="na-co-si-dat-pozor-pri-nasadeni">Na čo si dať pozor pri nasadení</h3>
+<ul>
+<li><strong>Katalóg je verejný.</strong> Uveďte v ňom iba to, čo má byť dostupné komukoľvek. Interné rozhrania doň nepatria.</li>
+<li><strong>ARD nerieši prihlásenie, práva ani limity.</strong> Tie musí mať na starosti samotný nástroj.</li>
+<li><strong>Vysoké skóre v registri nie je pečať kvality.</strong> Hovorí len, ako dobre záznam zodpovedá otázke.</li>
+<li><strong>Dve adresy, jeden obsah.</strong> Lighthouse od verzie 13.9 upozorní, ak sa súbory pod oboma názvami líšia.</li>
+</ul>
+<h2 id="co-urobit-namiesto-ard-json">Čo urobiť namiesto ard.json</h2>
+<p>Ak vás k téme priviedla obava, že vás AI nenájde, začnite pri veciach, ktoré majú účinok už dnes:</p>
+<ol>
+<li><strong>Skontrolujte produktový feed.</strong> Názvy, ceny, dostupnosť a parametre používa Google aj porovnávače. Postup je v článku o <a href="https://starbomedia.sk/optimalizacia-google-merchant-center-a-shopping-feedu-2026" title="optimalizácii Merchant Center a feedu">optimalizácii Merchant Center a feedu</a>.</li>
+<li><strong>Zmerajte, koľko ľudí z AI už chodí.</strong> V novembri 2026 tvorili na 50 weboch našich klientov kliky z AI Overviews a AI Mode 10,5 % všetkých klikov z Googlu. Ako to zistíte u seba, vysvetľuje náš <a href="https://starbomedia.sk/navstevnost-z-ai" title="článok o návštevnosti z AI">článok o návštevnosti z AI</a>.</li>
+<li><strong>Predávate v Česku cez Shoptet?</strong> Overte, či máte Sklik a Seznam Nákupy prepojené cez produktový feed. Je to podmienka nákupu, ktorý na Zboží.cz pripraví AI. Seznam ho sprístupňuje postupne.</li>
+<li><strong>Opýtajte sa dodávateľa e-shopu na UCP.</strong> Stačí jedna otázka: podporuje platforma UCP a odkedy?</li>
+</ol>
+<p>K ARD sa vráťte, keď nastane jedna z týchto zmien: vaša platforma ho začne podporovať sama, veľký asistent oznámi, že z registrov vyberá obchody, alebo si postavíte vlastný nástroj pre agentov.</p>
+<section id="faq">
+<h2>Často kladené otázky</h2>
+<details>
+<summary>Čo je ard.json?</summary>
+<p>Je to súbor, v ktorom firma podľa špecifikácie ARD (Agentic Resource Discovery) vymenuje nástroje použiteľné pre AI agentov, napríklad MCP server alebo API. Umiestňuje sa na adresu /.well-known/ard.json alebo /.well-known/ai-catalog.json. Produkty ani články sa v ňom neuvádzajú.</p>
+</details>
+<details>
+<summary>Je ard.json povinný?</summary>
+<p>Nie. ARD je dobrovoľná otvorená špecifikácia. Ak súbor nemáte, Lighthouse kontrolu označí ako „Not applicable“ a skóre sa nezmení.</p>
+</details>
+<details>
+<summary>Zlepší ard.json pozície v Googli alebo zobrazenie v AI Overviews?</summary>
+<p>Nie. Google uvádza, že nové strojovo čitateľné súbory Vyhľadávanie vrátane AI funkcií nepoužíva. Viditeľnosti ani nepomôžu, ani neuškodia.</p>
+</details>
+<details>
+<summary>Aký je rozdiel medzi ard.json a llms.txt?</summary>
+<p>llms.txt je stručná mapa obsahu webu pre jazykové modely. ard.json je zoznam nástrojov, ktoré môže agent zavolať. Jeden nenahrádza druhý.</p>
+</details>
+<details>
+<summary>Mám použiť názov ard.json alebo ai-catalog.json?</summary>
+<p>Najistejšie je zverejniť rovnaký obsah na oboch adresách. Verzia 1.0 odporúča novým webom ai-catalog.json a programom prikazuje čítať oba súbory.</p>
+</details>
+<details>
+<summary>Potrebuje ARD e-shop na Shoptete?</summary>
+<p>Dnes nie. Shoptet má zabudované UCP, ktoré agentovi umožní nájsť produkt a pripraviť nákup. Na strane Shoptetu netreba nič zapínať.</p>
+</details>
+<details>
+<summary>Čo je MCP server a má ho mať každý e-shop?</summary>
+<p>MCP server je rozhranie, cez ktoré sa AI aplikácia pripojí k vašim dátam alebo funkciám, napríklad k vyhľadávaniu produktov. Každý e-shop ho nepotrebuje. Zmysel má tam, kde existuje konkrétne využitie a niekto, kto ho bude udržiavať.</p>
+</details>
+</section>
+<p>Neviete, čo z toho sa týka vášho e-shopu? <a href="https://starbomedia.sk/kontakt" title="Napíšte nám">Napíšte nám</a>, pozrieme sa, čo vaša platforma podporuje a čo má pre vás zmysel riešiť ako prvé.</p>
+
+  </div>
+</article>
+
+<!-- Meta tagy pre CMS (vložiť do <head>) -->
+<!--
+<meta name="description" content="Agentic Resource Discovery od Googlu a partnerov: čo patrí do ard.json, prečo nezlepší pozície v Googli a kedy ho e-shop využije. S vlastným testom.">
+<title>ARD (ard.json): čo to je a či ho váš e-shop potrebuje</title>
+<link rel="canonical" href="https://starbomedia.sk/ard-agentic-resource-discovery">
+-->
+
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "ARD (ard.json): čo je Agentic Resource Discovery a či ho váš e-shop potrebuje",
+    "description": "Agentic Resource Discovery od Googlu a partnerov: čo patrí do ard.json, prečo nezlepší pozície v Googli a kedy ho e-shop využije. S vlastným testom.",
+    "datePublished": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "inLanguage": "sk",
+    "author": [
+      {
+        "@type": "Organization",
+        "name": "Starbomedia",
+        "url": "https://starbomedia.sk"
+      },
+      {
+        "@type": "Person",
+        "name": "Peter Štrbo",
+        "jobTitle": "CEO a zakladateľ, Starbomedia",
+        "url": "https://starbomedia.sk/tim-starbomedia",
+        "knowsAbout": [
+          "Google Ads",
+          "SEO",
+          "GEO",
+          "AI vo vyhľadávaní",
+          "e-commerce"
+        ]
+      }
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "Starbomedia",
+      "url": "https://starbomedia.sk",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://starbomedia.sk/logo.png"
+      }
+    },
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://starbomedia.sk/blog/ard-agentic-resource-discovery/hero-ard.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://starbomedia.sk/ard-agentic-resource-discovery"
+    },
+    "keywords": "ARD, Agentic Resource Discovery, ard.json, ai-catalog.json, UCP, WebMCP, llms.txt, MCP server"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Čo je ard.json?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Je to súbor, v ktorom firma podľa špecifikácie ARD (Agentic Resource Discovery) vymenuje nástroje použiteľné pre AI agentov, napríklad MCP server alebo API. Umiestňuje sa na adresu /.well-known/ard.json alebo /.well-known/ai-catalog.json. Produkty ani články sa v ňom neuvádzajú."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Je ard.json povinný?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nie. ARD je dobrovoľná otvorená špecifikácia. Ak súbor nemáte, Lighthouse kontrolu označí ako „Not applicable“ a skóre sa nezmení."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Zlepší ard.json pozície v Googli alebo zobrazenie v AI Overviews?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nie. Google uvádza, že nové strojovo čitateľné súbory Vyhľadávanie vrátane AI funkcií nepoužíva. Viditeľnosti ani nepomôžu, ani neuškodia."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Aký je rozdiel medzi ard.json a llms.txt?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "llms.txt je stručná mapa obsahu webu pre jazykové modely. ard.json je zoznam nástrojov, ktoré môže agent zavolať. Jeden nenahrádza druhý."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Mám použiť názov ard.json alebo ai-catalog.json?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Najistejšie je zverejniť rovnaký obsah na oboch adresách. Verzia 1.0 odporúča novým webom ai-catalog.json a programom prikazuje čítať oba súbory."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Potrebuje ARD e-shop na Shoptete?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Dnes nie. Shoptet má zabudované UCP, ktoré agentovi umožní nájsť produkt a pripraviť nákup. Na strane Shoptetu netreba nič zapínať."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Čo je MCP server a má ho mať každý e-shop?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "MCP server je rozhranie, cez ktoré sa AI aplikácia pripojí k vašim dátam alebo funkciám, napríklad k vyhľadávaniu produktov. Každý e-shop ho nepotrebuje. Zmysel má tam, kde existuje konkrétne využitie a niekto, kto ho bude udržiavať."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Domov",
+        "item": "https://starbomedia.sk/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://starbomedia.sk/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "ARD (ard.json): čo je Agentic Resource Discovery a či ho váš e-shop potrebuje"
+      }
+    ]
+  }
+]
+</script>

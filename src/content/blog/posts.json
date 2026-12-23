@@ -2,6 +2,23 @@
   {
     "author": "peter-strbo",
     "category": "Digitálny marketing",
+    "date": "2026-12-23T12:58:00+00:00",
+    "modified": "2026-12-23T12:58:00+00:00",
+    "slug": "ard-agentic-resource-discovery",
+    "title": "ARD (ard.json): čo je Agentic Resource Discovery a či ho váš e-shop potrebuje",
+    "excerpt": "Agentic Resource Discovery od Googlu a partnerov: čo patrí do ard.json, prečo nezlepší pozície v Googli a kedy ho e-shop využije. S vlastným testom.",
+    "featuredImage": "/blog/ard-agentic-resource-discovery/hero-ard.webp",
+    "featuredW": 1200,
+    "featuredH": 675,
+    "topics": [
+      "ai",
+      "seo",
+      "eshopy"
+    ]
+  },
+  {
+    "author": "peter-strbo",
+    "category": "Digitálny marketing",
     "date": "2026-12-13T18:00:00+00:00",
     "modified": "2026-12-13T18:00:00+00:00",
     "slug": "navstevnost-z-ai",
