@@ -16,43 +16,8 @@ import styles from '../../ai-studio.module.css';
 
 export const metadata = {
     title: 'AI tvorba SEO článkov | Starbomedia',
-    description: 'Automatizovaný nástroj SEO Article Pipeline — od analýzy kľúčových slov a SERP analýzy cez fact-checking a EEAT brief až po sémantické HTML a distribučný balík. Celý proces od výskumu po publikáciu za minúty namiesto dní.',
+    description: 'Odborné SEO články postavené na reálnych dátach o vyhľadávaní, s overenými faktami. Dostanete hotové HTML pre váš web aj texty na sociálne siete.',
 };
-
-const steps = [
-    {
-        title: 'Analýza kľúčových slov',
-        desc: 'Search volume, CPC, obtiažnosť a vyhľadávací zámer (intent) — z reálnych SEO dát, nie z odhadu.',
-    },
-    {
-        title: 'SERP analýza TOP 10',
-        desc: 'Rozoberieme prvú desiatku výsledkov a nájdeme obsahové medzery, ktoré konkurencia nepokrýva.',
-    },
-    {
-        title: 'Výskum a fact-checking',
-        desc: 'Zhromaždíme fakty z viacerých zdrojov a overíme ich, aby článok stál na presných údajoch.',
-    },
-    {
-        title: 'EEAT brief',
-        desc: 'Pripravíme brief postavený na Experience, Expertise, Authority a Trust podľa odporúčaní Google.',
-    },
-    {
-        title: 'Napísanie článku',
-        desc: 'Špecializovaný agent napíše ucelený odborný text na základe briefu a overených podkladov.',
-    },
-    {
-        title: 'EEAT revízia a meta',
-        desc: 'Revízia podľa EEAT, doplnenie meta údajov a interné prelinkovanie naprieč obsahom.',
-    },
-    {
-        title: 'Sémantické HTML',
-        desc: 'Konverzia do čistého HTML — obsah a TOC, tabuľky, FAQ akordeón, Schema.org JSON-LD, vygenerované obrázky a diagramy.',
-    },
-    {
-        title: 'Distribučný balík',
-        desc: 'Hotové príspevky na LinkedIn a Facebook, e-mailový teaser aj prompty na obrázky.',
-    },
-];
 
 export default function AiSeoArticlesPage() {
     return (
@@ -64,9 +29,8 @@ export default function AiSeoArticlesPage() {
                         <div className={styles.badge}>Obsah &amp; SEO</div>
                         <h1 className={styles.title} style={{ fontSize: 'var(--fs-h1)' }}>AI tvorba SEO článkov</h1>
                         <p className={styles.subtitle}>
-                            Náš vlastný automatizovaný nástroj SEO Article Pipeline prevedie obsah celou cestou — od
-                            výskumu po publikáciu za minúty namiesto dní. Pod kapotou pracuje 8-krokový proces viacerých
-                            špecializovaných AI agentov, ktorí dodržiavajú EEAT a overujú fakty.
+                            Náš vlastný automatizovaný nástroj SEO Article Pipeline prevedie obsah celou cestou
+                            od výskumu po publikáciu. Stojí za ním 16-krokový proces, ktorý dodržiava EEAT a overuje fakty.
                         </p>
                         <div style={{ marginTop: '2rem' }}>
                             <Link href="/kontakt" className="btn btn-primary" style={{ background: 'var(--ai-gradient)' }}>
@@ -84,7 +48,7 @@ export default function AiSeoArticlesPage() {
                                 <ShieldCheck size={20} color="#6366f1" /> Overené fakty &amp; EEAT
                             </div>
                             <div className={`${styles.floatingCard} ${styles.fc2}`}>
-                                <Workflow size={20} color="#f97316" /> 8-krokový proces
+                                <Workflow size={20} color="#f97316" /> 16-krokový proces
                             </div>
                         </div>
                     </div>
@@ -99,9 +63,8 @@ export default function AiSeoArticlesPage() {
                             <FileText size={48} color="#6366f1" style={{ marginBottom: '1.5rem' }} />
                             <h2 style={{ fontSize: 'var(--fs-h2-sm)', marginBottom: '1rem' }}>Od výskumu po publikáciu na jeden beh</h2>
                             <p style={{ color: '#64748b', lineHeight: '1.6', marginBottom: '2rem' }}>
-                                SEO Article Pipeline je vlastný nástroj Starbomedia. Spojili sme do neho viacerých
-                                špecializovaných AI agentov, ktorí na seba nadväzujú — od dátového výskumu cez písanie
-                                až po finálne HTML pripravené do CMS. Výsledkom je odborný článok, ktorý stojí na
+                                SEO Article Pipeline je vlastný nástroj Starbomedia. Vyvíjame ho na vlastných
+                                článkoch aj na článkoch pre klientov. Výsledkom je odborný článok, ktorý stojí na
                                 overených údajoch a rešpektuje pravidlá Google pre kvalitný obsah.
                             </p>
                             <ul style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
@@ -125,24 +88,19 @@ export default function AiSeoArticlesPage() {
                     </div>
                 </div>
 
-                {/* Ako to funguje — 8 krokov */}
+                {/* Teaser — zámerne bez popisu krokov (know-how) */}
                 <div style={{ marginTop: 'var(--space-8)', textAlign: 'center' }}>
-                    <div className={styles.badge}>Ako to funguje</div>
-                    <h2 style={{ fontSize: 'var(--fs-h2)', marginTop: '1rem', marginBottom: '1rem' }}>8 krokov od kľúčového slova k publikácii</h2>
-                    <p style={{ color: '#64748b', maxWidth: '640px', margin: '0 auto 4rem', lineHeight: '1.6' }}>
-                        Každý krok má na starosti samostatný špecializovaný agent. Výstup jedného sa stáva vstupom
-                        pre ďalší, takže obsah postupne dozrieva od dát až po hotový článok.
-                    </p>
-
-                    <div className={styles.grid} style={{ textAlign: 'left' }}>
-                        {steps.map((step, index) => (
-                            <div key={step.title} className={styles.processStep} style={{ textAlign: 'left', background: 'white', border: '1px solid rgba(226, 232, 240, 0.8)', borderRadius: '20px', padding: '2.5rem' }}>
-                                <div className={styles.stepNumber}>{String(index + 1).padStart(2, '0')}</div>
-                                <h3 style={{ fontSize: '1.35rem', fontWeight: 700, marginBottom: '0.75rem', color: '#1e293b' }}>{step.title}</h3>
-                                <p style={{ color: '#64748b', lineHeight: '1.6', margin: 0 }}>{step.desc}</p>
-                            </div>
-                        ))}
+                    <div aria-hidden="true" style={{ fontSize: 'clamp(6rem, 16vw, 10rem)', fontWeight: 800, lineHeight: 1, background: 'var(--ai-gradient)', WebkitBackgroundClip: 'text', backgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
+                        16
                     </div>
+                    <h2 style={{ fontSize: 'var(--fs-h2)', marginTop: '0.5rem', marginBottom: '1rem' }}>16 krokov. Písanie je len jeden z nich.</h2>
+                    <p style={{ color: '#64748b', fontSize: '1.1rem', maxWidth: '640px', margin: '0 auto 2rem', lineHeight: '1.7' }}>
+                        Text z AI dnes získa každý za pár minút. Článok, pod ktorý sa môžete s pokojom podpísať, dá
+                        oveľa viac práce. Vy dodáte tému a svoje skúsenosti, zvyšok je na nás.
+                    </p>
+                    <Link href="/kontakt" className="btn btn-primary" style={{ background: 'var(--ai-gradient)' }}>
+                        Chcem taký článok pre svoj web
+                    </Link>
                 </div>
 
                 {/* Kľúčové funkcie */}

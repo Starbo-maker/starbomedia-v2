@@ -195,7 +195,7 @@ export default function Home() {
                   <FileText color="#fb923c" />
                 </div>
                 <h3 style={{ fontSize: '1.2rem', color: 'white', marginBottom: '0.5rem' }}>AI tvorba SEO článkov</h3>
-                <p style={{ fontSize: '0.9rem', color: '#94a3b8' }}>Vlastný 8-krokový proces od výskumu kľúčových slov po hotový článok s overenými faktami.</p>
+                <p style={{ fontSize: '0.9rem', color: '#94a3b8' }}>Vlastný 16-krokový proces od výskumu kľúčových slov po hotový článok s overenými faktami.</p>
               </Link>
 
               <Link href="/ai-studio/report-vizualizacia" className={styles.aiCard}>
