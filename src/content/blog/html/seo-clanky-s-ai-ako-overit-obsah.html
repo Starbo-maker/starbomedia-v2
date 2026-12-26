@@ -9,7 +9,7 @@
 <li><a href="#overovanie-cisel">Prečo je overovanie čísel dôležitejšie než štýl</a></li>
 <li><a href="#ai-detektory">AI detektory: prečo je optimalizácia na ne slepá ulička</a></li>
 <li><a href="#co-prezradza-ai">Čo v texte naozaj prezrádza AI</a></li>
-<li><a href="#redakcny-proces">Redakčný proces, ktorý používame my</a></li>
+<li><a href="#redakcny-proces">Prečo je písanie len jeden zo 16 krokov</a></li>
 <li><a href="#co-si-odniest">Čo si z toho odniesť</a></li>
 <li><a href="#faq">Často kladené otázky</a></li>
 </ol>
@@ -30,7 +30,7 @@
     <li><strong>Najväčšie riziko AI obsahu nie je štýl, ale čísla.</strong> Model preberie štatistiku z jedného zdroja, ktorý ju sám odniekiaľ prevzal, a napíše ju s rovnakou istotou ako overený fakt.</li>
     <li><strong>Optimalizácia na AI detektory je slepá ulička.</strong> V nezávislom teste 14 nástrojov nebol ani jeden spoľahlivý na ľudskom aj AI texte súčasne. Recenzovaná štúdia zo Stanfordu ukázala, že detektory označili za AI približne 61 % ľudských esejí od nerodilých hovorcov angličtiny.</li>
     <li><strong>Pre slovenčinu je to ešte horšie.</strong> Benchmark bratislavského Kempelen Institute ukazuje, že detekcia sa musí robiť priamo v jazyku, preklad do angličtiny zvyšuje falošné poplachy, a pre slovenčinu chýbajú dáta.</li>
-    <li><strong>Čo funguje:</strong> overovanie čísel z viacerých nezávislých zdrojov, redakčná kontrola s auditnou stopou a ochota časť obsahu zahodiť.</li>
+    <li><strong>Čo funguje:</strong> overovanie čísel z viacerých nezávislých zdrojov, redakčná kontrola a ochota časť obsahu zahodiť.</li>
   </ul>
 
   
@@ -102,7 +102,7 @@
 
   <p><strong>Agregátor</strong> je ten, kto ho prevzal a preformuloval. Trhový report, ktorý cituje iný report. Blog, ktorý cituje ten report. Ďalší blog, ktorý cituje ten blog.</p>
 
-  <p>Pri každom preskoku sa niečo stratí. Zmizne metodika, zmizne poznámka pod čiarou o tom, čo presne bolo merané, a ostane holé číslo, ktoré vyzerá tvrdšie, než v skutočnosti je. U nás sa toto stalo pri trhovom odhade od agregátora trhových reportov. Prebrali sme ho ako fakt a museli sme ho spätne opravovať. Odvtedy máme v procese pravidlo, že tieto agregátory sú z overovania vyradené a čísla hľadáme u primárnych zdrojov.</p>
+  <p>Pri každom preskoku sa niečo stratí. Zmizne metodika, zmizne poznámka pod čiarou o tom, čo presne bolo merané, a ostane holé číslo, ktoré vyzerá tvrdšie, než v skutočnosti je. U nás sa toto stalo pri trhovom odhade od agregátora trhových reportov. Prebrali sme ho ako fakt a museli sme ho spätne opravovať. Odvtedy čísla hľadáme u toho, kto ich naozaj vytvoril.</p>
 
   <h3 id="overenie-v-praxi">Ako vyzerá overenie v praxi</h3>
 
@@ -110,7 +110,7 @@
 
   <p>V rešerši sme narazili na sériu čísel o dopade jedného z updatov: zasiahol vraj 55 % sledovaných domén, AI obsahové farmy stratili 60 až 80 % návštevnosti, weby s neredigovanými AI stránkami klesli o 50 až 80 %. Čísla boli konkrétne, opakovalo ich niekoľko zdrojov nezávisle od seba a do článku by sa hodili takmer dokonale.</p>
 
-  <p>Poslali sme ich na nezávislé overenie. Výsledok bol nepríjemný: všetky tie čísla pochádzali z LinkedIn príspevkov SEO konzultantov a z blogov nástrojov. Žiadny primárny zdroj. A pri hľadaní sa ukázala ešte väčšia vec, než sme čakali. <strong>Nepodarilo sa doložiť ani to, že daný update vôbec prebehol.</strong> Doložené sú pre rok 2026 iné termíny, ktoré sme uviedli vyššie.</p>
+  <p>Pred použitím sme ich overili. Výsledok bol nepríjemný: všetky tie čísla pochádzali z LinkedIn príspevkov SEO konzultantov a z blogov nástrojov. Žiadny primárny zdroj. A pri hľadaní sa ukázala ešte väčšia vec, než sme čakali. <strong>Nepodarilo sa doložiť ani to, že daný update vôbec prebehol.</strong> Doložené sú pre rok 2026 iné termíny, ktoré sme uviedli vyššie.</p>
 
   <p>Keby sme tie čísla použili, článok o kontrole kvality AI obsahu by obsahoval tri neoveriteľné štatistiky a jednu udalosť, ktorá sa možno nestala. Preto v tomto článku nie sú.</p>
 
@@ -155,7 +155,7 @@
 
   <h3 id="co-robit-namiesto">Čo robiť namiesto toho</h3>
 
-  <p>Máme na to interné pravidlo a považujeme ho za jedno z najdôležitejších v celom procese. Pri redakčnej úprave textu je <strong>zakázané</strong> robiť čokoľvek, čo by text zhoršilo, aj keby to znížilo skóre v detektore. Konkrétne:</p>
+  <p>Pri redakčnej úprave textu <strong>nerobte nič, čo by ho zhoršilo</strong>, aj keby to znížilo skóre v detektore. Konkrétne:</p>
 
   <ul>
     <li>nevkladať preklepy ani gramatické chyby, „aby to znelo ľudsky"</li>
@@ -174,7 +174,7 @@
 
   <p><strong>Príklady vytvorené zo vzduchu.</strong> Toto je zákernejšie, lebo vyzerá ako konkrétnosť. Veta „napríklad e-shop s oblečením môže vďaka lepšej štruktúre výrazne zvýšiť predaje" vyzerá ako doklad tvrdenia, ale nie je ním. Žiadny konkrétny e-shop za ňou nestojí.</p>
 
-  <p>My na to používame jednu otázku, ktorú si klademe pri každom príklade v článku: <strong>je naviazaný na konkrétne číslo z rešerše alebo na reálnu skúsenosť, alebo som si ho vymyslel?</strong> Ak podklad neexistuje, príklad sa vypúšťa. Nikdy sa nedopĺňa vymyslené číslo, lebo tým by sme štylistický problém vymenili za faktický, čo je horší obchod.</p>
+  <p>Pri každom príklade si položte otázku: <strong>stojí za ním reálny údaj alebo skúsenosť?</strong> Ak nie, vypustite ho. Vymyslené číslo ho nezachráni, len vymení štylistický problém za faktický.</p>
 
   <p><strong>Monotónny rytmus a rovnaká šablóna.</strong> Model má tendenciu písať vety podobnej dĺžky za sebou a dávať každej sekcii rovnakú stavbu: nadpis, dve vety, tri odrážky. Opäť. A znova. Väčšina čitateľov to nepomenuje, ale pozornosť im pri takom rytme opadá rýchlejšie. Striedanie dĺžky viet a formy sekcií je bežná redaktorská práca, ktorá text zlepší bez ohľadu na to, kto ho písal.</p>
 
@@ -187,33 +187,15 @@
     <figcaption>To, čo robí rozdiel, nie je nástroj na písanie, ale redakčná kontrola pred publikovaním.</figcaption>
   </figure>
 
-  <h2 id="redakcny-proces">Redakčný proces, ktorý používame my</h2>
+  <h2 id="redakcny-proces">Prečo je písanie len jeden zo 16 krokov</h2>
 
-  <p>Aby to nebola len teória, tu je, ako to riešime v praxi.</p>
+  <p>Na tvorbu odborných článkov používame <a href="/ai-studio/seo-clanky" title="AI tvorba SEO článkov">vlastný proces</a>, cez ktorý zatiaľ prešlo <strong>32 článkov pre šesť značiek</strong>, vrátane tohto. Má 16 krokov a <strong>písanie je len jeden z nich</strong>.</p>
 
-  <p>Na tvorbu odborných článkov používame <a href="/ai-studio/seo-clanky" title="AI tvorba SEO článkov">vlastný viackrokový proces</a>, cez ktorý zatiaľ prešlo <strong>32 článkov pre šesť značiek</strong>, vrátane tohto. Zaujímavé na ňom nie je to, že píše. Zaujímavé je, že <strong>zo šestnástich krokov ich šesť nepíše nič, iba kontroluje</strong>, a niektoré z nich obsah zahadzujú.</p>
+  <p>Zaujímavé na ňom nie je to, že píše. Text dnes vygeneruje ktokoľvek. Zaujímavé je, čo do článku nepustí. Z tohto napríklad vypadli tri čísla, ktoré vyzerali dokonale a nedali sa doložiť.</p>
 
-  <h3 id="sest-krokov">Šesť krokov, ktoré nič nepíšu</h3>
+  <p>Rozdiel spoznáte aj neskôr. Keď sa niekto po pol roku spýta, odkiaľ je v článku konkrétne číslo, máte odpoveď.</p>
 
-  <p><strong>Overenie čísel druhým modelom.</strong> Každé kvantitatívne tvrdenie ide na nezávislé overenie cez iný model so živým vyhľadávaním, pričom agregátory trhových reportov sú z vyhľadávania vyfiltrované. Ak sa zdroje rozchádzajú o viac ako polovicu, tvrdenie sa nesmie použiť ako jedno číslo a ide do textu ako rozsah s vysvetlením metodiky. Ak ho nepotvrdí nikto, nejde tam vôbec. Presne tento krok vyhodil z tohto článku tri čísla.</p>
-
-  <p><strong>Externá kritika hotového draftu.</strong> Model, ktorý článok napísal, nevidí do vlastných slabín. Vlastné hyperboly a predikcie napísané ako istoty si spoľahlivo odsúhlasí. Preto hotový text posudzuje druhý model s inou tréningovou bázou.</p>
-
-  <p><strong>Ľudský filter nad tou kritikou.</strong> A tu je dôležitý detail, ktorý sa ľahko prehliadne. Verdikt externého modelu sa <strong>nedá aplikovať naslepo</strong>. Z našich meraní má na štylistických pripomienkach zhruba 30 až 40 % falošných poplachov, často preto, že mieria mimo reálie stredoeurópskeho B2B obsahu. Každá pripomienka sa preto označuje ako prijatá, čiastočne prijatá alebo zamietnutá, a zamietnutie sa zdôvodňuje.</p>
-
-  <p><strong>Kontrola EEAT a odbornej presnosti.</strong> Overenie, že tvrdenia v texte skutočne zodpovedajú zdrojom v rešerši, a nie tomu, čo si model pamätá.</p>
-
-  <p><strong>Redakčný pass proti vate a vymysleným príkladom.</strong> Ten, ktorý sme popísali vyššie, aj s explicitným zákazom kaziť text kvôli detektorom.</p>
-
-  <p><strong>Šéfredaktorská kontrola čitateľnosti.</strong> Dĺžka viet, hustota nadpisov, striedanie formy.</p>
-
-  <h3 id="auditna-stopa">Auditná stopa</h3>
-
-  <p>Po každom článku ostáva kompletná dokumentácia: keyword brief, poznámky z rešerše s adresou a dátumom pri každom zdroji, cross-check log, hodnotenie EEAT, validačný report s rozhodnutiami o falošných poplachoch a záznam redakčných úprav.</p>
-
-  <p>Znie to ako byrokracia. V praxi je to tá najužitočnejšia časť. Keď sa niekto po pol roku spýta, odkiaľ je v článku konkrétne číslo, odpoveď je dohľadateľná za minútu. Bez toho záznamu by ste ju hľadali hodiny a často by ste ju nenašli vôbec.</p>
-
-  <p>Mimochodom, tento článok má takú stopu tiež. Preto vieme povedať, koľko presne tvrdení z neho vypadlo a prečo.</p>
+  <p>Ak chcete na web články, pod ktoré sa môžete s pokojom podpísať, <a href="/kontakt" title="Kontakt">ozvite sa nám</a>. Vy dodáte tému a svoje skúsenosti, zvyšok je na nás.</p>
 
   <h2 id="co-si-odniest">Čo si z toho odniesť</h2>
 
@@ -231,7 +213,7 @@
 
   <p><strong>Buďte ochotní mať názor.</strong> Vyvažujúci text bez postoja je bezpečný a zabudnuteľný. Zároveň je to presne to, čo model produkuje, keď ho necháte na pokoji.</p>
 
-  <p>A ešte jedna vec, ktorá sa dá povedať len úprimne. Tento článok napísala AI a prešiel procesom, ktorý popisuje. Vypadli z neho tri čísla, jedna udalosť a jedna nesprávna domnienka o slovenčine, a jedno tvrdenie o pravidlách Google sme museli spresniť. Práve preto ho podľa našich kritérií považujeme za dôveryhodnejší než text, pri ktorom by sme len deklarovali, že AI sa nepoužila, a nič by sme tým nedoložili.</p>
+  <p>A ešte jedna vec, ktorá sa dá povedať len úprimne. Tento článok napísala AI a prešiel kontrolou, o ktorej píše. Vypadli z neho tri čísla, jedna udalosť a jedna nesprávna domnienka o slovenčine, a jedno tvrdenie o pravidlách Google sme museli spresniť. Práve preto ho podľa našich kritérií považujeme za dôveryhodnejší než text, pri ktorom by sme len deklarovali, že AI sa nepoužila, a nič by sme tým nedoložili.</p>
 
   <p>Podobne otvorene sme sa na svoju oblasť pozreli aj v článku o tom, <a href="/ecommerce-tracking-2026-bullshit-vs-realita-merania-e-shopov" title="E-commerce tracking 2026 – bullshit vs. realita merania e-shopov">čo z merania e-shopov je realita a čo bullshit</a>.</p>
 
