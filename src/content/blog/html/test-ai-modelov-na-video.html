@@ -1,0 +1,335 @@
+<article class="ucp-article" itemscope="" itemtype="https://schema.org/Article">
+<nav aria-label="Obsah článku">
+<h2>Obsah článku</h2>
+<ol>
+<li><a href="#co-sme-testovali">Čo sme testovali</a></li>
+<li><a href="#tl-dr-ako-to-dopadlo">TL;DR: ako to dopadlo</a></li>
+<li><a href="#ktore-modely-sme-testovali">Ktoré modely sme testovali</a></li>
+<li><a href="#slabsie-a-lepsie-zadanie-co-sa-zmenilo">Slabšie a lepšie zadanie: čo sa zmenilo</a></li>
+<li><a href="#slovensky-napis-kazdy-den-od-piatej">Slovenský nápis: každý dên od piatej</a></li>
+<li><a href="#pohyb-chlieb-tanec-a-snurka">Pohyb: chlieb, tanec a šnúrka</a></li>
+<li><a href="#pribeh-rukavica-s-dvoma-dierami-a-vecer-ktory-nevydrzal">Príbeh: rukavica s dvoma dierami a večer, ktorý nevydržal</a></li>
+<li><a href="#vyrobok-podla-fotky-logo-ano-displej-inde">Výrobok podľa fotky: logo áno, displej inde</a></li>
+<li><a href="#slovenska-rec-vypocujte-si-ju">Slovenská reč: vypočujte si ju</a></li>
+<li><a href="#vysledky-drahsi-neznamena-presnejsi">Výsledky: drahší neznamená presnejší</a></li>
+<li><a href="#ako-zadat-ai-video-aby-ste-ho-nemuseli-prerabat">Ako zadať AI video, aby ste ho nemuseli prerábať</a></li>
+<li><a href="#ako-spoznat-ai-video">Ako spoznať AI video</a></li>
+<li><a href="#podrobnosti-o-teste">Podrobnosti o teste</a></li>
+<li><a href="#faq">Často kladené otázky</a></li>
+</ol>
+</nav>
+<div itemprop="articleBody">
+<p><strong>Päť AI modelov na tvorbu videa dostalo rovnaké úlohy: napísať slovenský text na výklad pekárne, použiť skutočný výrobok podľa fotky a&nbsp;natočiť krátky príbeh so strihmi. Príbeh zvládol pri prvom zadaní len jeden z&nbsp;nich. Keď sme zadanie napísali presnejšie, hlavné chyby zmizli pri všetkých piatich.</strong></p>
+<p>V&nbsp;Starbomedia pripravujeme pre klientov aj videá s&nbsp;pomocou AI. Úlohy sme vybrali podľa toho, čo býva v&nbsp;reklame: text, výrobok, človek a&nbsp;dej. Pri každej nájdete ukážky vedľa seba, aby ste si výsledok posúdili sami.</p>
+<h2 id="co-sme-testovali">Čo sme testovali</h2>
+<table>
+<thead><tr><th>Úloha</th><th>Čo malo byť vo videu</th><th>Čo sme sledovali</th><th>Kto ju dostal</th></tr></thead>
+<tbody>
+<tr><td><strong>Slovenský nápis</strong></td><td>výklad pekárne s&nbsp;dvoma riadkami textu na skle, dvakrát s&nbsp;iným textom</td><td>správne písmená, mäkčene a&nbsp;dĺžne</td><td>všetkých päť</td></tr>
+<tr><td><strong>Príbeh so strihmi</strong></td><td>muž nájde rukavicu, dá ju na plot, zotmie sa a&nbsp;vezme si ju dievča</td><td>či rukavica, plot a&nbsp;večer po strihu sedia</td><td>všetkých päť, dve verzie zadania</td></tr>
+<tr><td><strong>Použitie výrobku</strong></td><td>žena si po behu masážnou pištoľou masíruje stehno</td><td>prirodzený pohyb a&nbsp;vernosť výrobku</td><td>všetkých päť, dve verzie zadania</td></tr>
+<tr><td><strong>Ukázanie výrobku</strong></td><td>žena zdvihne masážnu pištoľ a&nbsp;ukáže logo aj displej</td><td>či model dodrží zadanie</td><td>všetkých päť</td></tr>
+<tr><td><strong>Slovenská reč</strong></td><td>rozhovor predavačky a&nbsp;zákazníka pri stánku so syrmi</td><td>repliky a&nbsp;prirodzený dej</td><td>Muse Video 2, Gemini Omni 1.2, dve verzie zadania</td></tr>
+<tr><td><strong>Ťažké pohyby</strong></td><td>krájanie chleba, tanec štyroch párov, viazanie šnúrky</td><td>ruky, počet ľudí a&nbsp;výsledok</td><td>Muse Video 2, HappyWan</td></tr>
+</tbody></table>
+<p>Testovali sme 26. a&nbsp;27. decembra 2026 na platforme Higgsfield a&nbsp;vzniklo 58 videí. Obsah zadania bol pri rovnakej úlohe pre všetky modely rovnaký. Písali sme ho po anglicky, slovenské boli len nápisy a&nbsp;repliky. Na jednu verziu zadania pripadli jeden až dva pokusy. Ide teda o&nbsp;malý praktický test, nie o&nbsp;vedecké meranie, a&nbsp;pri ďalšom pokuse môže model dopadnúť inak.</p>
+<h2 id="tl-dr-ako-to-dopadlo">TL;DR: ako to dopadlo</h2>
+<ul>
+<li><strong>Zadanie rozhoduje:</strong> pri pôvodnom zadaní zvládol príbeh so strihmi len Kling 4.5. Pri lepšie napísanom držali rukavicu, plot aj večer všetky modely.</li>
+<li><strong>Nie všetko však zadanie opraví:</strong> Kling 4.5 a&nbsp;Seedance 2.6 dali displej na masážnej pištoli na zlé miesto aj po presnom opise.</li>
+<li><strong>Slovenský nápis:</strong> oba nápisy napísali správne len Muse Video 2 od Mety a&nbsp;Gemini Omni 1.2 od Googlu.</li>
+<li><strong>Ťažké pohyby:</strong> krájanie chleba, tanec aj viazanie šnúrky zvládli oba modely, na ktorých sme ich skúšali.</li>
+<li><strong>Cena:</strong> sekunda videa stála od 1 do 7 kreditov. Najlacnejší model mal slovenské texty správne, najdrahší ani jeden riadok.</li>
+<li><strong>Naša rada:</strong> kým model vymeníte za drahší, prepíšte zadanie. Slovenský text pridajte až v&nbsp;strihu a&nbsp;výrobok skontrolujte v&nbsp;každom zábere.</li>
+</ul>
+<h2 id="ktore-modely-sme-testovali">Ktoré modely sme testovali</h2>
+<table>
+<thead><tr><th>Model</th><th>Výrobca</th><th>Rozlíšenie v&nbsp;teste</th><th>Kredity za sekundu</th></tr></thead>
+<tbody>
+<tr><td><strong>Muse Video 2</strong></td><td>Meta</td><td>720p</td><td>1</td></tr>
+<tr><td><strong>HappyWan</strong></td><td>Alibaba</td><td>720p</td><td>2</td></tr>
+<tr><td><strong>Gemini Omni 1.2</strong></td><td>Google</td><td>720p</td><td>2,25</td></tr>
+<tr><td><strong>Kling 4.5 (predbežná verzia)</strong></td><td>Kuaishou</td><td>1080p</td><td>2,5</td></tr>
+<tr><td><strong>Seedance 2.6</strong></td><td>ByteDance</td><td>720p</td><td>7</td></tr>
+</tbody></table>
+<p>Kredity sú z&nbsp;platformy Higgsfield, kde sme testovali. Inde môže byť cena iná.</p>
+<h2 id="slabsie-a-lepsie-zadanie-co-sa-zmenilo">Slabšie a&nbsp;lepšie zadanie: čo sa zmenilo</h2>
+<p>Prvá verzia zadaní opisovala hlavne to, čo sa má stať. Pri kontrole sme si všimli, že časť chýb môže byť naša. Muž chválil bryndzu skôr, než ju stihol prehltnúť, a&nbsp;rukavica mala dva otvory, hoci sme nikde nenapísali, že jeden koniec má byť uzavretý. Tri úlohy sme napísali znova a&nbsp;pustili ich ešte raz.</p>
+<table>
+<thead><tr><th>Úloha</th><th>Pôvodné zadanie</th><th>Lepšie zadanie</th></tr></thead>
+<tbody>
+<tr><td><strong>Príbeh so strihmi: rukavica, plot a&nbsp;večer sedia</strong></td><td>1 model z&nbsp;5</td><td>5 modelov z&nbsp;5</td></tr>
+<tr><td><strong>Výrobok pri použití: displej na správnom mieste</strong></td><td>2 modely z&nbsp;5, pri treťom ho nebolo vidno</td><td>3 modely z&nbsp;5</td></tr>
+<tr><td><strong>Rozhovor: zákazník najprv prežuje, potom hovorí</strong></td><td>nebolo v&nbsp;zadaní</td><td>oba modely</td></tr>
+</tbody></table>
+<figure>
+<video src="/blog/test-ai-modelov-na-video/3-zadanie.mp4" poster="/blog/test-ai-modelov-na-video/video-3-zadanie.webp" width="1310" height="842" autoplay muted loop playsinline aria-label="Príbeh s rukavicou od Muse Video 2 a Gemini Omni 1.2 pri pôvodnom a lepšom zadaní"><img src="/blog/test-ai-modelov-na-video/video-3-zadanie.webp" alt="Príbeh s rukavicou od Muse Video 2 a Gemini Omni 1.2 pri pôvodnom a lepšom zadaní" loading="lazy" width="1310" height="842"></video>
+<figcaption>Ten istý model a&nbsp;ten istý príbeh, vľavo pôvodné zadanie, vpravo lepšie. Osoby sú vymyslené, videá vygenerovala AI.</figcaption>
+</figure>
+<p><strong>Ako sa zadanie zmenilo pri rukavici</strong></p>
+<ul>
+<li><strong>Pôvodne:</strong> „Muž položí červenú rukavicu na latku plota a&nbsp;odíde.“</li>
+<li><strong>Lepšie:</strong> „Malá červená pletená rukavica s&nbsp;jedným uzavretým zaobleným koncom, jedným palcom a&nbsp;jedným otvoreným bielym lemom. Muž navlečie otvorený lem na vrch stĺpika, takže rukavica stojí zaobleným koncom nahor.“</li>
+</ul>
+<p>Druhá verzia modelu povie, ako predmet vyzerá, kde presne je a&nbsp;v&nbsp;ktorej sekunde sa čo deje. Pri príbehu to stačilo všetkým piatim. Pri pištoli nie: Kling a&nbsp;Seedance urobili tú istú chybu dvakrát, takže tam ju už pripisujeme modelu.</p>
+<p>Pokazili sme aj jedno lepšie zadanie. Napísali sme, že rukoväť pištole smeruje nadol, a&nbsp;zároveň, že hlavica leží na stehne. Muse z&nbsp;toho urobil pištoľ s&nbsp;hlavicou na konci rukoväti. Ak si vety v&nbsp;zadaní protirečia, nepomôže ani dobrý model.</p>
+<h2 id="slovensky-napis-kazdy-den-od-piatej">Slovenský nápis: každý dên od piatej</h2>
+<p>Kamera ide popri výklade pekárne a&nbsp;na skle je biely nápis „Čerstvé pečivo, každý deň od 5.00“. Päť sekúnd videa, dva riadky textu. Seedance 2.6 od firmy ByteDance napísal „Čresvé pečiko, každý dên od 5.00“. Kling 4.5 od firmy Kuaishou predával „pěčhivo“ a&nbsp;HappyWan od Alibaby otváral „každý deñ“, s&nbsp;vlnovkou namiesto mäkčeňa.</p>
+<figure>
+<video src="/blog/test-ai-modelov-na-video/1-napis.mp4" poster="/blog/test-ai-modelov-na-video/video-1-napis.webp" width="1310" height="1258" autoplay muted loop playsinline aria-label="Päť AI modelov píše na výklad pekárne nápis Čerstvé pečivo, každý deň od 5.00"><img src="/blog/test-ai-modelov-na-video/video-1-napis.webp" alt="Päť AI modelov píše na výklad pekárne nápis Čerstvé pečivo, každý deň od 5.00" loading="lazy" width="1310" height="1258"></video>
+<figcaption>Rovnaké zadanie, päť modelov. Videá vygenerovala AI.</figcaption>
+</figure>
+<p>Skúsili sme to ešte raz s&nbsp;iným textom: „Ľahké koláče a&nbsp;štrúdľa k&nbsp;tomu“. Dopadlo to rovnako. Oba nápisy napísali správne len Muse Video 2 od Mety a&nbsp;Gemini Omni 1.2 od Googlu. Seedance tentoraz ponúkal „koláke“, Klingu ušli mäkčene nad nesprávne písmená a&nbsp;HappyWan ich pri ľ vynechal.</p>
+<figure>
+<a href="/blog/test-ai-modelov-na-video/1-napis.webp" target="_blank" rel="noopener" title="Zväčšiť obrázok"><img src="/blog/test-ai-modelov-na-video/1-napis.webp" alt="Druhý slovenský nápis na výklade od štyroch AI modelov na video" loading="lazy" width="1930" height="1090"></a>
+<figcaption>Zadaný text bol „Ľahké koláče“ a&nbsp;„a&nbsp;štrúdľa k&nbsp;tomu“. Videá vygenerovala AI.</figcaption>
+</figure>
+<p>Ani správny nápis neznamená záber bez chyby. Gemini Omni pridal za sklo cenovky s&nbsp;čmáranicami, ktoré písmo len napodobňujú, a&nbsp;v&nbsp;prvom videu mu na konci splynul dĺžeň s&nbsp;odrazom oblohy. Aj Muse má v&nbsp;pozadí prvého videa tabuľu s&nbsp;náznakom písma. Pri druhom nápise od Klingu zasa text stál na mieste a&nbsp;výklad sa posúval za ním, akoby nebol na skle.</p>
+<p><strong>Čo z&nbsp;toho plynie pre reklamu:</strong> názov akcie, cenu a&nbsp;slogan pridajte až v&nbsp;strihu. Text tak máte pod kontrolou do posledného dĺžňa.</p>
+<h2 id="pohyb-chlieb-tanec-a-snurka">Pohyb: chlieb, tanec a&nbsp;šnúrka</h2>
+<p>Pripravili sme aj scény, na ktorých sme čakali chyby: nôž, ktorý odkrojí krajec, štyri tancujúce páry a&nbsp;ruky, ktoré zaviažu šnúrku na teniske. Pustili sme ich na dvoch modeloch, Muse Video 2 a&nbsp;HappyWan. Krajec sa oddelil a&nbsp;zostal na doske, tanečníkov bolo osem od začiatku do konca a&nbsp;na teniske bola skutočná mašľa. Na drahších modeloch sme tieto scény už neskúšali.</p>
+<figure>
+<video src="/blog/test-ai-modelov-na-video/2-pohyb.mp4" poster="/blog/test-ai-modelov-na-video/video-2-pohyb.webp" width="1310" height="842" autoplay muted loop playsinline aria-label="Krájanie chleba, tanec štyroch párov a viazanie šnúrky vytvorené AI"><img src="/blog/test-ai-modelov-na-video/video-2-pohyb.webp" alt="Krájanie chleba, tanec štyroch párov a viazanie šnúrky vytvorené AI" loading="lazy" width="1310" height="842"></video>
+<figcaption>Krájanie od modelu HappyWan, tanec a&nbsp;šnúrka od modelu Muse Video 2. Osoby sú vymyslené, videá vygenerovala AI.</figcaption>
+</figure>
+<p>Krátky záber s&nbsp;jednou činnosťou je teda úloha, pri ktorej sa oplatí začať lacnejším modelom.</p>
+<h2 id="pribeh-rukavica-s-dvoma-dierami-a-vecer-ktory-nevydrzal">Príbeh: rukavica s&nbsp;dvoma dierami a&nbsp;večer, ktorý nevydržal</h2>
+<p>Najťažšia úloha mala štyri zábery v&nbsp;jednom videu. Starý muž nájde v&nbsp;snehu červenú rukavicu, dá ju na plot, zotmie sa a&nbsp;rozsvieti sa lampa. Nakoniec si rukavicu vezme dievča. Rukavica, plot aj svetlo majú medzi strihmi sedieť.</p>
+<p><strong>Pôvodné zadanie</strong> zvládol len Kling 4.5. Muse Video 2 rukavicu zdeformoval: už na plote vyzerala, akoby mala namiesto špičky na prsty druhý lem, a&nbsp;v&nbsp;ruke dievčaťa mala zreteľne dva rovnaké konce s&nbsp;dierou. Gemini Omni v&nbsp;treťom zábere zavesil rukavicu inak a&nbsp;v&nbsp;poslednom sa po večeri zrazu rozvidnelo. Pri Seedance ležala rukavica na plote po zotmení inak ako cez deň. HappyWan začal večerný záber ešte za dňa.</p>
+<figure>
+<a href="/blog/test-ai-modelov-na-video/2-rukavica.webp" target="_blank" rel="noopener" title="Zväčšiť obrázok"><img src="/blog/test-ai-modelov-na-video/2-rukavica.webp" alt="Rovnaká rukavica pred strihom a po ňom od Klingu a Gemini Omni" loading="lazy" width="1930" height="1090"></a>
+<figcaption>Pôvodné zadanie: hore Kling udržal večer v&nbsp;oboch záberoch, dole sa pri Gemini Omni medzi tretím a&nbsp;štvrtým rozvidnie. Osoby sú vymyslené, videá vygenerovala AI.</figcaption>
+</figure>
+<p><strong>Lepšie zadanie</strong> tieto chyby odstránilo pri všetkých piatich. Rukavica má jeden palec a&nbsp;jeden uzavretý koniec od prvého záberu po posledný, večer vydrží a&nbsp;dievča si ju na konci oblečie.</p>
+<figure>
+<video src="/blog/test-ai-modelov-na-video/3-pribeh.mp4" poster="/blog/test-ai-modelov-na-video/video-3-pribeh.webp" width="1310" height="1258" autoplay muted loop playsinline aria-label="Príbeh červenej rukavice od piatich AI modelov naraz"><img src="/blog/test-ai-modelov-na-video/video-3-pribeh.webp" alt="Príbeh červenej rukavice od piatich AI modelov naraz" loading="lazy" width="1310" height="1258"></video>
+<figcaption>Lepšie zadanie, päť modelov, 12 sekúnd. Osoby sú vymyslené, videá vygenerovala AI.</figcaption>
+</figure>
+<p>Drobnosti ostali. Pri Muse zostane v&nbsp;snehu na začiatku ešte jedna červená rukavica. Seedance ju cez plot prevesil, hoci mala stáť. HappyWan po jej zložení ukáže stĺpik s&nbsp;inou špičkou.</p>
+<p>Ak má mať vaše video viac záberov, porovnajte snímku tesne pred každým strihom a&nbsp;po ňom.</p>
+<h2 id="vyrobok-podla-fotky-logo-ano-displej-inde">Výrobok podľa fotky: logo áno, displej inde</h2>
+<h3 id="prva-uloha-ukazat-vyrobok">Prvá úloha: ukázať výrobok</h3>
+<p>Modely dostali fotografiu masážnej pištole a&nbsp;mali natočiť ženu, ktorá ju zdvihne zo stolíka a&nbsp;podrží tak, aby bolo vidno logo aj displej. Každý mal dva pokusy. V&nbsp;oboch to dodržal len Muse Video 2, Seedance 2.6 v&nbsp;jednom. Kling pri druhom pokuse po zdvihnutí presunul číslice displeja na bok pištole, teda tam, kde na skutočnom výrobku žiadny displej nie je. HappyWan v&nbsp;prvom pokuse nechal ženu, aby si pištoľ priložila na plece. Zadanie tým nedodržal, hoci práve to by človek s&nbsp;pištoľou urobil.</p>
+<h3 id="druha-uloha-pouzit-ho-ako-doma">Druhá úloha: použiť ho ako doma</h3>
+<p>V&nbsp;prvej úlohe sme žiadali výrobok iba ukázať a&nbsp;ženy ho väčšinou len držali v&nbsp;ruke. Druhá je bližšia reklame: žena sedí po behu na gauči a&nbsp;pomaly si prechádza zapnutou pištoľou po stehne.</p>
+<p>Túto úlohu dostal každý model dvakrát, prvý raz so stručnejším opisom, druhý raz s&nbsp;presným. V&nbsp;druhom sme napísali, že displej je na konci oproti hlavici a&nbsp;že žena drží pištoľ ako vŕtačku namierenú na stehno.</p>
+<figure>
+<video src="/blog/test-ai-modelov-na-video/4-pistol.mp4" poster="/blog/test-ai-modelov-na-video/video-4-pistol.webp" width="1310" height="1258" autoplay muted loop playsinline aria-label="Žena si masážnou pištoľou masíruje stehno, päť AI modelov naraz"><img src="/blog/test-ai-modelov-na-video/video-4-pistol.webp" alt="Žena si masážnou pištoľou masíruje stehno, päť AI modelov naraz" loading="lazy" width="1310" height="1258"></video>
+<figcaption>Lepšie zadanie a&nbsp;rovnaká fotka výrobku, päť modelov. Osoby sú vymyslené, videá vygenerovala AI.</figcaption>
+</figure>
+<p>Hlavica sa pri všetkých modeloch dotýkala nohy a&nbsp;žena držala pištoľ za rukoväť. Rozdiel bol vo výrobku. Muse Video 2, HappyWan a&nbsp;Gemini Omni 1.2 umiestnili displej správne. Kling a&nbsp;Seedance ho dali na výčnelok s&nbsp;vetracími otvormi, rovnako ako prvý raz. Názov značky bol dobre čitateľný len pri HappyWan.</p>
+<figure>
+<a href="/blog/test-ai-modelov-na-video/4-displej.webp" target="_blank" rel="noopener" title="Zväčšiť obrázok"><img src="/blog/test-ai-modelov-na-video/4-displej.webp" alt="Poloha displeja na skutočnej pištoli a vo videách HappyWan, Kling 4.5 a Seedance 2.6" loading="lazy" width="1310" height="842"></a>
+<figcaption>Displej má byť na konci oproti hlavici. Vľavo hore je skutočná fotka, ostatné tri obrázky vygenerovala AI.</figcaption>
+</figure>
+<p>Pre e-shop je to najdôležitejšia časť testu. Výrobok, ktorý vo videu vyzerá inak než v&nbsp;skutočnosti, môže zákazníka zavádzať. Čo treba v&nbsp;reklame označiť, sme rozobrali v&nbsp;článku o&nbsp;<a href="/ai-act-oznacovanie-ai-obsahu-v-reklame" title="označovaní AI obsahu podľa AI Act">označovaní AI obsahu podľa AI Act</a>.</p>
+<h2 id="slovenska-rec-vypocujte-si-ju">Slovenská reč: vypočujte si ju</h2>
+<p>Slovenskú reč sme skúšali na dvoch modeloch, Muse Video 2 a&nbsp;Gemini Omni 1.2. V&nbsp;prvej verzii zákazník hneď po ochutnaní nadšene hovoril o&nbsp;energii na celý december. Reč znela dobre, dej však nedával zmysel a&nbsp;bola to chyba nášho scenára. V&nbsp;druhej verzii má čas prežuť a&nbsp;hovorí to, čo by pri stánku povedal naozaj:</p>
+<ul>
+<li><strong>Predavačka:</strong> „Nech sa páči, ochutnajte. Domáca bryndza.“</li>
+<li><strong>Zákazník:</strong> „Mm, tá je výborná. Dáte mi pol kila?“</li>
+<li><strong>Predavačka:</strong> „Hneď to bude. Na halušky, však?“</li>
+</ul>
+<figure>
+<video src="/blog/test-ai-modelov-na-video/5-rec-muse.mp4" poster="/blog/test-ai-modelov-na-video/video-5-rec-muse.webp" width="1280" height="720" controls preload="metadata" playsinline aria-label="Rozhovor po slovensky pri stánku so syrmi, Muse Video 2"><img src="/blog/test-ai-modelov-na-video/video-5-rec-muse.webp" alt="Rozhovor po slovensky pri stánku so syrmi, Muse Video 2" loading="lazy" width="1280" height="720"></video>
+<figcaption>Muse Video 2, pustite si so zvukom. Osoby aj hlasy vygenerovala AI.</figcaption>
+</figure>
+<figure>
+<video src="/blog/test-ai-modelov-na-video/5-rec-omni.mp4" poster="/blog/test-ai-modelov-na-video/video-5-rec-omni.webp" width="1280" height="720" controls preload="metadata" playsinline aria-label="Rozhovor po slovensky pri stánku so syrmi, Gemini Omni 1.2"><img src="/blog/test-ai-modelov-na-video/video-5-rec-omni.webp" alt="Rozhovor po slovensky pri stánku so syrmi, Gemini Omni 1.2" loading="lazy" width="1280" height="720"></video>
+<figcaption>Gemini Omni 1.2, pustite si so zvukom. Osoby aj hlasy vygenerovala AI.</figcaption>
+</figure>
+<p>Podľa automatického prepisu zazneli v&nbsp;oboch nových videách všetky repliky. Zákazník v&nbsp;oboch najprv ochutná, prežuje a&nbsp;až potom hovorí. Nápisy v&nbsp;pozadí však sledujte aj tu, na kartičke pri Muse je namiesto parenice „Parenyca“.</p>
+<p>Pri skúšobnom videu s&nbsp;moderátorkou počasia vložil Gemini Omni do rohu značku „:1 HD“, ktorá pripomína logo televízie. V&nbsp;zadaní pritom stálo, že video má byť bez loga.</p>
+<h2 id="vysledky-drahsi-neznamena-presnejsi">Výsledky: drahší neznamená presnejší</h2>
+<table>
+<thead><tr><th>Model</th><th>Riadky nápisu bez chyby (zo 4)</th><th>Príbeh, pôvodné zadanie</th><th>Príbeh, lepšie zadanie</th><th>Displej na mieste, lepšie zadanie</th><th>Kredity za sekundu</th><th>Čakanie (medián)</th></tr></thead>
+<tbody>
+<tr><td><strong>Muse Video 2</strong></td><td>4</td><td>nie</td><td>áno</td><td>áno</td><td>1</td><td>43 s</td></tr>
+<tr><td><strong>Gemini Omni 1.2</strong></td><td>4</td><td>nie</td><td>áno</td><td>áno</td><td>2,25</td><td>54 s</td></tr>
+<tr><td><strong>HappyWan</strong></td><td>1</td><td>nie</td><td>áno</td><td>áno</td><td>2</td><td>186 s</td></tr>
+<tr><td><strong>Kling 4.5</strong></td><td>0</td><td>áno</td><td>áno</td><td>nie</td><td>2,5</td><td>209 s</td></tr>
+<tr><td><strong>Seedance 2.6</strong></td><td>0</td><td>nie</td><td>áno</td><td>nie</td><td>7</td><td>257 s</td></tr>
+</tbody></table>
+<p>Pri príbehu „áno“ znamená, že rukavica, plot a&nbsp;večer po strihoch sedia. Drobnosti sú opísané vyššie.</p>
+<p>Na platforme Higgsfield, kde sme testovali, stojí sekunda videa z&nbsp;modelu Muse Video 2 jeden kredit, z&nbsp;modelu Seedance 2.6 sedem. Päťsekundové video tak vyjde na 5 alebo na 35 kreditov. Lacnejší z&nbsp;nich mal v&nbsp;slovenských nápisoch všetky štyri riadky správne, drahší ani jeden. Rozdiel je aj v&nbsp;čakaní: z&nbsp;prvých piatich porovnávaných videí mal Muse každé hotové do minúty, Seedance pri troch potreboval vyše štyroch minút.</p>
+<p><strong>Ktorý model by sme skúsili prvý?</strong> Muse Video 2. S&nbsp;lepším zadaním zvládol príbeh, výrobok aj reč a&nbsp;bol z&nbsp;piatich najlacnejší. Slovenské nápisy napísal bez chyby aj bez úprav zadania. Kling 4.5 zas zvládol príbeh pri oboch verziách, v&nbsp;našom teste mu teda stačilo aj menej presné zadanie. Pri výrobku však skontrolujte každý detail.</p>
+<h2 id="ako-zadat-ai-video-aby-ste-ho-nemuseli-prerabat">Ako zadať AI video, aby ste ho nemuseli prerábať</h2>
+<ol>
+<li><strong>Opíšte predmet, nielen jeho názov.</strong> Tvar, farba, kde má otvor, na ktorom konci je displej.</li>
+<li><strong>Rozdeľte dej na sekundy.</strong> Napíšte, čo sa stane od nultej do tretej sekundy, čo potom a&nbsp;čo má byť na konci.</li>
+<li><strong>Prečítajte si dialóg nahlas.</strong> Povedal by to človek v&nbsp;tej chvíli naozaj? Nechajte mu čas aj na to, čo práve robí.</li>
+<li><strong>Skontrolujte, či si vety neprotirečia.</strong> Najmä pri tom, kam čo smeruje a&nbsp;kto čo drží.</li>
+<li><strong>Skúšajte na lacnom modeli.</strong> Keď zadanie funguje, pustite ho aj na drahšom.</li>
+<li><strong>Slovenský text až v&nbsp;strihu.</strong> Výsledok aj tak skontrolujte, model si môže nápis v&nbsp;pozadí pridať sám.</li>
+<li><strong>Pri výrobku priložte fotku a&nbsp;pozrite každý záber.</strong> Ak sa chyba zopakuje aj pri presnom zadaní, vymeňte model.</li>
+</ol>
+<p>Ak hľadáte pomoc s&nbsp;videami na sociálne siete, pozrite si našu <a href="/sprava-socialnych-sieti" title="správu sociálnych sietí">správu sociálnych sietí</a>. Chcete video použiť v&nbsp;kampani? Pomôžeme vám aj s&nbsp;<a href="/youtube-reklama" title="reklamou na YouTube">reklamou na YouTube</a>.</p>
+<h2 id="ako-spoznat-ai-video">Ako spoznať AI video</h2>
+<ul>
+<li><strong>Nápisy v&nbsp;pozadí.</strong> Zastavte video a&nbsp;prečítajte si cenovky, tabuľky a&nbsp;papiere na dverách.</li>
+<li><strong>Slovenské písmená.</strong> Pozrite sa na ľ, č, ň a&nbsp;dĺžne, chyba býva v&nbsp;jedinom znaku.</li>
+<li><strong>Strihy.</strong> Porovnajte ten istý predmet, svetlo a&nbsp;oblohu pred strihom a&nbsp;po ňom.</li>
+<li><strong>Výrobky.</strong> Skontrolujte, či sú logo a&nbsp;displej tam, kde na skutočnom výrobku.</li>
+</ul>
+<p>Pri krátkom zábere bez textu a&nbsp;bez strihu tieto pomôcky nemusia stačiť.</p>
+<h2 id="podrobnosti-o-teste">Podrobnosti o&nbsp;teste</h2>
+<p>Všetkých 58 videí stálo 1 091,5 kreditu. Päť modelov sme porovnali na rovnakých ôsmich videách: dva nápisy, dva pokusy s&nbsp;ukázaním výrobku, dve verzie jeho použitia a&nbsp;dve verzie príbehu. Zvyšok tvorili ťažké pohyby, slovenská reč, skúšobné videá s&nbsp;moderátorkou počasia a&nbsp;jedno video z&nbsp;protirečivého zadania. Pri lepších zadaniach sme zápis prispôsobili odporúčaniam výrobcov, napríklad ako označiť fotku alebo zapísať repliku. PixVerse V7 v&nbsp;teste chýba, na platforme nebol dostupný.</p>
+<p>Prvú verziu použitia pištole pri prvom spustení Seedance odmietol s&nbsp;odkazom na autorské práva a&nbsp;Muse skončil technickou chybou. To isté zadanie prešlo na druhý raz a&nbsp;kredity za neúspešné spustenia sa vrátili.</p>
+<p>Nápisy a&nbsp;detaily sme kontrolovali na zväčšených snímkach, pri kontrole pomáhala AI. Všetky postavy sú vymyslené. Fotografia výrobku je z&nbsp;ponuky klienta Starbomedia.</p>
+<p>Ako si AI vedie pri obrázkoch, si prečítajte v&nbsp;našom <a href="/test-ai-modelov-na-obrazky" title="teste siedmich AI modelov na obrázky">teste siedmich AI modelov na obrázky</a>.</p>
+<section id="faq">
+<h2>Často kladené otázky</h2>
+<details>
+<summary>Ktorý AI model na video je najlepší?</summary>
+<p>V&nbsp;našom teste obstál najlepšie Muse Video 2. Napísal oba slovenské nápisy bez chyby a&nbsp;s&nbsp;presným zadaním zvládol príbeh, výrobok aj slovenskú reč. Veľký vplyv však malo samotné zadanie: pri prvej verzii zvládol príbeh so strihmi len Kling 4.5.</p>
+</details>
+<details>
+<summary>Napíše AI vo videu správne po slovensky?</summary>
+<p>Niektoré modely áno. Dva slovenské nápisy napísali bez chyby Muse Video 2 a&nbsp;Gemini Omni 1.2, ostatné tri modely sa pomýlili. Do reklamy odporúčame pridať text až v&nbsp;strihu.</p>
+</details>
+<details>
+<summary>Prečo mi AI video nevychádza?</summary>
+<p>Často je na vine zadanie. V&nbsp;našom teste odstránil hlavné chyby príbehu so strihmi pri všetkých piatich modeloch presnejší opis predmetu a&nbsp;deja. Ak sa tá istá chyba opakuje aj pri presnom zadaní, skúste iný model.</p>
+</details>
+<details>
+<summary>Koľko stojí AI video?</summary>
+<p>Na platforme Higgsfield stála v&nbsp;decembri 2026 sekunda videa od 1 do 7 kreditov podľa modelu. Rátajte aj s&nbsp;opakovaním, nie každý pokus vyjde podľa zadania.</p>
+</details>
+<details>
+<summary>Dá sa AI video použiť na reklamu výrobku?</summary>
+<p>Áno, ak výrobok vo videu zodpovedá skutočnosti. Modelu dajte fotku výrobku a&nbsp;pred zverejnením porovnajte tvar, logo aj ovládacie prvky so skutočným kusom.</p>
+</details>
+<details>
+<summary>Treba AI video v reklame označiť?</summary>
+<p>Závisí to od toho, čo je na ňom. Pri videu s&nbsp;realistickým človekom označenie odporúčame. Podrobnosti sú v&nbsp;článku o&nbsp;<a href="/ai-act-oznacovanie-ai-obsahu-v-reklame" title="označovaní AI obsahu podľa AI Act">označovaní AI obsahu podľa AI Act</a>.</p>
+</details>
+</section>
+</div>
+</article>
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Veľký test AI modelov na video: päť generátorov, dve zadania a jedno „Čresvé pečiko“",
+    "description": "Päť AI modelov na video v slovenskom teste. Pozrite si ukážky vedľa seba a ako lepšie zadanie zmenilo výsledok.",
+    "datePublished": "2026-12-27",
+    "dateModified": "2026-12-27",
+    "inLanguage": "sk",
+    "author": [
+      {
+        "@type": "Organization",
+        "name": "Starbomedia",
+        "url": "https://starbomedia.sk"
+      },
+      {
+        "@type": "Person",
+        "name": "Peter Štrbo",
+        "jobTitle": "CEO a zakladateľ, Starbomedia",
+        "url": "https://starbomedia.sk/tim-starbomedia",
+        "knowsAbout": [
+          "Google Ads",
+          "SEO",
+          "e-commerce"
+        ]
+      }
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "Starbomedia",
+      "url": "https://starbomedia.sk",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://starbomedia.sk/logo.png"
+      }
+    },
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://starbomedia.sk/blog/test-ai-modelov-na-video/hero-test-ai-modelov-na-video.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://starbomedia.sk/test-ai-modelov-na-video"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Ktorý AI model na video je najlepší?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "V našom teste obstál najlepšie Muse Video 2. Napísal oba slovenské nápisy bez chyby a s presným zadaním zvládol príbeh, výrobok aj slovenskú reč. Veľký vplyv však malo samotné zadanie: pri prvej verzii zvládol príbeh so strihmi len Kling 4.5."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Napíše AI vo videu správne po slovensky?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Niektoré modely áno. Dva slovenské nápisy napísali bez chyby Muse Video 2 a Gemini Omni 1.2, ostatné tri modely sa pomýlili. Do reklamy odporúčame pridať text až v strihu."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Prečo mi AI video nevychádza?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Často je na vine zadanie. V našom teste odstránil hlavné chyby príbehu so strihmi pri všetkých piatich modeloch presnejší opis predmetu a deja. Ak sa tá istá chyba opakuje aj pri presnom zadaní, skúste iný model."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Koľko stojí AI video?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Na platforme Higgsfield stála v decembri 2026 sekunda videa od 1 do 7 kreditov podľa modelu. Rátajte aj s opakovaním, nie každý pokus vyjde podľa zadania."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Dá sa AI video použiť na reklamu výrobku?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Áno, ak výrobok vo videu zodpovedá skutočnosti. Modelu dajte fotku výrobku a pred zverejnením porovnajte tvar, logo aj ovládacie prvky so skutočným kusom."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Treba AI video v reklame označiť?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Závisí to od toho, čo je na ňom. Pri videu s realistickým človekom označenie odporúčame. Podrobnosti sú v článku o označovaní AI obsahu podľa AI Act."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Domov",
+        "item": "https://starbomedia.sk/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://starbomedia.sk/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Veľký test AI modelov na video: päť generátorov, dve zadania a jedno „Čresvé pečiko“"
+      }
+    ]
+  }
+]
+</script>
