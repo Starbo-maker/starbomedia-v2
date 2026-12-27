@@ -28,7 +28,7 @@
 <li><strong>V aplikácii Gemini</strong> ho majú všetci používatelia od 18 rokov. Z jedného promptu vytvoríte až 4 obrázky naraz, s predplatným Google AI Pro alebo Ultra až 10.</li>
 <li><strong>Cez API</strong> je len v platenej úrovni. Obrázok v rozlíšení 1K stojí 0,0336 $, v 2K 0,0504 $, v 4K 0,113 $ a v 8K 0,3402 $ (cenník k 9. 12. 2026). Je to rovnaká cena ako pri Nano Banana 2.1.</li>
 <li><strong>Pre e-shopy</strong> sú podľa nás najzaujímavejšie výrezy produktov, lokalizácia bannerov a série vizuálov v jednom štýle. Pri obrázkoch do Merchant Center nemažte metadáta o AI pôvode.</li>
-<li><strong>Prvé skúsenosti:</strong> v našom decembrovom teste napísal všetky slovenské texty správne a skutočný výrobok zachoval podľa fotky. Nie každá úprava mu však vyšla. Pri fotorealizme ľudí sa recenzie rozchádzajú.</li>
+<li><strong>Prvé skúsenosti:</strong> v našom decembrovom teste napísal všetky slovenské texty správne a skutočný výrobok zachoval podľa fotky. Zvládol aj všetkých päť úprav hotových obrázkov. Pri fotorealizme ľudí sa recenzie rozchádzajú.</li>
 <li><strong>Každý obrázok nesie SynthID a C2PA.</strong> Viditeľné označenie podľa AI Act tým ale nemáte vybavené, ak ide o deepfake.</li>
 </ul>
 <h2 id="co-je-nano-banana-3">Čo je Nano Banana 3</h2>
@@ -143,7 +143,7 @@
 <p>Výber objektu a úprava len tej časti obrázka sa najviac prejaví pri drobných opravách. Typický príklad z našej praxe: model do pozadia dokreslí výrobok so značkou, ktorú v reklame mať nechcete, alebo knihu s nezmyselným titulom. Doteraz sme to opravovali úpravou celého obrázka a dúfali, že sa nič iné nezmení. S výberom objektu by mala stačiť oprava jedného prvku.</p>
 <h2 id="prve-skusenosti-s-nano-banana-3-upravy-ano-fotorealizmus-zat">Prvé skúsenosti s Nano Banana 3: úpravy áno, fotorealizmus zatiaľ nie</h2>
 <p>Hneď po vydaní sme Nano Banana 3 vyskúšali na niekoľkých zadaniach. Úpravy objektov fungovali veľmi dobre, fotografie však na nás pôsobili menej prirodzene než pri predchodcoch. Bol to dojem z malej vzorky.</p>
-<p>Väčší test sme dokončili 27. decembra 2026. Pri úpravách v ňom model zmenil zľavu na banneri aj odstránil výrobok bez chyby, prefarbiť kartónovú krabičku však nezvládol ani v jednom z dvoch pokusov. Prirodzenosť fotografií sme nemerali. Všetky výsledky nájdete v článku <a href="/test-ai-modelov-na-obrazky" title="Test AI modelov na obrázky">Test AI modelov na obrázky</a>.</p>
+<p>Väčší test sme dokončili 27. decembra 2026. Pri úpravách v ňom model zvládol všetkých päť zadaní, od zmeny zľavy na banneri po výmenu muža za ženu. Prirodzenosť fotografií sme nemerali. Všetky výsledky nájdete v článku <a href="/test-ai-modelov-na-obrazky" title="Test AI modelov na obrázky">Test AI modelov na obrázky</a>.</p>
 <p>Komunita a prvé recenzie sa zhodujú pri úpravách, pri fotorealizme nie.</p>
 <h3 id="co-hovori-komunita-na-reddite">Čo hovorí komunita na Reddite</h3>
 <p>V subreddite r/GeminiAI sa hneď po vydaní objavila séria vlákien, ktoré porovnávajú trojku s Nano Banana 2.1 a Pro. Najčastejšia výhrada sa týka fotiek ľudí. Autor vlákna <a href="https://www.reddit.com/r/GeminiAI/comments/1yg9dcm/nanobanana_3_is_far_less_realistic_when_it_comes/" title="„NanoBanana 3 is far less realistic when it comes to human photography“" target="_blank" rel="noopener noreferrer">„NanoBanana 3 is far less realistic when it comes to human photography“</a> píše, že výstupy pôsobia viac ilustračne než pri verzii 2.1. Vo vlákne <a href="https://www.reddit.com/r/GeminiAI/comments/1ygk5nx/nano_banana_3_is_a_bummer_vs_21/" title="„Nano Banana 3 is a Bummer VS 2.1“" target="_blank" rel="noopener noreferrer">„Nano Banana 3 is a Bummer VS 2.1“</a> autor opisuje menej detailov, slabšie svetlo a „voskovú“ pokožku. Dodáva, že model výrazne mení črty tváre oproti verzii 2.1.</p>
@@ -167,13 +167,13 @@
 <li><strong>Dátové grafiky.</strong> Model si hodnoty prispôsobí tak, aby grafika „vyzerala rozumne“. Grafy s presnými číslami kreslíme skriptom, nie cez AI.</li>
 <li><strong>Drobný text na produkte.</strong> Pri úpravách produktových fotiek model často pokazí malé písmo na etikete.</li>
 </ul>
-<p>Google pri trojke opisuje funkcie, ktoré by mohli pomôcť pri viacerých z nich: úpravu jedného objektu, vrstvy, lepšiu konzistenciu produktov a čitateľnejší text. Ako obstál v praxi, sme zisťovali v decembrovom teste, kde vytvoril 36 obrázkov:</p>
+<p>Google pri trojke opisuje funkcie, ktoré by mohli pomôcť pri viacerých z nich: úpravu jedného objektu, vrstvy, lepšiu konzistenciu produktov a čitateľnejší text. Ako obstál v praxi, sme zisťovali v decembrovom teste, kde vytvoril 40 obrázkov:</p>
 <ul>
 <li><strong>Slovenské texty:</strong> bez chyby na všetkých desiatich obrázkoch, na ktorých sme ich kontrolovali. Boli to bannery, tabuľa s denným menu, graf a úprava hotového bannera.</li>
 <li><strong>Výrobok podľa fotky:</strong> bežeckú a zimnú obuv aj bicykel zachoval vo všetkých pokusoch. Drobný nápis na plášti bicykla skomolil.</li>
 <li><strong>Vymyslené značky:</strong> na štyroch banneroch s bicyklom nepridal žiadne logo navyše. Opravu značky v pozadí výberom objektu sme neskúšali.</li>
 <li><strong>Počty a výšky:</strong> masážny valček nakreslil so správnymi 12 kotúčmi a lyží bolo šesť, ako sme chceli. Výška jedného páru nesedela.</li>
-<li><strong>Úpravy:</strong> zmenil zľavu na banneri a odstránil výrobok. Kartónová krabička, ktorá mala byť zelená, ostala v oboch pokusoch hnedosivá.</li>
+<li><strong>Úpravy:</strong> zmenil zľavu na banneri, odstránil výrobok, prefarbil krabičku aj tričko na fotke a vymenil muža za ženu. Pri výmene sme nenašli nápadnú chybu ani v jednom z dvoch pokusov.</li>
 </ul>
 <p>Na jedno zadanie pripadli jeden až dva pokusy, ide teda o malý praktický test. Vrstvy, SVG a viac kôl úprav za sebou sme v ňom neskúšali.</p>
 <p>V teste nakreslil graf z piatich čísel takmer presne, najväčšia odchýlka bola 0,4 %. Bol to však jediný pokus a na dátové grafiky AI nepoužijeme ani pri trojke. Pri číslach je deterministický skript stále bezpečnejší než akýkoľvek generátor obrázkov.</p>
@@ -230,7 +230,7 @@
 </details>
 </section>
 <h2 id="zaver">Záver</h2>
-<p>Nano Banana 3 nie je len kvalitnejší generátor. Mení spôsob práce s obrázkom: namiesto opakovaného generovania upravujete konkrétne objekty, vrstvy a texty. Pre e-shopy a marketérov to môže ušetriť najviac času pri výrezoch produktov, lokalizácii a sériách kreatív. Naše testy aj recenzie potvrdzujú, že väčšinu úprav zvládne, nie však každú. Pri fotorealistických obrázkoch ľudí je zatiaľ na mieste opatrnosť.</p>
+<p>Nano Banana 3 nie je len kvalitnejší generátor. Mení spôsob práce s obrázkom: namiesto opakovaného generovania upravujete konkrétne objekty, vrstvy a texty. Pre e-shopy a marketérov to môže ušetriť najviac času pri výrezoch produktov, lokalizácii a sériách kreatív. Naše testy aj recenzie potvrdzujú, jeho silu v úpravách. Pri fotorealistických obrázkoch ľudí je zatiaľ na mieste opatrnosť.</p>
 <p>Po decembrovom teste by sme ním začali pri banneroch so slovenským textom. Do kampaní ho nasadzujte postupne a s rovnakou kontrolou ako pri predchodcoch: značky v pozadí, text na produkte, diakritika a čísla. Ak chcete pomôcť s <a href="/ai-studio/marketing-bannery" title="AI marketingové bannery">AI kreatívami pre Google Ads alebo Meta Ads</a>, <a href="https://starbomedia.sk/kontakt" title="ozvite sa nám">ozvite sa nám</a>.</p>
 
   </div>

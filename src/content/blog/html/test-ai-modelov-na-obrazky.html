@@ -12,7 +12,7 @@
 <li><a href="#pocitanie-sest-lyzi-ano-ich-vysky-nie">Počítanie: šesť lyží áno, ich výšky nie</a></li>
 <li><a href="#vernost-vyrobku-topanky-ano-drobne-pismo-nie">Vernosť výrobku: topánky áno, drobné písmo nie</a></li>
 <li><a href="#kratke-alebo-podrobne-zadanie-bicykel-v-dvoch-verziach">Krátke, alebo podrobné zadanie? Bicykel v dvoch verziách</a></li>
-<li><a href="#upravy-hotoveho-obrazka-nove-cislo-napisali-spravne-vsetky">Úpravy hotového obrázka: nové číslo napísali správne všetky</a></li>
+<li><a href="#uprava-hotovej-fotky-tricko-zvladli-vsetky-vymenu-cloveka-st">Úprava hotovej fotky: tričko zvládli všetky, výmenu človeka štyri</a></li>
 <li><a href="#ludia-posudte-sami">Ľudia: posúďte sami</a></li>
 <li><a href="#kuchyna-po-vareni-spoznali-by-ste-ze-je-to-ai">Kuchyňa po varení: spoznali by ste, že je to AI?</a></li>
 <li><a href="#vysledky-v-jednej-tabulke">Výsledky v jednej tabuľke</a></li>
@@ -37,16 +37,16 @@
 <tr><td><strong>Počítanie a logika</strong></td><td>šesť lyží v troch výškach, cvičenie s gumou</td><td>počty, výšky a uchytenie gumy</td><td>1</td></tr>
 <tr><td><strong>Vernosť výrobku</strong></td><td>bežecká a zimná obuv, bicykel a masážny valček podľa fotky</td><td>tvar, logo, drobné nápisy a počet dielov</td><td>2, valček 1</td></tr>
 <tr><td><strong>Krátke a podrobné zadanie</strong></td><td>banner s tým istým bicyklom v dvoch verziách</td><td>čo zmení samotné zadanie</td><td>2 a 2</td></tr>
-<tr><td><strong>Úprava obrázka</strong></td><td>iná zľava na banneri, odstránený výrobok, prefarbená krabička</td><td>či sa zmenilo len to, čo malo</td><td>1, 1 a 2</td></tr>
+<tr><td><strong>Úprava obrázka</strong></td><td>iná farba trička, žena namiesto muža, iná zľava na banneri, odstránený výrobok, prefarbená krabička</td><td>či sa zmenilo len to, čo malo</td><td>2, 2, 1, 1 a 2</td></tr>
 <tr><td><strong>Ľudia a bežná fotka</strong></td><td>ten istý muž v troch scénach, portrét, kuchyňa</td><td>znamienko na tvári, ostatné posúdite sami</td><td>1, 2 a 1</td></tr>
 </tbody>
 </table>
-<p>Testovali sme 26. a 27. decembra 2026 na platforme Higgsfield a vzniklo 252 obrázkov. Každý model dostal rovnaké znenie zadania. Písali sme ho po anglicky, slovenské boli len texty na obrázkoch a názov jedla. Ide o malý praktický test, nie o vedecké meranie, a pri ďalšom pokuse môže model dopadnúť inak.</p>
+<p>Testovali sme 26. a 27. decembra 2026 na platforme Higgsfield a vzniklo 280 obrázkov. Každý model dostal rovnaké znenie zadania. Písali sme ho po anglicky, slovenské boli len texty na obrázkoch a názov jedla. Ide o malý praktický test, nie o vedecké meranie, a pri ďalšom pokuse môže model dopadnúť inak.</p>
 <h2 id="tl-dr">TL;DR: ako to dopadlo</h2>
 <ul>
 <li><strong>Slovenský text:</strong> bez jedinej chyby písali GPT Image 2.6, Nano Banana 3 a Muse Image 2.</li>
 <li><strong>Zadanie:</strong> podrobný opis nepridal správnejšie písmená, ale poriadok. S ním modely dodržali rozloženie a nepridávali logá ani slogany navyše.</li>
-<li><strong>Úprava bannera:</strong> zmeniť zľavu z 20 % na 35 % a zvyšok textu nechať tak zvládlo všetkých sedem modelov.</li>
+<li><strong>Úprava hotovej fotky:</strong> farbu trička zmenili správne všetky modely v oboch pokusoch. Pri výmene muža za ženu boli bez nápadnej chyby štyri zo siedmich.</li>
 <li><strong>Grafy:</strong> čísla boli správne všade, výšky stĺpcov nie. Najväčšia chyba bola 35,6 %.</li>
 <li><strong>Výrobok podľa fotky:</strong> topánky a bicykel si zachovali tvar aj logo. Chyby boli v drobnom písme a v počte opakovaných dielov.</li>
 <li><strong>Cena:</strong> od 0,25 do 2,5 kreditu za obrázok. Najlacnejší model mal slovenské texty všetky správne, najdrahší štyri zo šiestich.</li>
@@ -56,8 +56,8 @@
 <table>
 <thead><tr><th>Model</th><th>Výrobca</th><th>Kredity za obrázok</th><th>Čakanie (medián)</th></tr></thead>
 <tbody>
-<tr><td><strong>Muse Image 2</strong></td><td>Meta</td><td>0,25</td><td>15 s</td></tr>
-<tr><td><strong>Nano Banana 3</strong></td><td>Google</td><td>0,75</td><td>35 s</td></tr>
+<tr><td><strong>Muse Image 2</strong></td><td>Meta</td><td>0,25</td><td>16 s</td></tr>
+<tr><td><strong>Nano Banana 3</strong></td><td>Google</td><td>0,75</td><td>33 s</td></tr>
 <tr><td><strong>Seedream 5.5</strong></td><td>ByteDance</td><td>1,5</td><td>31 s</td></tr>
 <tr><td><strong>GPT Image 2.6</strong></td><td>OpenAI</td><td>2</td><td>40 s</td></tr>
 <tr><td><strong>FLUX 3.1</strong></td><td>Black Forest Labs</td><td>2</td><td>17 s</td></tr>
@@ -159,16 +159,36 @@ Correct Slovak diacritics. No other text, no other logos, no people.</pre>
 <li><strong>Bicykel:</strong> tvar aj nápis na ráme sedeli po oboch zadaniach. Raz po krátkom zadaní odrezal okraj časť predného kolesa.</li>
 </ul>
 <p>Krátke zadanie teda nie je chyba, keď hľadáte nápady. GPT a Muse po ňom podľa nás spravili výraznejšie bannery než po podrobnom. Podrobné sa oplatí, keď potrebujete sériu reklám v jednom štýle a nechcete prekvapenia.</p>
-<h2 id="upravy-hotoveho-obrazka-nove-cislo-napisali-spravne-vsetky">Úpravy hotového obrázka: nové číslo napísali správne všetky</h2>
-<p>Často nepotrebujete nový obrázok, len malú zmenu v tom, ktorý už máte. Modely mali na banneri zmeniť zľavu z 20 % na 35 % a ostatné nechať tak. Všetkých sedem napísalo nové číslo správne a nepokazilo pri tom žiadny iný text.</p>
+<h2 id="uprava-hotovej-fotky-tricko-zvladli-vsetky-vymenu-cloveka-st">Úprava hotovej fotky: tričko zvládli všetky, výmenu človeka štyri</h2>
+<p>Často nepotrebujete nový obrázok, len zmenu v tom, ktorý už máte. Zmeniť sa má iba to, čo napíšete, a všetko ostatné má zostať rovnaké. Vyskúšali sme to na fotke z kaviarne: muž a žena v bielych tričkách a za nimi zrkadlo. Obaja sú vymyslení, fotku vytvoril model Kling Image 4.0, ktorý v teste nesúťažil. Každý model mal na každú úpravu dva pokusy.</p>
+<h3>Iná farba trička</h3>
+<p>Muž mal mať namiesto bieleho trička svetlozelené, a to aj v zrkadle. Nápis „DOBRÉ RÁNO“, záhyby a biele tričko ženy vedľa neho mali zostať. Zvládli to všetky modely v oboch pokusoch, líšil sa len odtieň zelenej.</p>
 <figure>
-<a href="/blog/test-ai-modelov-na-obrazky/uprava-zlavy-na-banneri.webp" target="_blank" rel="noopener" title="Zväčšiť obrázok"><img src="/blog/test-ai-modelov-na-obrazky/uprava-zlavy-na-banneri.webp" alt="Banner pred úpravou a po nej" loading="lazy" decoding="async" width="1800" height="795"></a>
-<figcaption>Zmeniť sa malo len číslo v nadpise. Pôvodný banner vznikol bez AI.</figcaption>
+<a href="/blog/test-ai-modelov-na-obrazky/uprava-farby-tricka-7-modelov.webp" target="_blank" rel="noopener" title="Zväčšiť obrázok"><img src="/blog/test-ai-modelov-na-obrazky/uprava-farby-tricka-7-modelov.webp" alt="Fotka s bielym tričkom a úpravy od siedmich AI modelov so zeleným tričkom" loading="lazy" decoding="async" width="1800" height="800"></a>
+<figcaption>Prvý obrázok je predloha, na ostatných mali modely zmeniť len farbu mužovho trička. Prvý pokus každého modelu.</figcaption>
 </figure>
-<p>Použili sme takéto zadanie. Môžete si ho upraviť pre vlastný banner:</p>
-<pre style="margin:16px 0 24px;white-space:pre-wrap;overflow-wrap:anywhere;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:16px 20px;font-size:14px;line-height:1.6">Edit this banner. Change only the number in the headline from "20 %" to "35 %". Keep everything else identical: the same font, size, colors, layout, all other Slovak text and the illustration.</pre>
+<h3>Žena namiesto muža</h3>
+<p>Druhé zadanie bolo ťažšie. Na mužovom mieste mala stáť žena s krátkymi blond vlasmi, v rovnakom postoji, v tom istom tričku, s tými istými okuliarmi a hrnčekom. Nápis na hrudi mali správne všetky obrázky a druhá žena na fotke zostala. Zblízka sa však ukázali chyby:</p>
+<ul>
+<li><strong>Seedream 5.5 a Nano Banana 2</strong> pridali v jednom pokuse nápis aj na chrbát v zrkadle. Na pôvodnej fotke tam nebol.</li>
+<li><strong>Nano Banana 2</strong> v druhom pokuse nechal žene chlpaté mužské predlaktie a dal jej iné okuliare.</li>
+<li><strong>GPT Image 2.6</strong> pridal v oboch pokusoch zlaté náušnice, o ktoré sme nežiadali.</li>
+</ul>
+<p>Nano Banana 3, Muse Image 2, Grok Image 2.0 a FLUX 3.1 nemali nápadnú chybu ani v jednom pokuse. Drobné rozdiely, napríklad v odtieni pleti alebo v detaile hodiniek, nájdete po priblížení aj u nich.</p>
+<figure>
+<a href="/blog/test-ai-modelov-na-obrazky/vymena-muza-za-zenu-7-modelov.webp" target="_blank" rel="noopener" title="Zväčšiť obrázok"><img src="/blog/test-ai-modelov-na-obrazky/vymena-muza-za-zenu-7-modelov.webp" alt="Predloha s mužom a úpravy od siedmich AI modelov so ženou" loading="lazy" decoding="async" width="1800" height="800"></a>
+<figcaption>Prvý obrázok je predloha, na ostatných mali modely nahradiť muža ženou. Prvý pokus každého modelu.</figcaption>
+</figure>
+<figure>
+<a href="/blog/test-ai-modelov-na-obrazky/chyby-po-uprave-fotky.webp" target="_blank" rel="noopener" title="Zväčšiť obrázok"><img src="/blog/test-ai-modelov-na-obrazky/chyby-po-uprave-fotky.webp" alt="Výrezy s chybami po výmene muža za ženu" loading="lazy" decoding="async" width="1800" height="536"></a>
+<figcaption>Nápis na chrbte v zrkadle, mužské predlaktie a náušnice, ktoré v zadaní neboli.</figcaption>
+</figure>
+<p>Použili sme takéto zadanie. Napísali sme v ňom nielen to, čo sa má zmeniť, ale aj to, čo má zostať:</p>
+<pre style="margin:16px 0 24px;white-space:pre-wrap;overflow-wrap:anywhere;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:16px 20px;font-size:14px;line-height:1.6">Edit this photo. Replace only the man with a fictional woman around 35 with short blond hair, also in the mirror reflection. She stands in exactly the same place and pose, wears the same white T-shirt with the printed words "DOBRÉ RÁNO", the same round glasses and wristwatch and holds the same yellow mug in the same hand. The other woman stays completely unchanged. Keep everything else identical: background, light, camera angle and framing.</pre>
+<h3>Zľava, výrobok a krabička</h3>
+<p>Jednoduchšie úpravy vyšli väčšinou dobre. Modely mali na banneri zmeniť zľavu z 20 % na 35 % a ostatné nechať tak. Všetkých sedem napísalo nové číslo správne a nepokazilo pri tom žiadny iný text.</p>
 <p>Rovnako všetky modely čisto odstránili jeden z troch výrobkov na bielom pozadí.</p>
-<p>Zradnejšie bolo prefarbiť na fotke len kartónovú krabičku sviečky. V oboch pokusoch to bez chyby zvládli GPT, Muse a Grok. Nano Banana 3 nechal kartón hnedosivý, hoci mal byť zelený. FLUX pokazil slovo na obale, Seedream pridal na krabičku záhyby a Nano Banana 2 prefarbil aj odraz na stole.</p>
+<p>Zradnejšie bolo prefarbiť na fotke len kartónovú krabičku sviečky. V oboch pokusoch to bez chyby zvládli GPT, Muse, Grok a Nano Banana 3. Ten zvolil sivšiu zelenú než ostatné modely. FLUX pokazil slovo na obale, Seedream pridal na krabičku záhyby a Nano Banana 2 prefarbil aj odraz na stole.</p>
 <h2 id="ludia-posudte-sami">Ľudia: posúďte sami</h2>
 <p>Každý model si najprv vymyslel vlastného muža so znamienkom na ľavom líci a potom ho mal dať do ďalších dvoch scén. Šesť modelov dalo znamienko na správnu stranu, Nano Banana 2 na opačnú. Či je na všetkých troch obrázkoch ten istý človek, posúďte sami.</p>
 <figure>
@@ -209,11 +229,12 @@ Correct Slovak diacritics. No other text, no other logos, no people.</pre>
 <tr><td><strong>Zmena čísla alebo ceny na banneri</strong></td><td>Nano Banana 3</td><td>nové číslo správne, zvyšok bannera ostal podľa merania takmer rovnaký</td></tr>
 <tr><td><strong>Topánky v novej scéne</strong></td><td>Muse Image 2, Nano Banana 3</td><td>topánky zachovali všetky modely, tieto dva sú najlacnejšie</td></tr>
 <tr><td><strong>Výrobok s opakovanými dielmi</strong></td><td>Nano Banana 3, GPT Image 2.6</td><td>správny počet kotúčov, pri GPT skontrolujte značku</td></tr>
-<tr><td><strong>Zmena farby jednej časti</strong></td><td>Muse Image 2, GPT Image 2.6</td><td>bez chyby v oboch pokusoch</td></tr>
+<tr><td><strong>Zmena farby jednej časti</strong></td><td>Nano Banana 3, Muse Image 2</td><td>tričko aj krabička bez chyby v oboch pokusoch, v teste boli najlacnejšie</td></tr>
+<tr><td><strong>Výmena človeka na fotke</strong></td><td>Nano Banana 3, Muse Image 2</td><td>bez nápadnej chyby v oboch pokusoch, v teste boli najlacnejšie</td></tr>
 <tr><td><strong>Graf s presnými číslami</strong></td><td>žiadny</td><td>presnejšie je nakresliť ho z údajov</td></tr>
 </tbody>
 </table>
-<p>Ak by sme mali začať jediným modelom, bol by to Nano Banana 3. Mal správne všetky slovenské texty, presný graf aj počet kotúčov a stál 0,75 kreditu. Chybu spravil pri prefarbení krabičky a pri výške červených lyží. Čo vie a kde ho nájdete, sme opísali v článku o <a href="/nano-banana-3" title="Nano Banana 3">Nano Banana 3</a>.</p>
+<p>Ak by sme mali začať jediným modelom, bol by to Nano Banana 3. Mal správne všetky slovenské texty, presný graf aj počet kotúčov a stál 0,75 kreditu. Chybu spravil pri výške červených lyží. Čo vie a kde ho nájdete, sme opísali v článku o <a href="/nano-banana-3" title="Nano Banana 3">Nano Banana 3</a>.</p>
 <h2 id="ako-zadat-a-skontrolovat-ai-obrazok-pre-e-shop">Ako zadať a skontrolovať AI obrázok pre e-shop</h2>
 <ol>
 <li><strong>Zadanie píšte ako pre grafika.</strong> Opíšte rozloženie, farby a písmo, nielen to, čo má byť na fotke.</li>
@@ -226,9 +247,9 @@ Correct Slovak diacritics. No other text, no other logos, no people.</pre>
 </ol>
 <p>Ak bannery nechcete vyrábať sami, pozrite si, ako pripravujeme <a href="/ai-studio/marketing-bannery" title="marketingové bannery">marketingové bannery</a>.</p>
 <h2 id="podrobnosti-o-teste">Podrobnosti o teste</h2>
-<p>Všetkých 252 obrázkov v rozlíšení 2K stálo 416 kreditov. Test mal 22 zadaní. Šesť modelov vytvorilo po 36 obrázkov, FLUX pre zablokované zadania 32. Ďalšie štyri vznikli na GPT Image 2.6 v najvyššej kvalite. Nastavenia neboli úplne rovnaké: GPT Image 2.6 a FLUX bežali vo vysokej kvalite, Grok v strednej, Nano Banana 3 s vyššou úrovňou premýšľania a zvyšné modely v základnom nastavení. MAI-Image-2.7 od Microsoftu v teste chýba, na platforme nebol dostupný.</p>
+<p>Všetkých 280 obrázkov v rozlíšení 2K stálo 460 kreditov. Test mal 24 zadaní. Šesť modelov vytvorilo po 40 obrázkov, FLUX pre zablokované zadania 36. Ďalšie štyri vznikli na GPT Image 2.6 v najvyššej kvalite. Nastavenia neboli úplne rovnaké: GPT Image 2.6 a FLUX bežali vo vysokej kvalite, Grok v strednej, Nano Banana 3 s vyššou úrovňou premýšľania a zvyšné modely v základnom nastavení. MAI-Image-2.7 od Microsoftu v teste chýba, na platforme nebol dostupný.</p>
 <p>Nepodarené obrázky sme neopakovali. Zopakovali sme len zadania, ktoré zastavil bezpečnostný filter: Grokovi ženu cvičiacu s gumou, ktorú na druhý pokus nakreslil, a FLUXu štyri bannery s bicyklom. Kredity za zablokované zadania sa vrátili.</p>
-<p>Texty a počty sme kontrolovali na zväčšených výrezoch, pri meraní a kontrole pomáhala AI. V článku nerozoberáme všetkých 22 zadaní. Vybrali sme hlavne tie, pri ktorých sa dá výsledok prečítať, spočítať alebo odmerať. Všetky postavy sú vymyslené. Fotky výrobkov sú z ponuky klientov Starbomedia.</p>
+<p>Texty a počty sme kontrolovali na zväčšených výrezoch, pri meraní a kontrole pomáhala AI. V článku nerozoberáme všetkých 24 zadaní. Vybrali sme hlavne tie, pri ktorých sa dá výsledok prečítať, spočítať alebo odmerať. Všetky postavy sú vymyslené. Fotky výrobkov sú z ponuky klientov Starbomedia.</p>
 <section id="faq">
 <h2>Často kladené otázky</h2>
 <details>
@@ -241,7 +262,7 @@ Correct Slovak diacritics. No other text, no other logos, no people.</pre>
 </details>
 <details>
 <summary>Je Nano Banana 3 lepší než Nano Banana 2?</summary>
-<p>V slovenských textoch áno: v prvých šiestich textoch mal Nano Banana 3 všetky správne, Nano Banana 2 štyri. V počte kotúčov bol presný len novší model a na platforme Higgsfield bol aj lacnejší. Graf nakreslili presne oba. Pri zmene farby krabičky spravili chybu obidva.</p>
+<p>V slovenských textoch áno: v prvých šiestich textoch mal Nano Banana 3 všetky správne, Nano Banana 2 štyri. V počte kotúčov bol presný len novší model a na platforme Higgsfield bol aj lacnejší. Graf nakreslili presne oba. Pri výmene muža za ženu nemal novší model nápadnú chybu, starší ju mal v oboch pokusoch.</p>
 </details>
 <details>
 <summary>Koľko stojí AI obrázok?</summary>
@@ -264,7 +285,7 @@ Correct Slovak diacritics. No other text, no other logos, no people.</pre>
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Test AI modelov na obrázky: halušky, mäkčene a šesť lyží",
-    "description": "GPT Image 2.6, Nano Banana 3, Muse Image 2, FLUX, Grok a Seedream v slovenskom teste: 252 obrázkov, texty s diakritikou, vernosť výrobkov, bannery a ceny.",
+    "description": "GPT Image 2.6, Nano Banana 3, Muse Image 2, FLUX, Grok a Seedream v slovenskom teste: 280 obrázkov, texty s diakritikou, vernosť výrobkov, bannery a ceny.",
     "datePublished": "2026-12-27",
     "dateModified": "2026-12-27",
     "inLanguage": "sk",
@@ -331,7 +352,7 @@ Correct Slovak diacritics. No other text, no other logos, no people.</pre>
         "name": "Je Nano Banana 3 lepší než Nano Banana 2?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "V slovenských textoch áno: v prvých šiestich textoch mal Nano Banana 3 všetky správne, Nano Banana 2 štyri. V počte kotúčov bol presný len novší model a na platforme Higgsfield bol aj lacnejší. Graf nakreslili presne oba. Pri zmene farby krabičky spravili chybu obidva."
+          "text": "V slovenských textoch áno: v prvých šiestich textoch mal Nano Banana 3 všetky správne, Nano Banana 2 štyri. V počte kotúčov bol presný len novší model a na platforme Higgsfield bol aj lacnejší. Graf nakreslili presne oba. Pri výmene muža za ženu nemal novší model nápadnú chybu, starší ju mal v oboch pokusoch."
         }
       },
       {
