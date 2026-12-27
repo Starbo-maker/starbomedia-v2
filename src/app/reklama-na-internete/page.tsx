@@ -130,8 +130,7 @@ export default function ReklamaNaInternetePage() {
                             <Share2 className={styles.cardIcon} style={{ color: '#8b5cf6' }} />
                             <h3 style={{ fontSize: '1.3rem', fontWeight: 700, marginBottom: '0.5rem' }}>Facebook a Instagram (Meta)</h3>
                             <p className={styles.text} style={{ fontSize: '0.92rem', marginBottom: '1rem' }}>
-                                Plnohodnotná výkonnostná platforma s vlastným algoritmom Andromeda. Feed, Reels, Stories, Advantage+
-                                Shopping aj dynamický remarketing — vrátane Conversion API pre presnejšie meranie.
+                                Plnohodnotná výkonnostná platforma s vlastným algoritmom Andromeda. Feed, Reels, Stories, predajné kampane Advantage+ aj dynamický remarketing — vrátane Conversion API pre presnejšie meranie.
                             </p>
                             <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', color: '#8b5cf6', fontWeight: 600, fontSize: '0.9rem' }}>
                                 Prejsť na Meta reklamu <ArrowRight size={16} />

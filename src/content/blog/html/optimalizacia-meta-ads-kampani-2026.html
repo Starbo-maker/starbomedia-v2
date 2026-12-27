@@ -3,330 +3,216 @@
   <nav aria-label="Obsah článku">
     <strong>Obsah</strong>
     <ol>
-      <li><a href="#tldr">TL;DR – Kľúčové body</a></li>
-      <li><a href="#co-su-meta-ads">Čo sú Meta Ads a prečo na nich záleží v roku 2026</a></li>
-      <li><a href="#ako-nastavit-kampan">Ako nastaviť Meta Ads kampaň správne v roku 2026</a></li>
-      <li><a href="#kreativy">Kreatívy – srdce úspešných Meta Ads kampaní</a></li>
-      <li><a href="#optimalizacia-rozpoctu">Optimalizácia rozpočtu a biddingu</a></li>
-      <li><a href="#pokrocile-strategie">Pokročilé stratégie pre rok 2026</a></li>
-      <li><a href="#meranie-vysledkov">Meranie výsledkov a atribúcia</a></li>
-      <li><a href="#najcastejsie-chyby">Najčastejšie chyby pri Meta Ads kampaniach</a></li>
+      <li><a href="#tldr">To najdôležitejšie v skratke</a></li>
+      <li><a href="#co-su-meta-ads">Ako Meta rozhoduje, komu reklamu ukáže</a></li>
+      <li><a href="#ako-nastavit-kampan">Ako nastaviť kampaň: štruktúra, cieľ a publikum</a></li>
+      <li><a href="#kreativy">Kreatívy: najväčší priestor na zlepšenie</a></li>
+      <li><a href="#optimalizacia-rozpoctu">Koľko rozpočtu treba a kedy ho zvyšovať</a></li>
+      <li><a href="#pokrocile-strategie">Noví a existujúci zákazníci, remarketing a katalóg</a></li>
+      <li><a href="#meranie-vysledkov">Meranie: Pixel, Conversions API a atribúcia</a></li>
+      <li><a href="#najcastejsie-chyby">Najčastejšie chyby</a></li>
       <li><a href="#faq">Často kladené otázky</a></li>
     </ol>
   </nav>
 
-  <p>Rok 2026 priniesol do sveta Meta Ads najväčšie zmeny od čias iOS 14 privacy updatu. Nový algoritmus Andromeda, defaultné Advantage+ kampane a AI-generované kreatívy kompletne menia pravidlá hry. Ak stále optimalizujete reklamu na Facebooku rovnako ako pred rokom, pravdepodobne platíte zbytočne veľa.</p>
+  <p><strong>Optimalizácia Meta Ads dnes stojí na štyroch veciach: na dostatku naozaj rozdielnych reklám, jednoduchej štruktúre kampaní, presnom meraní a porovnaní výsledkov s tržbami v e-shope.</strong> Ručné cielenie a denné presúvanie rozpočtov majú čoraz menší vplyv, lebo túto prácu preberá algoritmus.</p>
 
-  <p>My v Starbomedia denne <a href="/facebook-reklama" title="Facebook a Instagram reklama – správa Meta Ads">spravujeme Meta Ads kampane</a> pre klientov naprieč segmentmi – od e-commerce po lead generation. Vidíme, čo funguje a čo nie. V tomto článku vám ukážeme, čo sa zmenilo, ako na to reagovať a ako z Meta Ads vyťažiť maximum – vrátane konkrétnych výsledkov z našej praxe, kde sme pre klienta dosiahli PNO 15 % vďaka AI-generovaným kreatívam.</p>
+  <p>V tomto článku prejdete celý postup tak, ako ho používame, keď <a href="/facebook-reklama" title="Facebook a Instagram reklama – správa Meta Ads">spravujeme reklamu na Facebooku a Instagrame</a>. Nájdete v ňom aj príklad e-shopu, ktorý sa dostal na podiel nákladov na obrate (PNO) 15 %.</p>
 
   <section id="tldr">
-    <h2>TL;DR – Kľúčové body</h2>
+    <h2>To najdôležitejšie v skratke</h2>
     <ul>
-      <li><strong>Andromeda algoritmus</strong> je 100× rýchlejší pri matchovaní reklám s používateľmi a spracuje 10 000× viac variantov naraz.</li>
-      <li><strong>Advantage+</strong> je od 2026 defaultné nastavenie pre väčšinu kampaní – prináša priemerne +22 % ROAS.</li>
-      <li><strong>Creative diverzita</strong> je najdôležitejší faktor úspechu. Potrebujete 10–20 genuínne odlišných kreatív, nie drobné variácie.</li>
-      <li><strong>CAPI (Conversions API)</strong> je nevyhnutnosť – bez neho je vaša AI optimalizácia o ~30 % menej efektívna.</li>
-      <li><strong>AI nástroje</strong> (Meta aj externé) dramaticky znižujú náklady na produkciu kreatív.</li>
-      <li>Na Slovensku je facebook reklama stále jedným z najefektívnejších kanálov s priemerným CPC okolo 0,38 €.</li>
+      <li><strong>Kreatíva:</strong> jeden banner v troch veľkostiach je stále jedna reklama. Potrebujete rôzne nápady, nie rôzne rozmery.</li>
+      <li><strong>Štruktúra:</strong> menej kampaní znamená viac údajov v každej z nich. Meta uvádza, že reklamná zostava zvyčajne skončí fázu učenia po 50 výsledkoch.</li>
+      <li><strong>Advantage+:</strong> automatizuje publikum, umiestnenia a rozpočet. Podiel rozpočtu na existujúcich zákazníkov si však musíte ustrážiť sami.</li>
+      <li><strong>Meranie:</strong> používajte Meta Pixel spolu s Conversions API. Súhlas s cookies platí pre obe cesty.</li>
+      <li><strong>Vyhodnotenie:</strong> číslo z Ads Managera nie je tržba. Porovnávajte ho s e-shopom.</li>
+      <li><strong>Cena:</strong> na slovenských e-shopoch, ktoré spravujeme, je medián ceny za klik 0,13 €.</li>
     </ul>
   </section>
 
   <section id="co-su-meta-ads">
-    <h2>Čo sú Meta Ads a prečo na nich záleží v roku 2026</h2>
+    <h2>Ako Meta rozhoduje, komu reklamu ukáže</h2>
 
-    <p>Meta Ads je reklamný ekosystém spoločnosti Meta, ktorý zahŕňa Facebook, Instagram, Messenger a Audience Network. S viac ako 3 miliardami aktívnych používateľov mesačne zostáva najväčšou platformou pre platenú reklamu na sociálnych sieťach.</p>
+    <p>Meta Ads je spoločný reklamný systém pre Facebook, Instagram, Messenger a ďalšie plochy. Kedysi ste v ňom vybrali publikum a systém mu reklamu ukázal. Dnes zoberie všetky vaše reklamy, vyhodnotí, čo na nich je, a ku každému človeku hľadá tú, na ktorú pravdepodobne zareaguje.</p>
 
-    <p>Prečo by vás to malo zaujímať práve teraz? Pretože Meta v roku 2026 kompletne prestavala spôsob, akým jej algoritmy distribuujú reklamy. Nejde o kozmetické úpravy – ide o fundamentálnu zmenu, ktorá odmeňuje tých, čo sa prispôsobia, a penalizuje tých, čo zostanú pri starých postupoch.</p>
+    <p>Výber prvých kandidátov má na starosti systém Andromeda. Meta uvádza, že mu dovolil <a href="https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/" title="Meta Andromeda – Engineering at Meta" target="_blank" rel="noopener noreferrer">10 000-násobne zväčšiť kapacitu modelu</a>, ktorý reklamy vyberá. Pre vás z toho plynie jedna vec: čím rozdielnejšie reklamy systému dáte, tým viac typov ľudí nimi vie osloviť. Podrobnejšie to opisujeme v článku o <a href="/andromeda-ako-novy-algoritmus-zmenil-logiku-meta-reklam-a-co-robit-v-roku-2025" title="Andromeda – ako nový algoritmus zmenil logiku Meta reklám">algoritme Andromeda</a>.</p>
 
-    <h3>Zmeny v Meta ekosystéme v roku 2026</h3>
-
-    <p>Tri kľúčové zmeny definujú Meta Ads v roku 2026:</p>
-
-    <ol>
-      <li><strong>Algoritmus Andromeda</strong> – nový retrieval systém poháňaný čipom NVIDIA GH200, ktorý je 100× rýchlejší pri matchovaní ľudí s reklamami. Dokáže spracovať 10 000× viac variantov reklám paralelne, čo znamená, že kvalita a diverzita vašich kreatív je dôležitejšia než kedykoľvek predtým.</li>
-      <li><strong>Advantage+ ako default</strong> – od začiatku 2026 sú Advantage+ kampane predvolené pre ciele Sales, Leads aj App Promotion. Targeting inputy sú od februára 2026 len „návrhy" – Meta AI ich môže rozšíriť, keď predpokladá lepší výkon.</li>
-      <li><strong>AI-generované reklamy</strong> – Meta oznámila, že do konca 2026 bude každá reklama na jej platformách AI-generovaná a optimalizovaná. Nový Generative Ad Model (GEM) umožní inzerentom jednoducho poskytnúť URL produktu, rozpočet a prompt – AI vytvorí celú kampaň.</li>
-    </ol>
-
-    <h3>Meta Ads vs. ostatné PPC kanály</h3>
-
-    <p>Na slovenskom trhu je reklama na Facebooku stále jedným z najdostupnejších kanálov. Podľa dostupných údajov je priemerné CPC na Facebooku na Slovensku okolo 0,38 €, zatiaľ čo Google Ads sa pohybuje medzi 0,6–1,5 € za klik na konkurenčné kľúčové slová. LinkedIn je dokonca 3–10× drahší.</p>
-
-    <p>Globálne sa priemerné CPM na Facebooku v roku 2026 pohybuje okolo 7,47 USD, pričom priemerný ROAS dosahuje 2,79. Pre e-commerce segment zostávajú Meta Ads jedným z najefektívnejších kanálov na akvizíciu zákazníkov.</p>
+    <h3>Facebook a Instagram alebo Google?</h3>
+    <p>V Googli zachytíte človeka, ktorý už niečo hľadá. Na Facebooku a Instagrame ho musí zaujať reklama. Meta preto dobre funguje pri vizuálnych a nových produktoch, Google pri veciach, ktoré ľudia poznajú a hľadajú. Mnohé e-shopy používajú oboje, začať však odporúčame tam, kde máte väčší dopyt.</p>
   </section>
 
   <section id="ako-nastavit-kampan">
-    <h2>Ako nastaviť Meta Ads kampaň správne v roku 2026</h2>
+    <h2>Ako nastaviť kampaň: štruktúra, cieľ a publikum</h2>
 
-    <h3>Zjednodušená štruktúra kampane</h3>
+    <h3>Začnite malým počtom kampaní</h3>
+    <p>Každá reklamná zostava sa učí sama. Ak rozdelíte malý rozpočet medzi desať zostáv, žiadna nenazbiera dosť nákupov. Meta uvádza, že zostava <a href="https://eventsmanager.facebook.com/business/resources/how-to-advertise-online/" title="How to advertise online – Meta for Business" target="_blank" rel="noopener noreferrer">zvyčajne opustí fázu učenia po 50 výsledkoch</a>, teda napríklad po 50 nákupoch.</p>
 
-    <p>Zabudnite na desiatky ad setov s rôznym targetingom. V roku 2026 platí pravidlo: <strong>čím jednoduchšia štruktúra, tým lepšie výsledky</strong>. Viac dát v jednom ad sete znamená rýchlejšiu optimalizáciu algoritmom.</p>
-
-    <p>Odporúčaná štruktúra pre väčšinu inzerentov:</p>
+    <p>E-shopu preto často stačí takýto základ:</p>
     <ul>
-      <li><strong>1× Sales kampaň</strong> (CBO s Advantage+) – hlavná výkonnostná kampaň</li>
-      <li><strong>1× Awareness kampaň</strong> – video reach alebo ThruPlay pre budovanie povedomia</li>
-      <li><strong>1× Remarketing kampaň</strong> – View Content, Add to Cart a engaged audiences</li>
+      <li><strong>Predajná kampaň</strong> pre nových zákazníkov s čo najširším publikom.</li>
+      <li><strong>Remarketing alebo kampaň pre existujúcich zákazníkov</strong> s vlastným, menším rozpočtom.</li>
+      <li><strong>Kampaň na povedomie</strong>, ak uvádzate nový produkt alebo vás ľudia ešte nepoznajú.</li>
     </ul>
 
-    <p>Tri kampane. To je všetko. Ak máte momentálne 10+ aktívnych kampaní, konsolidácia by mala byť vaša prvá priorita.</p>
+    <h3>Vyberte cieľ podľa toho, čo chcete predať</h3>
+    <p>Meta hľadá ľudí podľa cieľa, ktorý jej zadáte. Pri cieli „návštevnosť“ nájde tých, ktorí radi klikajú, nie tých, ktorí nakupujú. Ak chcete objednávky, optimalizujte na nákup. Ak ich je zatiaľ veľmi málo, dočasne pomôže skorší krok, napríklad vloženie do košíka.</p>
 
-    <h3>Výber cieľa kampane</h3>
+    <h3>Predajné kampane Advantage+</h3>
+    <p>Advantage+ je režim, v ktorom Meta sama riadi publikum, umiestnenia a rozpočet. Predajné kampane Advantage+ nahradili staršie Advantage+ Shopping. Podľa Mety mali firmy, ktoré ich použili, <a href="https://business.meta.com/news/meta-advantage-explained-in-two-minutes/" title="Meta Advantage+ explained in two minutes" target="_blank" rel="noopener noreferrer">v priemere o 9 % nižšiu cenu za akciu</a>. Je to jej vlastný údaj, preto si prínos overte na svojom účte.</p>
 
-    <p>S Advantage+ ako defaultom sa zmenil aj prístup k výberu cieľov. Meta teraz ponúka <strong>Campaign Score (0–100)</strong>, ktorý hodnotí, nakoľko vaša kampaň dodržiava best practices. Vyššie skóre znamená lepšie nastavenie – aj keď priamo nepredpovedá výkon.</p>
-
-    <p>Pre e-commerce odporúčame začať s <strong>Advantage+ Shopping kampaňami</strong>, ktoré majú od roku 2026 znížené konverzné prahy – stačí 25 konverzií týždenne namiesto predchádzajúcich 50. Pre menšie biznisy s nižším objemom sú teraz dostupné aj <strong>Advantage+ Lead kampane</strong> s prahom 15 konverzií týždenne.</p>
-
-    <h3>Nastavenie publika a targeting v 2026</h3>
-
-    <p>Od februárovej aktualizácie 2026 funguje targeting v Meta Ads zásadne inak. Vaše výbery záujmov a demografických skupín sú teraz <strong>len odporúčania</strong> – Meta AI ich môže rozšíriť, ak predpokladá lepší výkon mimo vašich parametrov.</p>
-
-    <p>Čo to znamená v praxi? Namiesto precízneho manuálneho targetingu sa zamerajte na:</p>
-    <ul>
-      <li><strong>Kvalitu vstupných dát</strong> – emailové zoznamy, CRM data, pixel eventy</li>
-      <li><strong>First-party data</strong> – vaše vlastné zákaznícke dáta sú cennejšie ako demografický targeting</li>
-      <li><strong>Lookalike audiences</strong> z vašich najlepších zákazníkov ako „starting point" pre AI</li>
-    </ul>
-
-    <p>Viac o tom, ako funguje nový algoritmus Meta Ads, si môžete prečítať v našom článku o <a href="https://starbomedia.sk/andromeda-ako-novy-algoritmus-zmenil-logiku-meta-reklam-a-co-robit-v-roku-2025" title="Andromeda – ako nový algoritmus zmenil logiku Meta reklám">algoritme Andromeda a jeho vplyve na Meta reklamy</a>.</p>
+    <p>Automatizácia funguje dobre, keď dostane kvalitné vstupy: správne merané nákupy, produktový katalóg bez chýb a dosť rôznych reklám. Vaše záujmy a publiká berie skôr ako odporúčanie, od ktorého sa môže odchýliť.</p>
   </section>
 
   <section id="kreativy">
-    <h2>Kreatívy – srdce úspešných Meta Ads kampaní</h2>
+    <h2>Kreatívy: najväčší priestor na zlepšenie</h2>
 
-    <p>Toto je pravdepodobne najdôležitejšia časť celého článku. V roku 2026 platí jednoduchá rovnica: <strong>vaša kreatíva = váš targeting</strong>. Algoritmus Andromeda používa vaše reklamy nielen na zobrazovanie produktov, ale aj na identifikáciu tých správnych používateľov. Kvalita a diverzita kreatív priamo ovplyvňujú, do akých aukcií sa dostanete, koho oslovíte a koľko zaplatíte.</p>
+    <p>Keď algoritmus vyberá ľudí podľa obsahu reklamy, kreatíva je zároveň cielením. Reklama o úspore času osloví iných ľudí ako reklama o kvalite materiálu, aj keď predávajú ten istý produkt.</p>
 
     <figure>
     <video src="/blog/optimalizacia-meta-ads-kampani-2026/navod-ad-library.mp4" poster="/blog/optimalizacia-meta-ads-kampani-2026/navod-ad-library.webp" width="1200" height="675" autoplay muted loop playsinline aria-label="Videonávod: ako si pozrieť reklamy konkurencie v Meta Ad Library a v Google Centre transparentnosti reklám"><img src="/blog/optimalizacia-meta-ads-kampani-2026/navod-ad-library.webp" alt="Videonávod: ako si pozrieť reklamy konkurencie v Meta Ad Library a v Google Centre transparentnosti reklám" loading="lazy" width="1200" height="675"></video>
     <figcaption>Inšpirácia u konkurencie: všetky jej aktívne reklamy nájdete v Meta Ad Library, pre Google v Centre transparentnosti reklám</figcaption>
     </figure>
 
-    <h3>Formáty reklám: video, carousel, statické</h3>
+    <h3>Čo je naozaj iná kreatíva</h3>
+    <div style="overflow-x:auto"><table>
+      <thead>
+        <tr><th>Stále tá istá reklama</th><th>Naozaj iná reklama</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Rovnaký banner na štvorec, na výšku a na šírku</td><td>Banner s cenou, video s použitím a skúsenosť zákazníka</td></tr>
+        <tr><td>Iná farba pozadia alebo tlačidla</td><td>Iný dôvod na kúpu: cena, kvalita, úspora času, darček</td></tr>
+        <tr><td>Jedno vymenené slovo v nadpise</td><td>Iný začiatok: otázka, problém, prekvapivý fakt, ukážka</td></tr>
+      </tbody>
+    </table></div>
 
-    <p>V roku 2026 je <strong>90 % Meta inventára vertikálne</strong>. Ak vaše reklamy nie sú v 9:16 formáte, strácate efektivitu CPM. Vertikálny, autentický, „social-native" obsah je formát, ktorý Meta aktívne odmeňuje.</p>
-
-    <p>Čo funguje najlepšie:</p>
+    <h3>Ktoré formáty pripraviť</h3>
     <ul>
-      <li><strong>Video reklamy</strong> (Reels, Stories) – najvyššie CTR a najefektívnejšia akvizícia</li>
-      <li><strong>Carousel</strong> – ideálne na prezentáciu viacerých produktov alebo benefitov</li>
-      <li><strong>Statické obrázky</strong> – stále majú miesto, ale musia byť vizuálne výrazné</li>
-      <li><strong>UGC (User Generated Content)</strong> – autentický obsah, ktorý pôsobí ako organický post</li>
+      <li><strong>Video na výšku (9:16)</strong> do Reels a Stories. O tom, či ho človek dopozerá, rozhodujú prvé sekundy.</li>
+      <li><strong>Obrázok alebo video 4:5 a 1:1</strong> do hlavného výpisu príspevkov.</li>
+      <li><strong>Karusel</strong>, keď chcete ukázať viac produktov alebo postup.</li>
+      <li><strong>UGC video</strong>, teda obsah, ktorý pôsobí ako od bežného zákazníka.</li>
+      <li><strong>Katalógové reklamy</strong>, ktoré sa skladajú priamo z ponuky e-shopu.</li>
     </ul>
 
-    <p>Dôležité je používať <strong>mix všetkých formátov</strong>. Andromeda potrebuje rôznorodé vstupy, aby mohla efektívne testovať a optimalizovať.</p>
-
-    <p>Špeciálnu pozornosť si zaslúži <strong>UGC obsah</strong>. Boosted posty z vlastného Instagram profilu značky v roku 2026 prekonávajú rovnaký obsah nahraný ako štandardná reklama. Meta uprednostňuje reklamy postavené na reálnych post ID, ktoré majú vyššie Estimated Action Rates v aukcii. Ak máte spokojných zákazníkov, požiadajte ich o krátke video recenzie – tento typ obsahu je v Meta Ads jedným z najvýkonnejších formátov.</p>
-
-    <p>Pre e-commerce je obzvlášť efektívny <strong>Flexible Ad Format</strong> – Meta systém automaticky mixuje a prispôsobuje variácie pre rôzne umiestnenia. V kombinácii s Andromeda algoritmom ide o výkonný nástroj, ktorý prekonáva štandardné placements.</p>
-
-    <h3>AI nástroje na tvorbu kreatív</h3>
-
-    <p>Tu prichádza revolúcia. Meta aj externé nástroje dramaticky znížili bariéru pre tvorbu kvalitných kreatív:</p>
-
-    <p><strong>Meta natívne nástroje:</strong></p>
-    <ul>
-      <li><strong>Advantage+ Creative</strong> – automaticky generuje variácie z jedného assetu (formáty, texty, CTA)</li>
-      <li><strong>Image-to-Video tool</strong> – premení až 20 produktových fotiek na multi-scene video reklamy</li>
-      <li><strong>Flexible Ad Format</strong> – systém automaticky mixuje variácie pre rôzne umiestnenia</li>
-    </ul>
-
-    <p><strong>Externé AI nástroje:</strong></p>
-    <ul>
-      <li><strong>Kling 3.0</strong> – pokročilý video generátor ideálny na produktové videá</li>
-      <li><strong>Nano Banana Pro</strong> – generovanie vizuálov a video obsahu</li>
-      <li>Ďalšie nástroje ako Midjourney, Runway alebo Pika pre špecifické formáty</li>
-    </ul>
-
-    <p>Čísla hovoria za seba: inzerenti používajúci AI-generované kreatívy dosahujú priemerne o <strong>11 % vyššie CTR</strong>. Revenue run-rate Meta video generačných nástrojov dosiahol <a href="https://about.fb.com/news/2026/01/2026-ai-drives-performance/" title="Meta 2026: AI Drives Performance" target="_blank" rel="noopener noreferrer">10 miliárd USD v Q4 2025</a>, s rastom 3× rýchlejším ako celkové príjmy z reklám.</p>
-
-    <h3>Testovanie kreatív – A/B testy a iterácie</h3>
-
-    <p>Odporúčaný postup pre testovanie v roku 2026:</p>
-
+    <h3>Ako kreatívy testovať</h3>
     <ol>
-      <li><strong>Vytvorte 8–12 základných konceptov</strong> ručne (rôzne hooks, uhly pohľadu, formáty)</li>
-      <li><strong>Pomocou AI nástrojov vygenerujte 2–3 variácie</strong> pre každý koncept</li>
-      <li><strong>Spustite a nechajte bežať 7 dní</strong> bez zásahov</li>
-      <li><strong>Vyhodnoťte</strong> – killnite underperformerov, scalujte winnerov</li>
-      <li><strong>Opakujte</strong> – 5–10 nových kreatív každý týždeň</li>
+      <li>Spíšte dôvody, prečo si ľudia produkt kúpia, a obavy, ktoré ich brzdia.</li>
+      <li>Ku každému dôvodu pripravte iný nápad, nie inú farbu.</li>
+      <li>Nasaďte ich naraz a dajte im čas. Po dvoch dňoch sa zvyčajne ešte rozhodnúť nedá.</li>
+      <li>Vyhodnoťte cenu za nákup, nie počet reakcií.</li>
+      <li>Z víťaza zoberte to, čo fungovalo, a postavte na tom ďalšie nápady.</li>
     </ol>
 
-    <p><strong>Kedy kreatívu vymeniť:</strong></p>
-    <ul>
-      <li>Frekvencia prekročí <strong>4,0</strong></li>
-      <li>CTR klesne o viac ako <strong>20 % za 2 týždne</strong></li>
-      <li>CPMr (Cost Per 1 000 Reach) prekročí <strong>20 USD</strong></li>
-    </ul>
+    <p>Reklamu vymeňte, keď ju tí istí ľudia vidia čoraz častejšie, miera prekliku klesá a cena za nákup rastie. Jedna univerzálna hranica neexistuje. Porovnávajte ju s jej vlastnými výsledkami z prvých týždňov.</p>
 
-    <p>Pozor na „fake diverzitu" – ak robíte len drobné úpravy textu na rovnakom obrázku, Andromeda to identifikuje a <strong>penalizuje vás vyššími CPM</strong>. Potrebujete skutočne odlišné koncepty: founder story, meme porovnanie, lo-fi UGC, motion graphics a podobne.</p>
+    <h3>Pomôže s tým AI?</h3>
+    <p>Áno, hlavne s počtom. AI zvládne nové pozadia, scény, krátke videá aj jazykové verzie. Nápad a kontrola ostávajú na vás, lebo model si ľahko domyslí nesprávny obal alebo vlastnosť produktu. Porovnanie nástrojov nájdete v článku o <a href="/nano-banana-3" title="Nano Banana 3 – AI generátor obrázkov od Google">Nano Banana 3</a>.</p>
 
-    <h3>Príklad z praxe: Ako sme AI kreatívami dosiahli PNO 15 %</h3>
-
-    <p>Z našej skúsenosti vieme, že teória o creative diverzite funguje aj v praxi na slovenskom trhu. Pre nášho klienta <strong>gams-shop</strong>, e-shop s healthy snacks a proteínovými tyčinkami, sme stáli pred výzvou – potrebovali sme dostatočné množstvo kvalitných kreatív na nakŕmenie algoritmu.</p>
-
-    <p>Riešením boli práve AI nástroje. Pomocou <strong>Nano Banana Pro</strong> a <strong>Kling 3.0</strong> sme dokázali generovať video aj statické formáty v dostatočnom objeme a kvalite. Kľúčom bolo pravidelné testovanie nových kreatív – každý týždeň sme nasadzovali nové varianty a sledovali, čo funguje.</p>
-
-    <p>Výsledky? Vo vysokomaržovom segmente sme dosiahli <strong>PNO 15 %</strong> pri atribúcii 7 days click. Cena za nákup sa pri objeme <strong>viac ako 200 objednávok</strong> ustálila na úrovni <strong>5 €</strong>. To je výkon, ktorý by bez diverzity kreatív a pravidelného testovania nebol možný.</p>
-
-    <p>Tento prípad potvrdzuje to, čo hovoria aj globálne dáta – investícia do creative operations sa vracia viacnásobne. Moderný rozklad zdrojov by mal byť <strong>80 % creative operations a 20 % media buying</strong>.</p>
-
-    <figure>
-      <img src="/blog/optimalizacia-meta-ads-kampani-2026/diagram_workflow_ai_kreativy_meta_ads.webp" alt="Diagram workflow tvorby AI kreatív pre Meta Ads: od konceptu cez AI generovanie po testovanie a škálovanie" loading="lazy" width="1200" height="675">
-      <figcaption>Workflow tvorby AI kreatív pre Meta Ads kampane</figcaption>
-    </figure>
+    <h3>Príklad z praxe: PNO 15 % s kreatívami z AI</h3>
+    <p>Klient <strong>gams-shop</strong> predáva zdravé snacky a proteínové tyčinky. Chýbali mu reklamy, z ktorých by sa systém mal čo učiť. Začali sme ich preto vyrábať pomocou AI, statické aj video, a každý týždeň sme nasadili nové.</p>
+    <p>Pri produktoch s vysokou maržou sme dosiahli <strong>PNO 15 %</strong>. Cena za nákup sa pri viac ako <strong>200 objednávkach</strong> ustálila na <strong>5 €</strong>. Čísla sú pri vyhodnotení do 7 dní od kliknutia.</p>
   </section>
 
   <section id="optimalizacia-rozpoctu">
-    <h2>Optimalizácia rozpočtu a biddingu</h2>
+    <h2>Koľko rozpočtu treba a kedy ho zvyšovať</h2>
 
-    <h3>Advantage+ a automatizácia rozpočtu</h3>
+    <p>Rozpočet odvoďte od ceny za nákup. Príklad: ak vás nákup stojí 8 €, na 50 nákupov týždenne potrebujete 400 € týždenne. Ak toľko nemáte, neznamená to, že reklama nemá zmysel. Znižte počet zostáv a rátajte s tým, že učenie potrvá dlhšie.</p>
 
-    <p>V roku 2026 prináša Meta novinku v podobe <strong>Predictive Budget Allocation</strong> – AI automaticky presúva rozpočet na najvýkonnejšie segmenty v reálnom čase. Early testy ukazujú zlepšenie ROAS o 8–15 %.</p>
-
-    <p>Pre väčšinu inzerentov odporúčame <strong>Campaign Budget Optimization (CBO)</strong> v rámci Advantage+ kampaní. Systém rozdeľuje rozpočet medzi ad sety na základe výkonu, čo eliminuje potrebu manuálneho presúvania budgetu.</p>
-
-    <p><strong>Scaling pravidlo:</strong> Budget zvyšujte o <strong>20–30 % týždenne</strong>, ale len ak zostáva CPA (Cost Per Acquisition) stabilný. Príliš agresívne škálovanie vyhodí kampane z rovnováhy.</p>
-
-    <h3>Kľúčové metriky: ROAS, PNO, CPA</h3>
-
-    <p>V roku 2026 je dôležité sledovať správne metriky. Priemerné benchmarky pre orientáciu:</p>
-
-    <table>
+    <div style="overflow-x:auto"><table>
       <thead>
-        <tr><th>Metrika</th><th>Globálny priemer 2026</th></tr>
+        <tr><th>Kto inzeruje</th><th>Mesačný rozpočet pre Metu</th></tr>
       </thead>
       <tbody>
-        <tr><td>ROAS</td><td>2,79</td></tr>
-        <tr><td>CPA</td><td>23,10 – 30,00 USD</td></tr>
-        <tr><td>CPL</td><td>27,66 USD (+20 % YoY)</td></tr>
-        <tr><td>CTR</td><td>1,4 – 2,0 %</td></tr>
-        <tr><td>CVR</td><td>1,57 %</td></tr>
+        <tr><td>Lokálna firma, služby</td><td>300 – 500 €</td></tr>
+        <tr><td>Malý e-shop na začiatku</td><td>500 – 1 000 €</td></tr>
+        <tr><td>Stredný e-shop</td><td>1 000 – 4 000 €</td></tr>
       </tbody>
-    </table>
+    </table></div>
 
-    <p>Avšak samotný ROAS nemusí byť dostatočný ukazovateľ. Ak chcete naozaj vedieť, koľko vám kampane zarábajú, pozrite sa na metriku POAS (Profit on Ad Spend). Viac o tom, prečo ROAS nestačí, nájdete v našom článku o <a href="https://starbomedia.sk/preco-roas-nestaci-poas-vam-odhali-skutocny-zisk-z-reklamy" title="Prečo ROAS nestačí – POAS vám odhalí skutočný zisk z reklamy">POAS a skutočnom zisku z reklamy</a>.</p>
+    <p>Pásma aj ceny vychádzajú z vyše 20 slovenských účtov v našej správe. Medián ceny za klik je 0,13 €, tisíc zobrazení stojí v priemere 3,34 €. Ceny podľa segmentov a mesiacov sú v článku <a href="/kolko-stoji-reklama-na-facebooku-instagrame-2026" title="Koľko stojí reklama na Facebooku a Instagrame">Koľko stojí reklama na Facebooku a Instagrame</a>.</p>
+
+    <h3>Kedy rozpočet zvýšiť</h3>
+    <p>Zvyšujte ho, keď je cena za nákup niekoľko týždňov v norme a máte pripravené ďalšie kreatívy. Postupujte po menších krokoch. <a href="https://business.facebook.com/business/help/316478108955072" title="Výrazné úpravy a fáza učenia – Meta Business Help Center" target="_blank" rel="noopener noreferrer">Výrazná úprava</a> môže zostavu vrátiť do fázy učenia, počas ktorej sú výsledky menej stabilné a drahšie.</p>
+
+    <h3>Podľa čoho sa rozhodovať</h3>
+    <ul>
+      <li><strong>Cena za nákup alebo dopyt:</strong> koľko vás stojí jedna objednávka.</li>
+      <li><strong>PNO:</strong> aký podiel z tržieb zaplatíte za reklamu. Porovnajte ho so svojou maržou.</li>
+      <li><strong>Podiel nových zákazníkov:</strong> či reklama prináša aj ľudí, ktorí by inak neprišli.</li>
+      <li><strong>POAS:</strong> koľko hrubého zisku prinesie jedno euro v reklame. Potrebujete naň nákupné ceny. Vysvetľujeme ho v článku <a href="/preco-roas-nestaci-poas-vam-odhali-skutocny-zisk-z-reklamy" title="Prečo ROAS nestačí – POAS vám odhalí skutočný zisk z reklamy">Prečo ROAS nestačí</a>.</li>
+    </ul>
   </section>
 
   <section id="pokrocile-strategie">
-    <h2>Pokročilé stratégie pre rok 2026</h2>
+    <h2>Noví a existujúci zákazníci, remarketing a katalóg</h2>
 
-    <h3>Advantage+ Shopping kampane</h3>
+    <h3>Strážte, na koho rozpočet ide</h3>
+    <p>Algoritmus rád ukazuje reklamu ľuďom, ktorí u vás už nakúpili alebo mali produkt v košíku. Výsledky potom vyzerajú výborne, no časť objednávok by prišla aj bez reklamy.</p>
 
-    <p>Advantage+ Shopping je v roku 2026 najsilnejší formát pre e-commerce inzerentov. Kľúčové výhody:</p>
-    <ul>
-      <li>Priemerne <strong>+22 % ROAS</strong> oproti manuálnym kampaniam</li>
-      <li><strong>Znížené konverzné prahy</strong> – stačí 25 konverzií týždenne (z pôvodných 50)</li>
-      <li><strong>Automatická alokácia</strong> naprieč publikom – noví zákazníci aj remarketing v jednej kampani</li>
-      <li>Nový <strong>Segment Reporting</strong> ukazuje presne, ktoré publiká konvertujú</li>
-    </ul>
+    <p>Predajné kampane Advantage+ nemajú hotové nastavenie, ktoré by podiel existujúcich zákazníkov obmedzilo. Meta <a href="https://business.facebook.com/business/help/1142614290190459" title="Ako obmedziť rozpočet na existujúcich zákazníkov – Meta Business Help Center" target="_blank" rel="noopener noreferrer">odporúča dve zostavy v jednej kampani</a>:</p>
+    <ol>
+      <li><strong>Existujúci zákazníci:</strong> publikum zo zoznamu zákazníkov a maximálny limit výdavkov.</li>
+      <li><strong>Noví zákazníci:</strong> rovnaké reklamy, no zoznam zákazníkov z publika vylúčite.</li>
+    </ol>
 
-    <p>Pre správne fungovanie je nevyhnutný kvalitný produktový katalóg a implementácia CAPI (viď nižšie).</p>
+    <h3>Remarketing a podobné publiká</h3>
+    <p>Dynamický remarketing ukáže človeku produkt, ktorý si prezeral. Hodnoťte ho prísnejšie ako ostatné kampane, lebo oslovuje ľudí, ktorí boli blízko nákupu. Viac nájdete v článku o <a href="/remarketing-nahanacka-v-online-marketingu" title="Remarketing – naháňačka v online marketingu">remarketingu</a>. Podobné publiká (lookalike) majú stále zmysel ako východisko pre algoritmus, najmä ak ich vytvoríte z najlepších zákazníkov.</p>
 
-    <h3>AI a automatizácia v Meta Ads</h3>
-
-    <p>Meta v roku 2026 masívne investuje do AI. Kľúčové novinky:</p>
-    <ul>
-      <li><strong>Meta AI Business Assistant</strong> – chatbot, ktorý pozná vaše ciele a ponúka personalizované odporúčania</li>
-      <li><strong>Generative Ad Model (GEM)</strong> – AI vytvorí celú kampaň z URL produktu, rozpočtu a promptu</li>
-      <li><strong>Meta Lattice</strong> – konsolidácia AI modelov priniesla +12 % zvýšenie relevancie reklám</li>
-      <li><strong>Incremental attribution</strong> – nový model priniesol +24 % inkrementálnych konverzií, multi-miliardový run-rate za 7 mesiacov</li>
-    </ul>
-
-    <p>Viac ako <strong>1 milión inzerentov</strong> už mesačne používa Meta AI nástroje a vytvárajú viac ako <strong>15 miliónov reklám mesačne</strong>. AI nie je budúcnosť Meta Ads – je to prítomnosť.</p>
-
-    <h3>Remarketing a lookalike publiká</h3>
-
-    <p>Napriek automatizácii zostáva remarketing dôležitou súčasťou stratégie. V roku 2026 odporúčame:</p>
-    <ul>
-      <li><strong>Dynamický remarketing</strong> cez produktový katalóg pre e-commerce</li>
-      <li><strong>Engaged audiences</strong> – ľudia, ktorí interagovali s vašim obsahom na Facebooku alebo Instagrame</li>
-      <li><strong>Lookalike audiences</strong> z najhodnotnejších zákazníkov ako „starting point" pre Advantage+ AI</li>
-    </ul>
-
-    <p>Viac o remarketingu a jeho fungovaní nájdete v našom <a href="https://starbomedia.sk/remarketing-nahanacka-v-online-marketingu" title="Remarketing – naháňačka v online marketingu">sprievodcovi remarketingom</a>.</p>
-
-    <h3>Reklama na Instagrame vs. Facebook</h3>
-
-    <p>Instagram a Facebook sú súčasťou jedného ekosystému, ale každý má iné silné stránky:</p>
-    <ul>
-      <li><strong>Instagram Reels</strong> – najrýchlejšie rastúci placement, Meta surfacuje +25 % same-day Reels oproti Q3 2025</li>
-      <li><strong>Facebook Feed</strong> – stabilný výkon s nižším CPC (~1,06–1,72 USD globálne)</li>
-      <li><strong>Instagram Feed</strong> – vyššie CPC (~3,35 USD), ale často lepšia kvalita trafficu</li>
-      <li><strong>Stories</strong> – formát s najnižšou bariérou pre engagement</li>
-    </ul>
-
-    <p>Odporúčanie: nechajte Advantage+ Placements rozdeliť rozpočet automaticky a sledujte, kde vaša cieľovka reaguje najlepšie.</p>
-
-    <p>Za zmienku stojí aj <strong>click-to-message ads</strong>, kde Meta zaznamenala v USA rast viac ako 50 % YoY v Q4 2025. Platené správy cez WhatsApp prekročili 2 miliardy USD ročný run-rate. Pre slovenský trh to zatiaľ nie je dominantný formát, ale s rastúcou adopciou WhatsApp Business je to kanál, na ktorý sa oplatí myslieť do budúcna.</p>
-
-    <h3>Nové formáty reklám v 2026</h3>
-
-    <p>Meta v roku 2026 predstavila aj niekoľko nových formátov:</p>
-    <ul>
-      <li><strong>AI-Powered Search Ads</strong> – reklamy v rámci vyhľadávania na Facebooku a Instagrame, ktoré oslovujú používateľov s aktívnym nákupným zámerom</li>
-      <li><strong>3D Product Ads</strong> – interaktívny formát, kde si používatelia môžu produkty otáčať a priblížiť pred kliknutím. Funguje výborne pre fashion, nábytok a technológie</li>
-      <li><strong>Partnership Ads</strong> – reklamy cez whitelisting, ktoré využívajú profily influencerov alebo partnerov pre čerstvý dosah</li>
-    </ul>
+    <h3>Katalóg držte v poriadku</h3>
+    <p>Chybná cena, vypredaný tovar alebo zlá fotka v katalógu sa prenesú priamo do reklamy. Pravidelne kontrolujte, či cena, dostupnosť a zľava sedia s webom.</p>
   </section>
 
   <section id="meranie-vysledkov">
-    <h2>Meranie výsledkov a atribúcia</h2>
+    <h2>Meranie: Pixel, Conversions API a atribúcia</h2>
 
-    <h3>Meta Conversions API (CAPI)</h3>
-
-    <p>Ak ešte nemáte implementované CAPI, toto je vaša najdôležitejšia úloha. Prečo?</p>
-    <ul>
-      <li>Pixel-only tracking zachytáva len <strong>~40 %</strong> konverzií kvôli ad blockerom a privacy nastaveniam</li>
-      <li>CAPI posiela konverzné eventy priamo zo servera, čím obchádza tieto obmedzenia</li>
-      <li>Po implementácii CAPI inzerenti získavajú späť <strong>~23 %</strong> strateného signálu</li>
-      <li><strong>Bez CAPI je vaša AI optimalizácia o ~30 % menej efektívna</strong></li>
-    </ul>
-
-    <p>Kombinovanie Pixel + CAPI je v roku 2026 štandardom pre každého seriózneho inzerenta. Meta zároveň v máji 2025 ukončila Offline Conversions API – všetky offline konverzie teraz prechádzajú cez štandardné CAPI.</p>
-
-    <p><strong>Kľúčová metrika: Event Match Quality (EMQ)</strong></p>
-    <p>EMQ skóre v Events Manageri meria, ako dobre sa vaše dáta párujú s Meta profilmi:</p>
-    <ul>
-      <li>Purchase eventy: cieľ <strong>8,8–9,3</strong></li>
-      <li>AddToCart: cieľ <strong>8,0+</strong></li>
-      <li>PageView: <strong>6,5–7,5</strong> je bežné</li>
-    </ul>
-
-    <p>Pre podrobnejší pohľad na server-side tracking odporúčame náš článok o <a href="https://starbomedia.sk/server-side-tagging-vs-server-side-tracking-aky-je-skutocny-rozdiel" title="Server-side tagging vs server-side tracking – aký je skutočný rozdiel">rozdiele medzi server-side taggingom a trackingom</a>.</p>
-
-    <h3>Atribučné okná a ich nastavenie</h3>
-
-    <p>Správne nastavenie atribúcie je kľúčové pre presné vyhodnocovanie kampaní. V roku 2026 Meta ponúka tieto atribučné okná:</p>
-    <ul>
-      <li><strong>7 days click</strong> – štandard pre väčšinu e-commerce kampaní</li>
-      <li><strong>1 day click</strong> – vhodné pre impulzívne nákupy a nižšie AOV</li>
-      <li><strong>7 days click + 1 day view</strong> – najširšie okno, vhodné pre drahšie produkty</li>
-    </ul>
-
-    <p>Z našej skúsenosti s klientom gams-shop používame <strong>7 days click</strong> atribúciu, ktorá najlepšie reflektuje realitu nákupného cyklu v e-commerce segmente.</p>
+    <h3>Prečo Pixel sám nestačí</h3>
+    <p>Meta Pixel posiela údaje z prehliadača. Časť sa stratí pre blokovanie reklám alebo obmedzenia prehliadačov. Conversions API (CAPI) pošle tú istú udalosť zo servera. Podľa Mety mali inzerenti s Conversions API <a href="https://www.facebook.com/business/tools/conversions-api" title="Conversions API – Meta for Business" target="_blank" rel="noopener noreferrer">v priemere o 17,8 % nižšiu cenu za výsledok</a> ako tí bez neho.</p>
 
     <figure>
-      <img src="/blog/optimalizacia-meta-ads-kampani-2026/schema_capi_vs_pixel_tracking.webp" alt="Schéma porovnania Meta Pixel trackingu a Conversions API – server-side tracking zachytáva konverzie, ktoré pixel stráca" loading="lazy" width="1200" height="675">
-      <figcaption>Porovnanie Meta Pixel a Conversions API (CAPI) tracking</figcaption>
+      <img src="/blog/optimalizacia-meta-ads-kampani-2026/schema-pixel-a-conversions-api.webp" alt="Schéma: nákup sa po súhlase s cookies posiela do Mety cez Pixel z prehliadača aj cez Conversions API zo servera, rovnaké ID udalosti zabráni dvojitému započítaniu" loading="lazy" width="1200" height="675">
+      <figcaption>Ten istý nákup ide dvoma cestami, Meta ho vďaka spoločnému ID započíta raz</figcaption>
     </figure>
+
+    <p>Pri nastavení skontrolujte tri veci:</p>
+    <ul>
+      <li><strong>Súhlas:</strong> Conversions API nie je obchádzka cookies. Údaje o ľuďoch, ktorí súhlas nedali, sa <a href="https://business.facebook.com/business/help/363303621411154" title="Požiadavky na súkromie pri nástrojoch Meta Business" target="_blank" rel="noopener noreferrer">nesmú posielať ani zo servera</a>.</li>
+      <li><strong>Dvojité nákupy:</strong> udalosť z prehliadača a zo servera musí mať rovnaké ID, inak sa nákup započíta dvakrát.</li>
+      <li><strong>Kvalitu priradenia (EMQ):</strong> skóre od 0 do 10 hovorí, ako dobre Meta spáruje udalosť s človekom. Odporúča dosiahnuť <a href="https://developers.facebook.com/documentation/ads-commerce/conversions-api/verifying-setup" title="Overenie nastavenia Conversions API – Meta for Developers" target="_blank" rel="noopener noreferrer">aspoň 6,0</a>.</li>
+    </ul>
+
+    <p>Rozdiel medzi pojmami vysvetľujeme v článku <a href="/server-side-tagging-vs-server-side-tracking-aky-je-skutocny-rozdiel" title="Server-side tagging vs server-side tracking – aký je skutočný rozdiel">Server-side tagging vs. server-side tracking</a>.</p>
+
+    <h3>Čo všetko si Meta započíta ako nákup</h3>
+    <p>Atribúcia určuje, ktorý nákup sa pripíše reklame. Meta pri nákupoch na webe <a href="https://business.facebook.com/business/help/460276478298895" title="Atribučné modely a nastavenia – Meta Business Help Center" target="_blank" rel="noopener noreferrer">rozlišuje tri situácie</a>:</p>
+
+    <div style="overflow-x:auto"><table>
+      <thead>
+        <tr><th>Nastavenie</th><th>Čo započíta</th><th>Okno</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Po kliknutí (click-through)</td><td>nákup po kliknutí na odkaz v reklame</td><td>1 alebo 7 dní</td></tr>
+        <tr><td>Po zapojení (engage-through)</td><td>nákup po inej reakcii, napríklad páči sa mi, uloženie alebo 5 sekúnd videa</td><td>1 deň</td></tr>
+        <tr><td>Po zobrazení (view-through)</td><td>nákup po tom, čo sa reklama človeku len zobrazila</td><td>1 deň</td></tr>
+      </tbody>
+    </table></div>
+
+    <p>Predvolene sú zapnuté všetky tri. My pri e-shopoch vyhodnocujeme hlavne 7 dní po kliknutí, lebo zobrazenie samo osebe nedokazuje, že nákup priniesla reklama. Pri porovnávaní období si vždy overte, či majú rovnaké nastavenie.</p>
+
+    <h3>Porovnajte Metu s e-shopom</h3>
+    <p>Raz mesačne položte vedľa seba nákupy v Ads Manageri, tržby z kampaní v Google Analytics a skutočné objednávky v e-shope. Ak Meta hlási rast a celkové tržby stoja, reklama si pravdepodobne pripisuje objednávky, ktoré by prišli aj tak. Pri vážnych pochybnostiach pomôže test: kampane na 2 až 4 týždne vypnúť a sledovať tržby.</p>
   </section>
 
   <section id="najcastejsie-chyby">
-    <h2>Najčastejšie chyby pri Meta Ads kampaniach</h2>
-
-    <p>Na základe našej praxe a aktuálnych dát sú toto najčastejšie chyby, ktoré vidíme v roku 2026:</p>
-
+    <h2>Najčastejšie chyby</h2>
     <ol>
-      <li><strong>Príliš veľa kampaní</strong> – fragmentácia dát spomaľuje optimalizáciu. Konsolidujte na 3 kampane.</li>
-      <li><strong>Nedostatok creative diverzity</strong> – 3-5 kreatív nestačí. Andromeda potrebuje 10–20+ genuínne odlišných konceptov. „Fake diverzita" (drobné variácie rovnakého vizuálu) je penalizovaná.</li>
-      <li><strong>Ignorovanie CAPI</strong> – bez server-side trackingu prichádzate o viac ako polovicu konverzného signálu, čo sabotuje AI optimalizáciu.</li>
-      <li><strong>Boj proti automatizácii</strong> – manuálne override Advantage+ nastavení zvyčajne vedie k horším výsledkom. Nechajte AI pracovať a sústreďte sa na kvalitu vstupov.</li>
-      <li><strong>Horizontálny formát reklám</strong> – 90 % inventára je vertikálne. Ak nemáte 9:16 formáty, platíte viac za menej.</li>
-      <li><strong>Sledovanie len ROAS</strong> – ROAS nezohľadňuje marže. Sledujte PNO alebo POAS pre reálny pohľad na ziskovosť.</li>
-      <li><strong>Príliš agresívne škálovanie</strong> – budget zvyšujte max o 20–30 % týždenne. Skoky destabilizujú kampane.</li>
-      <li><strong>Zanedbávanie post-click experience</strong> – v ére AI optimalizácie je váš landing page a ponuka hlavným diferenciátorom. Algoritmus dokáže nájsť ľudí, ale konvertovať ich musíte vy.</li>
-      <li><strong>Nenastavený Event Match Quality</strong> – ak váš EMQ score pre Purchase eventy nie je nad 8,8, Meta nedokáže správne priradiť konverzie k reklamám. Skontrolujte si Events Manager a optimalizujte parametre, ktoré posielate cez CAPI.</li>
-      <li><strong>Ignorovanie nových metrík</strong> – Meta v roku 2026 pridala Creative Fatigue indikátor, Campaign Score a Segment Reporting. Tieto metriky vám ukážu problémy skôr, než sa prejavia na ROAS.</li>
+      <li><strong>Priveľa malých kampaní.</strong> Žiadna nenazbiera dosť nákupov, aby sa niečo naučila.</li>
+      <li><strong>Jedna reklama v rôznych veľkostiach.</strong> Algoritmus nemá z čoho vyberať.</li>
+      <li><strong>Úpravy každý deň.</strong> Výrazné zmeny vracajú kampaň do učenia.</li>
+      <li><strong>Optimalizácia na kliky namiesto nákupov.</strong> Návštevnosť rastie, objednávky nie.</li>
+      <li><strong>Nákupy merané dvakrát alebo vôbec.</strong> Systém sa učí z nesprávnych údajov.</li>
+      <li><strong>Rozpočet na ľudí, ktorí by nakúpili aj tak.</strong> Pekné číslo v Ads Manageri, žiadny nový zákazník.</li>
+      <li><strong>Slabá stránka po kliknutí.</strong> Reklama privedie človeka, predať musí web: cena, dostupnosť, doprava a dôvera.</li>
     </ol>
   </section>
 
@@ -334,43 +220,35 @@
     <h2>Často kladené otázky</h2>
 
     <details>
-      <summary>Koľko stojí reklama na Facebooku v roku 2026?</summary>
-      <p>Na slovenskom trhu sa podľa dostupných údajov priemerné CPC pohybuje okolo 0,38 € za kliknutie na link. CPM je približne 2,51 €. Globálne je priemerné CPC na Facebooku 1,06–1,72 USD a CPM 7,47 USD. Skutočná cena závisí od odvetvia, cielenia a kvality kreatív.</p>
+      <summary>Koľko stojí reklama na Facebooku?</summary>
+      <p>Na slovenských e-shopoch, ktoré spravujeme, je medián ceny za klik 0,13 € a tisíc zobrazení stojí v priemere 3,34 €. Cena závisí od segmentu, sezóny a kvality kreatív. Najdrahší je november.</p>
     </details>
 
     <details>
       <summary>Aký je minimálny rozpočet na Meta Ads?</summary>
-      <p>Pre zmysluplné výsledky odporúčame minimálne 200–300 € mesačne pre začínajúce firmy a 500–1 200 € mesačne pre malé a stredné podniky. K tomu je potrebné pripočítať DPH 23 % z reklamného rozpočtu.</p>
+      <p>Lokálnym firmám odporúčame začať na 300 – 500 € mesačne a malým e-shopom na 500 – 1 000 € mesačne. Pri nižšej sume nazbierate málo nákupov na to, aby sa dalo spoľahlivo rozhodovať.</p>
     </details>
 
     <details>
-      <summary>Čo je Advantage+ a mali by sme ho používať?</summary>
-      <p>Advantage+ je sada AI-poháňaných funkcií, ktorá je od roku 2026 predvolená pre väčšinu kampaní. Automatizuje targeting, bidding aj creative optimalizáciu. Odporúčame ho používať – inzerenti s Advantage+ dosahujú priemerne o 22 % vyšší ROAS.</p>
+      <summary>Čo je Advantage+ a mám ho používať?</summary>
+      <p>Je to automatizácia publika, umiestnení a rozpočtu. E-shopom s presným meraním a dostatkom kreatív zvyčajne dáva zmysel. Sledujte však, koľko z rozpočtu ide na existujúcich zákazníkov.</p>
     </details>
 
     <details>
-      <summary>Koľko kreatív potrebujem pre úspešnú kampaň?</summary>
-      <p>Minimum je 8–12 aktívnych variácií, ideálne 10–20+. Dôležitá je skutočná diverzita – rôzne formáty, uhly pohľadu, tóny komunikácie. Drobné variácie rovnakého vizuálu nepomáhajú.</p>
+      <summary>Koľko kreatív potrebujem?</summary>
+      <p>Pevné číslo neplatí pre každého. Dôležitejší je počet rozdielnych nápadov ako počet súborov. Začnite tromi až piatimi rôznymi dôvodmi na kúpu a ku každému pripravte aspoň jeden obrázok a jedno video.</p>
     </details>
 
     <details>
-      <summary>Je CAPI naozaj nutné implementovať?</summary>
-      <p>Áno. Bez CAPI vaše kampane pracujú len s ~40 % konverzných dát. Implementácia je dnes jednoduchšia vďaka integráciám s platformami ako Shopify, WooCommerce alebo GTM. Odporúčame to každému inzerentovi s mesačným budgetom nad 500 €.</p>
+      <summary>Je Conversions API povinné?</summary>
+      <p>Povinné nie je, ale odporúčame ho každému, kto platí za reklamu na nákupy alebo dopyty. Bežné e-shopové systémy majú na jeho zapojenie doplnok. Údaje sa aj cez server smú posielať len so súhlasom zákazníka.</p>
     </details>
 
     <details>
-      <summary>Fungujú ešte lookalike audiences?</summary>
-      <p>Áno, ale ich rola sa zmenila. V roku 2026 slúžia skôr ako „starting point" pre Advantage+ AI, ktorá ich rozširuje podľa vlastného uváženia. Stále odporúčame vytvárať lookalike z vašich najlepších zákazníkov.</p>
-    </details>
-
-    <details>
-      <summary>Aký je najlepší formát reklám v 2026?</summary>
-      <p>Vertikálne video (9:16) pre Reels a Stories je najefektívnejší formát. Meta aktívne odmeňuje natívny, autentický obsah. Ideálna stratégia je mix videí, carouselov a statických obrázkov.</p>
-    </details>
-
-    <details>
-      <summary>Oplatí sa používať AI nástroje na tvorbu kreatív?</summary>
-      <p>Jednoznačne áno. AI nástroje ako Meta Advantage+ Creative, Kling 3.0 alebo Nano Banana Pro výrazne znižujú náklady a čas na produkciu. Inzerenti s AI kreatívami dosahujú priemerne o 11 % vyššie CTR.</p>
+      <summary>Ako dlho trvá, kým kampaň funguje?</summary>
+      <p>Zostava zvyčajne potrebuje približne 50 výsledkov, aby skončila fázu učenia. Pri menšom rozpočte to môže trvať niekoľko týždňov. Dovtedy výsledky kolíšu a časté úpravy ich len zhoršujú.</p>
     </details>
   </section>
+
+  <p>Neviete, či vaše kampane zarábajú alebo si len pripisujú cudzie objednávky? Pozrite si, čo obsahuje náš <a href="/facebook-reklama#audit-a-kreativny-plan" title="Audit reklamného účtu a kreatívny plán">audit reklamného účtu a kreatívny plán</a>.</p>
 </article>
