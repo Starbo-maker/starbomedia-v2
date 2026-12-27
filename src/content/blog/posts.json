@@ -133,8 +133,8 @@
     "author": "peter-strbo",
     "category": "PPC reklama",
     "date": "2026-09-30T11:00:00+00:00",
-    "modified": "2026-11-18T10:00:00+00:00",
-    "updated": "2026-11-18T00:00:00+00:00",
+    "modified": "2026-12-27T00:00:00+00:00",
+    "updated": "2026-12-27T00:00:00+00:00",
     "slug": "black-friday-2026-ako-pripravit-google-ads-a-meta-ads",
     "title": "Black Friday 2026: ako pripraviť Google Ads a Meta Ads podľa nových pravidiel",
     "excerpt": "Black Friday 2026 je 27. 11. Ako nastaviť ciele CPA/ROAS po zmene zo 17. 8., rozpočty, feed, Meta kreatívy a časový plán od októbra po Vianoce.",
@@ -450,7 +450,7 @@
     "slug": "optimalizacia-google-merchant-center-a-shopping-feedu-2026",
     "title": "Optimalizácia Google Merchant Center a Shopping feedu: kompletný sprievodca pre rok 2026",
     "date": "2026-06-08T09:00:00+00:00",
-    "modified": "2026-06-24T09:00:00+00:00",
+    "modified": "2026-12-27T00:00:00+00:00",
     "excerpt": "Kompletný sprievodca optimalizáciou Google Merchant Center a produktového feedu pre rok 2026: atribúty, názvy (title), AI popisy, conversational attributes a custom labels.",
     "category": "PPC reklama",
     "featuredImage": "/blog/optimalizacia-google-merchant-center-a-shopping-feedu-2026/infografika_feed_atributy.webp",
@@ -460,7 +460,8 @@
     "topics": [
       "google-ads",
       "eshopy"
-    ]
+    ],
+    "updated": "2026-12-27T00:00:00+00:00"
   },
   {
     "slug": "google-io-2026-prehlad-najdolezitejsich-noviniek",
@@ -482,7 +483,7 @@
     "slug": "ecommerce-tracking-2026-bullshit-vs-realita-merania-e-shopov",
     "title": "Ecommerce tracking 2026: Bullshit vs realita merania e-shopov",
     "date": "2026-05-11T12:25:54+00:00",
-    "modified": "2026-05-11T12:25:55+00:00",
+    "modified": "2026-12-27T00:00:00+00:00",
     "excerpt": "9. máj 2026 · Čas čítania: 22 min Obsah TL;DR – čo si z článku odniesť za 60 sekúnd Prečo vaše čísla nesedia (a prečo to nie je vaša chyba) 7 najčastejších chýb v meraní e-shopu Atribúcia: kto si pripisuje vašu konverziu Cookies, Consent Mode V2 a tichí zabijaci dát Server-side tagging: kedy to dáva…",
     "category": "Digitálny marketing",
     "featuredImage": "/blog/ecommerce-tracking-2026-bullshit-vs-realita-merania-e-shopov/ecommerce-tracking-2026-2000x1116.webp",
@@ -492,13 +493,14 @@
     "topics": [
       "meranie",
       "eshopy"
-    ]
+    ],
+    "updated": "2026-12-27T00:00:00+00:00"
   },
   {
     "slug": "najvacsie-novinky-v-online-marketingu-marec-april-2026-google-ads-meta-seo-geo-a-tiktok",
     "title": "Najväčšie novinky v online marketingu (marec–apríl 2026): Google Ads, Meta, SEO, GEO a TikTok",
     "date": "2026-05-07T09:09:43+00:00",
-    "modified": "2026-05-07T09:10:45+00:00",
+    "modified": "2026-12-27T00:00:00+00:00",
     "excerpt": "24. apríla 2026 · Čas čítania: 18 min Obsah TL;DR – Najdôležitejšie zmeny od marca 2026 Úvod: prečo je marec 2026 inflexný bod Google Ads – čo priniesla jar 2026 Meta Ads – Adaptive Ranking Model a koniec detailného cielenia SEO v roku 2026 – AI-first realita a March Core Update GEO – Generative Engine…",
     "category": "Digitálny marketing",
     "featuredImage": "/blog/najvacsie-novinky-v-online-marketingu-marec-april-2026-google-ads-meta-seo-geo-a-tiktok/novinky-v-online-marketing-april-2026-768x429.webp",
@@ -624,18 +626,19 @@
   },
   {
     "slug": "andromeda-ako-novy-algoritmus-zmenil-logiku-meta-reklam-a-co-robit-v-roku-2025",
-    "title": "Andromeda: Ako nový algoritmus zmenil logiku Meta reklám (a čo robiť v roku 2025)",
+    "title": "Andromeda: ako algoritmus Mety vyberá reklamy a čo to znamená pre vaše kampane",
     "date": "2025-10-14T12:47:50+00:00",
-    "modified": "2025-11-13T13:15:48+00:00",
-    "excerpt": "Meta spustila Andromedu – najväčšiu zmenu reklamného systému od iOS 14.5. Praktický návod, ako prispôsobiť kampane a zvýšiť ROAS v roku 2025.",
+    "modified": "2026-12-27T00:00:00+00:00",
+    "excerpt": "Andromeda robí prvý výber reklám na Facebooku a Instagrame. Vysvetľujeme, ako funguje, čím sa líši od Advantage+ a čo urobiť vo svojich kampaniach.",
     "category": "PPC reklama",
-    "featuredImage": "/blog/andromeda-ako-novy-algoritmus-zmenil-logiku-meta-reklam-a-co-robit-v-roku-2025/meta-ads-andromeda-cover.webp",
-    "featuredW": 1280,
-    "featuredH": 853,
+    "featuredImage": "/blog/andromeda-ako-novy-algoritmus-zmenil-logiku-meta-reklam-a-co-robit-v-roku-2025/hero-andromeda.webp",
+    "featuredW": 1200,
+    "featuredH": 675,
     "author": "david-barczi",
     "topics": [
       "meta-ads"
-    ]
+    ],
+    "updated": "2026-12-27T00:00:00+00:00"
   },
   {
     "slug": "ai-max-pre-vyhladavanie-revolucia-v-google-reklamach-ktora-cita-myslienky-vasich-zakaznikov",
@@ -657,7 +660,7 @@
     "slug": "ai-overviews-kompletny-sprievodca",
     "title": "Ako fungujú AI Overviews a aký majú dopad na SEO: aktualizované (2026)",
     "date": "2025-06-25T12:02:00+00:00",
-    "modified": "2026-09-23T10:00:00+00:00",
+    "modified": "2026-12-27T00:00:00+00:00",
     "updated": "2026-09-23T00:00:00+00:00",
     "excerpt": "Google AI Overviews menia pravidlá SEO. Zistite, ako táto zmena ovplyvní vašu návštevnosť a aké kroky podniknúť, aby ste ochránili svoje podnikanie.",
     "category": "Digitálny marketing",

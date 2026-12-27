@@ -92,7 +92,7 @@
 
   <h3>3. Chýbajúce Conversion API (CAPI) na Mete</h3>
 
-  <p>Pre Meta je CAPI podobné, ako server-side tagging pre Google – odosielanie udalostí zo serveru. Pixel na stránke (client-side) sám o sebe nestačí, pretože ho blokujú adblockery, Safari ITP a používatelia, ktorí odmietnu cookies.</p>
+  <p>Pre Meta je CAPI podobné, ako server-side tagging pre Google – odosielanie udalostí zo serveru. Pixel na stránke (client-side) sám o sebe nestačí, pretože časť udalostí zablokujú adblockery a obmedzenia v Safari. Ľudí, ktorí odmietli cookies, nezachytí ani CAPI, a je to tak správne.</p>
 
   <p>Z našej skúsenosti v Starbomedia bez CAPI prichádzate typicky o <strong>30–50 % signálov o konverziách</strong> (interný benchmark). To znamená, že Meta optimalizuje len na zlomok dát a vy nedostávate plný výkon kampaní. Externé zdroje typicky uvádzajú širší rozsah straty 25–50 % v závislosti od profilu publika (<a href="https://www.dojoai.com/blog/meta-ads-attribution-2026-changes-fixes" title="DOJO AI: Meta Ads attribution 2026" target="_blank" rel="noopener noreferrer">DOJO AI 2026</a>).</p>
 
@@ -264,7 +264,7 @@
     <li><strong>Marec 2024:</strong> Consent Mode V2 povinný pre EEA/UK</li>
     <li><strong>28. február 2026:</strong> TCF v2.2 → v2.3 migration deadline (<a href="https://ppc.land/google-mandates-tcf-v2-3-migration-by-february-2026/" title="PPC Land: TCF v2.3 migration" target="_blank" rel="noopener noreferrer">PPC Land</a>)</li>
     <li><strong>Apríl 2026:</strong> Consent Mode V2 je <strong>vyžadovaný</strong> pre tok GA4 → Google Ads konverzií v EEA/UK</li>
-    <li><strong>15. jún 2026:</strong> Google Analytics prechod – <code>ad_storage</code> sa stal <strong>jediným autoritatívnym signálom</strong> pre advertising data v prepojených Google Ads účtoch (<a href="https://almcorp.com/blog/ga4-google-ads-consent-controls-split-june-2026/" title="ALM Corp: GA4 Google Ads consent controls split June 2026" target="_blank" rel="noopener noreferrer">ALM Corp</a>). Google Signals sa zúžili len na Analytics-only účely.</li>
+    <li><strong>15. jún 2026:</strong> Google Analytics prechod – <code>ad_storage</code> sa stal <strong>jediným autoritatívnym signálom</strong> pre advertising data v prepojených Google Ads účtoch (<a href="https://support.google.com/analytics/answer/17016975" title="Zmeny v správe údajov v Google Analytics" target="_blank" rel="noopener noreferrer">Google</a>). Google Signals sa zúžili len na Analytics-only účely.</li>
   </ul>
 
   <p>Praktický dopad: ak nemáte správne nakonfigurovaný Consent Mode V2 s required signálmi (<code>analytics_storage</code>, <code>ad_storage</code>, <code>ad_user_data</code>, <code>ad_personalization</code>), prichádzate o:</p>
@@ -286,7 +286,7 @@
 
   <figure>
     <img src="/blog/ecommerce-tracking-2026-bullshit-vs-realita-merania-e-shopov/client-side-vs-server-side-tagging.webp" alt="Schéma rozdielu medzi client-side a server-side tagging – tok dát z prehliadača cez server do reklamných platforiem" width="1280" height="714" loading="lazy" decoding="async">
-    <figcaption>Server-side tagging presúva trackingové eventy z prehliadača na váš server, čím obchádza adblockery a Safari ITP.</figcaption>
+    <figcaption>Server-side tagging posiela údaje cez váš server, takže meranie je odolnejšie voči blokovaniu a obmedzeniam prehliadačov. Súhlas s cookies platí aj tu.</figcaption>
   </figure>
 
   <h2 id="server-side-tagging">Server-side tagging: kedy to dáva zmysel a koľko to stojí</h2>
@@ -301,7 +301,7 @@
     <li><strong>Server-side tagging</strong> je konkrétna implementácia cez Google Tag Manager Server Container alebo podobné riešenia. Ide o praktickú formu server-side trackingu</li>
   </ul>
 
-  <p>Logika je jednoduchá: namiesto toho, aby váš web posielal udalosti priamo do GA4, Mety, Google Ads cez 10 rôznych skriptov v prehliadači, <strong>prejdú všetky cez váš server</strong>, ktorý ich potom posiela ďalej. Server je pod vašou kontrolou, ťažšie sa blokuje adblockerom (lebo nevidia, že posielate do reklamných platforiem) a obíde Safari ITP, lebo cookies sú technicky <strong>first-party</strong>.</p>
+  <p>Logika je jednoduchá: namiesto toho, aby váš web posielal udalosti priamo do GA4, Mety, Google Ads cez 10 rôznych skriptov v prehliadači, <strong>prejdú všetky cez váš server</strong>, ktorý ich potom posiela ďalej. Server je pod vašou kontrolou, ťažšie ho zablokuje blokovač reklám a cookies nastavuje vaša vlastná doména (<strong>first-party</strong>), takže v Safari môžu vydržať dlhšie. <strong>Súhlas zákazníka to nenahrádza:</strong> ak marketingové cookies odmietne, jeho údaje sa <a href="https://business.facebook.com/business/help/363303621411154" title="Požiadavky na súkromie pri nástrojoch Meta Business" target="_blank" rel="noopener noreferrer">nesmú poslať ani zo servera</a>.</p>
 
   <h3>Reálny prínos: 15–30 % viac konverzií</h3>
 
@@ -449,7 +449,7 @@
 
     <details>
       <summary>Čo je Conversion API (CAPI) a potrebujem ho?</summary>
-      <p>Conversion API je serverové rozhranie, ktoré posiela konverzné signály priamo zo servera do Mety, bez závislosti od prehliadača. V roku 2026 je CAPI absolútny štandard pre každý e-shop, ktorý beží Meta kampane. Bez CAPI prichádzate o 30–50 % konverzných signálov kvôli adblockerom, Safari ITP a Consent Mode reštrikciám. Po implementácii sa typicky ukáže 10–40 % viac reportovaných konverzií a podľa Meta vlastných dát 17,8 % nižšia cena za výsledok. Od apríla 2026 ponúka Meta one-click CAPI setup pre štandardné web events.</p>
+      <p>Conversion API je serverové rozhranie, ktoré posiela konverzné signály priamo zo servera do Mety, bez závislosti od prehliadača. V roku 2026 je CAPI absolútny štandard pre každý e-shop, ktorý beží Meta kampane. Bez CAPI prichádzate o časť konverzných signálov kvôli adblockerom a obmedzeniam v Safari. Podľa <a href="https://www.facebook.com/business/tools/conversions-api" title="Conversions API – Meta for Business" target="_blank" rel="noopener noreferrer">údajov Mety</a> mali inzerenti s CAPI v priemere o 17,8 % nižšiu cenu za výsledok. Súhlas s cookies platí aj pri meraní zo servera. Od apríla 2026 ponúka Meta one-click CAPI setup pre štandardné web events.</p>
     </details>
 
     <details>

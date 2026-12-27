@@ -346,7 +346,7 @@ export const reklamaTerms: GlossaryTerm[] = [
         related: ['meta-pixel', 'advantage-plus', 'kreativa'],
         links: [
             { label: 'Facebook reklama — naša služba', href: '/facebook-reklama' },
-            { label: 'Andromeda — ako nový algoritmus zmenil logiku Meta reklám', href: '/andromeda-ako-novy-algoritmus-zmenil-logiku-meta-reklam-a-co-robit-v-roku-2025' },
+            { label: 'Andromeda — ako algoritmus Mety vyberá reklamy', href: '/andromeda-ako-novy-algoritmus-zmenil-logiku-meta-reklam-a-co-robit-v-roku-2025' },
         ],
     },
     {
@@ -386,7 +386,7 @@ export const reklamaTerms: GlossaryTerm[] = [
         category: 'meta-ads',
         short: 'Rodina AI-automatizácií Meta Ads — od nákupných kampaní (ASC) po automatické úpravy kreatív a rozšírené cielenie. Inzerent dodáva podklady a limity, algoritmus rozhoduje o doručovaní.',
         related: ['meta-ads', 'smart-bidding', 'kreativa'],
-        links: [{ label: 'Andromeda — ako nový algoritmus zmenil logiku Meta reklám', href: '/andromeda-ako-novy-algoritmus-zmenil-logiku-meta-reklam-a-co-robit-v-roku-2025' }],
+        links: [{ label: 'Andromeda — ako algoritmus Mety vyberá reklamy', href: '/andromeda-ako-novy-algoritmus-zmenil-logiku-meta-reklam-a-co-robit-v-roku-2025' }],
     },
     {
         slug: 'faza-ucenia',
