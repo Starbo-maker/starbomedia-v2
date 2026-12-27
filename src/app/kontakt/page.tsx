@@ -69,6 +69,10 @@ export default function ContactPage() {
                     {/* Contact Form */}
                     <div className={styles.card} style={{ background: '#fff', borderColor: '#e2e8f0' }}>
                         <h2 className={styles.cardTitle}>Napíšte nám</h2>
+                        <p style={{ color: 'var(--text-secondary)', lineHeight: 1.6, margin: '0 0 1.5rem' }}>
+                            Máte záujem o nezáväzný audit alebo ponuku? Napíšte nám adresu webu a čo chcete dosiahnuť.
+                            Pozrieme sa na to a ozveme sa vám spravidla do 24 hodín.
+                        </p>
                         <ContactForm />
                     </div>
                 </section>

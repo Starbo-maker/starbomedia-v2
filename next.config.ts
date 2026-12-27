@@ -14,6 +14,11 @@ const nextConfig: NextConfig = {
         destination: "/ai-overviews-kompletny-sprievodca",
         permanent: true,
       },
+      {
+        source: "/trendy-onlinemarketing-2024",
+        destination: "/najvacsie-novinky-v-online-marketingu-jul-september-2026-google-ads-meta-seo-ai-a-tiktok",
+        permanent: true,
+      },
     ];
   },
 };

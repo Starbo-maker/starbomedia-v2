@@ -35,6 +35,7 @@ const STATIC_PATHS = [
     'blog',
     'slovnik-pojmov',
     'referencie-2',
+    'referencie-2/murat',
     'tim-starbomedia',
     'preco-starbomedia',
     'kariera',

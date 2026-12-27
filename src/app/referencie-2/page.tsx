@@ -72,6 +72,15 @@ export default function ReferencesPage() {
             </header>
 
             <div className={`container ${styles.content}`}>
+                <section className={styles.card} style={{ display: 'flex', flexWrap: 'wrap', gap: '1.5rem', alignItems: 'center', justifyContent: 'space-between', background: '#f5f3ff', borderColor: '#ddd6fe' }}>
+                    <div style={{ flex: '1 1 320px' }}>
+                        <p style={{ color: '#7c3aed', fontWeight: 700, marginBottom: '0.4rem' }}>Prípadová štúdia</p>
+                        <h2 style={{ fontSize: '1.5rem', marginBottom: '0.5rem' }}>Murat.sk: tržby +85 % pri takmer rovnakom rozpočte</h2>
+                        <p className={styles.text} style={{ margin: 0 }}>Ako za dva roky vzrástli tržby e-shopu s káblami a elektroinštaláciou.</p>
+                    </div>
+                    <Link href="/referencie-2/murat" className="btn btn-primary">Prečítať štúdiu</Link>
+                </section>
+
                 <section className={styles.section}>
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 270px), 1fr))', gap: '1.5rem' }}>
                         {CLIENTS.map((client) => (

@@ -76,6 +76,8 @@ const Footer = () => {
                     <span style={{ margin: '0 0.5rem' }}>•</span>
                     <Link href="/ochrana-osobnych-udajov">Ochrana súkromia</Link>
                     <span style={{ margin: '0 0.5rem' }}>•</span>
+                    <Link href="/ochrana-osobnych-udajov#cookies">Nastavenie cookies</Link>
+                    <span style={{ margin: '0 0.5rem' }}>•</span>
                     <span className={styles.profiles}>
                         Nájdete nás aj na{' '}
                         <a href="https://clutch.co/profile/starbomedia" target="_blank" rel="noopener">Clutch</a>,{' '}

@@ -23,7 +23,7 @@ Nezáväzný audit kampaní a konzultácia: https://starbomedia.sk/kontakt
 
 Ceny sú orientačné spodné hranice, konečná suma závisí od rozsahu práce.
 
-- [Cenník](https://starbomedia.sk/cennik): Správa Google Ads od 350 € mesačne, Meta Ads od 350 €, obe spolu od 600 €, SEO od 400 €, porovnávače od 150 €, nastavenie merania od 400 € jednorazovo.
+- [Cenník](https://starbomedia.sk/cennik): Správa Google Ads od 350 € mesačne, Meta Ads od 350 €, obe spolu od 600 €, SEO od 400 €, porovnávače od 150 €, správa sociálnych sietí od 250 €, nastavenie merania od 400 € jednorazovo.
 - [Google Ads audit](https://starbomedia.sk/google-ads-audit): 74 kontrolných bodov, od 250 € podľa veľkosti účtu; pri spolupráci sa odpočíta z prvej faktúry.
 - [Koľko stojí Google Ads na Slovensku](https://starbomedia.sk/kolko-stoji-google-ads-reklama-na-slovensku-2026): Ceny za klik a rozpočty z reálnych dát.
 - [Koľko stojí reklama na Facebooku a Instagrame](https://starbomedia.sk/kolko-stoji-reklama-na-facebooku-instagrame-2026): Ceny z reálnych účtov.
@@ -65,6 +65,7 @@ Ceny sú orientačné spodné hranice, konečná suma závisí od rozsahu práce
 
 - [Tím Starbomedia](https://starbomedia.sk/tim-starbomedia): Kto sme a ako pracujeme.
 - [Referencie](https://starbomedia.sk/referencie-2): Výber klientov, služby a krajiny, recenzie z Googlu.
+- [Prípadová štúdia Murat.sk](https://starbomedia.sk/referencie-2/murat): Tržby e-shopu +85 % a tržby z neplateného vyhľadávania 2,4-násobne za dva roky, rozpočet na Google Ads +4 %.
 - [Kariéra](https://starbomedia.sk/kariera): Otvorené pozície.
 - [Kontakt](https://starbomedia.sk/kontakt): Nezáväzná konzultácia a audit.
 

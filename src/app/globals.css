@@ -273,3 +273,7 @@ p {
     scroll-behavior: auto !important;
   }
 }
+
+/* CookieScript: plávajúca ikonka po súhlase je skrytá.
+   Nastavenie sa otvára cez /ochrana-osobnych-udajov#cookies (odkaz je aj v pätičke). */
+#cookiescript_badge { display: none !important; }

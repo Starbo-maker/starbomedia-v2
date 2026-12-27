@@ -79,3 +79,15 @@
         min-width: 180px;
     }
 }
+
+.cookies {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 1.5rem 1.75rem;
+    margin-bottom: 2.5rem;
+    scroll-margin-top: 110px;
+}
+
+.cookies h2 { font-size: 1.3rem; margin-bottom: 0.4rem; }
+.cookies p { color: #475569; margin-bottom: 1.1rem; }

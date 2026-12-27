@@ -7,6 +7,7 @@ export const PRICES: Price[] = [
     { sluzba: 'Google Ads + Meta Ads spolu', cena: 'od 600 € / mes.', detail: 'Najčastejšia kombinácia pre e-shopy — jeden tím, spoločná atribúcia a rozpočtová stratégia.', href: '/reklama-na-internete' },
     { sluzba: 'SEO', cena: 'od 400 € / mes.', detail: 'Technické SEO, obsah, interné prelinkovanie, GEO (viditeľnosť v AI odpovediach).', href: '/seo' },
     { sluzba: 'Heureka a cenové porovnávače', cena: 'od 150 € / mes.', detail: 'Doplnok k správe kampaní — feedy, bidding, dostupnosť produktov.', href: '/cenove-porovnavace' },
+    { sluzba: 'Správa sociálnych sietí', cena: 'od 250 € / mes.', detail: 'Závisí najmä od počtu dohodnutých príspevkov, videí a natáčacích dní.', href: '/sprava-socialnych-sieti' },
     { sluzba: 'Nastavenie merania konverzií', cena: 'od 400 € jednorazovo', detail: 'GA4, server-side tagging, Enhanced Conversions — základ, bez ktorého sa neoptimalizuje.', href: '/analyza-webu' },
     { sluzba: 'Google Ads audit (74 bodov)', cena: 'od 250 €', detail: 'Podľa veľkosti účtu. Nájde hlavné nedostatky s dopadom na peniaze — pri následnej spolupráci ho odpočítame z prvej faktúry.', href: '/google-ads-audit' },
 ];

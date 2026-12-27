@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import serviceStyles from '../service.module.css';
 import styles from './gdpr.module.css';
+import CookieSettingsButton from '../../components/CookieSettingsButton';
 
 export const metadata = {
     title: 'Ochrana osobných údajov | Starbomedia',
@@ -21,6 +22,11 @@ export default function PrivacyPage() {
 
             <div className={`container ${serviceStyles.content}`}>
                 <section className={serviceStyles.section} style={{ padding: '0 0 5rem' }}>
+                    <div id="cookies" className={styles.cookies}>
+                        <h2>Nastavenie cookies</h2>
+                        <p>Svoj súhlas môžete kedykoľvek zmeniť alebo odvolať.</p>
+                        <CookieSettingsButton />
+                    </div>
                     <div className={styles.legal} dangerouslySetInnerHTML={{ __html: html }} />
                 </section>
             </div>

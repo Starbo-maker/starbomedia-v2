@@ -97,8 +97,8 @@ export default function Home() {
                 <div><div style={{ fontWeight: 800, fontSize: '1.5rem', color: '#8b5cf6' }}>10 M€+</div><div style={{ fontSize: '0.8rem' }}>Ročný spend</div></div>
                 <div><div style={{ fontWeight: 800, fontSize: '1.5rem', color: '#059669' }}>od 2012</div><div style={{ fontSize: '0.8rem' }}>Skúsenosti</div></div>
               </div>
-              <Link href="/google-reklama" aria-label="Google Ads – zistiť viac" style={{ position: 'absolute', bottom: '2rem', right: '2rem', background: '#f8fafc', padding: '0.8rem', borderRadius: '50%' }}>
-                <ArrowRight size={20} />
+              <Link href="/google-reklama" className={styles.cardLink} style={{ color: '#7c3aed', marginTop: '1.5rem' }}>
+                Zistiť viac <ArrowRight size={16} />
               </Link>
             </div>
 
