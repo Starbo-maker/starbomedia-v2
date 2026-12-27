@@ -22,8 +22,8 @@
   <h2 id="tldr">TL;DR — to podstatné za 60 sekúnd</h2>
   <ul>
     <li><strong>WebMCP</strong> je navrhovaný otvorený webový štandard (spoluautori z Googlu a Microsoftu, diskutovaný vo W3C), ktorý umožňuje webu deklarovať „nástroje" — funkcie, ktoré môže AI agent v prehliadači priamo zavolať namiesto klikania po stránke.</li>
-    <li>Technicky ide o JavaScript API <code>navigator.modelContext</code> a anotácie HTML formulárov. Origin trial beží od <strong>Chrome 149 (jún 2026)</strong>; podporu ohlásil aj Gemini in Chrome.</li>
-    <li>Podľa analýzy publikovanej na freeCodeCamp (sken 111 076 najnavštevovanejších webov) zatiaľ <strong>žiadny veľký web nemá WebMCP v produkcii</strong> — sme na úplnom začiatku adopčnej krivky.</li>
+    <li>Technicky ide o JavaScript API <code>document.modelContext</code> a anotácie HTML formulárov. Origin trial beží od <strong>Chrome 149 (jún 2026)</strong>; podporu ohlásil aj Gemini in Chrome.</li>
+    <li>V máji 2026 nemal WebMCP v prevádzke žiadny z 111 076 najnavštevovanejších webov (analýza na freeCodeCamp). Odvtedy ho nasadil <a href="https://developer.chrome.com/blog/ai-shopify-webmcp-origin-trial" title="Shopify a WebMCP – Chrome for Developers" target="_blank" rel="noopener noreferrer">Shopify</a> do svojich obchodov a nástroje vie volať aj desktopová aplikácia <a href="https://learn.chatgpt.com/docs/webmcp" title="WebMCP v ChatGPT – OpenAI" target="_blank" rel="noopener noreferrer">ChatGPT</a>.</li>
     <li>WebMCP nenahrádza SEO ani AEO — je to vrchné poschodie pyramídy, ktorá stojí na sémantickom HTML, štruktúrovaných dátach a súboroch ako llms.txt.</li>
     <li>Na starbomedia.sk sme nasadili 3 WebMCP nástroje (~170 riadkov kódu). Dopad na rýchlosť webu: +1 KB JavaScriptu, Lighthouse skóre bez zmeny. Návod, ako začať, nájdete nižšie.</li>
   </ul>
@@ -41,10 +41,10 @@
   </figure>
 
   <h2 id="ako-funguje">Ako WebMCP funguje</h2>
-  <h3>Imperatívne API: navigator.modelContext</h3>
+  <h3>Imperatívne API: document.modelContext</h3>
   <p>Základom je JavaScript API. Web pri načítaní zaregistruje nástroje — každý má názov, popis pre jazykový model a JSON schému vstupov:</p>
-  <pre><code>if ('modelContext' in navigator) {
-  navigator.modelContext.registerTool({
+  <pre><code>if ('modelContext' in document) {
+  await document.modelContext.registerTool({
     name: 'vyhladaj_pojem',
     description: 'Vyhľadá pojem v slovníku online marketingu a vráti definíciu.',
     inputSchema: {
@@ -63,7 +63,7 @@
   <p>Agent v prehliadači si vie zoznam nástrojov vypýtať, vybrať vhodný podľa popisu a zavolať ho s validovanými parametrami. Žiadne hádanie, žiadne klikanie naslepo.</p>
   <p>Všimnite si dve veci. Po prvé, popis nástroja je písaný pre jazykový model — agent podľa neho rozhoduje, kedy nástroj použiť, takže kvalitný popis je pre „AI použiteľnosť" webu tým, čím je dobrý copywriting pre ľudí. Po druhé, schéma vstupov funguje ako kontrakt: agent nemôže poslať nezmyselné parametre a web presne vie, čo dostane. Je to API dizajn — len publikum tentoraz nie je vývojár, ale umelá inteligencia.</p>
   <h3>Deklaratívne API: anotované formuláre</h3>
-  <p>Pre weby, ktoré nechcú písať JavaScript, návrh počíta aj s jednoduchšou cestou: existujúce HTML formuláre sa dajú označiť anotáciami, ktoré z nich spravia nástroj. Kontaktný formulár či vyhľadávanie tak môžu byť „agent-ready" prakticky bez programovania. Presná podoba anotácií sa ešte v špecifikácii usádza — aj preto je celé API zatiaľ experimentálne.</p>
+  <p>Pre weby, ktoré nechcú písať JavaScript, existuje jednoduchšia cesta. HTML formulár sa dá označiť <a href="https://developer.chrome.com/docs/ai/webmcp/declarative-api" title="Deklaratívne API WebMCP – Chrome for Developers" target="_blank" rel="noopener noreferrer">atribútmi</a> <code>toolname</code> a <code>tooldescription</code>, ktoré z neho spravia nástroj. Kontaktný formulár či vyhľadávanie tak agent použije takmer bez programovania. Celé API je zatiaľ experimentálne.</p>
   <h3>Čím sa WebMCP líši od MCP</h3>
   <table>
     <thead>
@@ -79,7 +79,7 @@
   <p>Práve posledný riadok je podstatný: WebMCP je prvý štandard z tejto rodiny, ktorý mieri na bežné weby — nie na AI infraštruktúru. A keďže nástroje bežia viditeľne na stránke, používateľ vidí, čo agent robí, čo podľa dokumentácie Chrome buduje dôveru v celý proces.</p>
 
   <h2 id="pre-firmy">Čo to znamená pre firmy a e-shopy</h2>
-  <p>Krátkodobo: nič dramatické. Origin trial je čerstvý a reálni agenti, ktorí by nástroje volali, sa k používateľom ešte len dostávajú. Podľa analýzy na <a href="https://www.freecodecamp.org/news/a-developers-guide-to-webmcp/" title="A Developer's Guide to WebMCP" target="_blank" rel="noopener noreferrer">freeCodeCamp</a> — autor skenoval 111 076 najnavštevovanejších webov sveta — nemal v máji 2026 WebMCP v produkcii ani jeden z nich. Pre porovnanie: robots.txt malo 83 % webov, sitemap 68 %. Sme teda v bode, kde bol kedysi responzívny dizajn či HTTPS — štandard existuje, adopcia je nulová a práve to je príležitosť.</p>
+  <p>Krátkodobo: nič dramatické. Chrome ponúka WebMCP len v skúšobnom režime (origin trial) a agentov, ktorí nástroje volajú, je málo. Patrí medzi nich <a href="https://learn.chatgpt.com/docs/webmcp" title="WebMCP v ChatGPT – OpenAI" target="_blank" rel="noopener noreferrer">ChatGPT</a> v desktopovej aplikácii. Podľa analýzy na <a href="https://www.freecodecamp.org/news/a-developers-guide-to-webmcp/" title="A Developer's Guide to WebMCP" target="_blank" rel="noopener noreferrer">freeCodeCamp</a> — autor skenoval 111 076 najnavštevovanejších webov sveta — nemal v máji 2026 WebMCP v produkcii ani jeden z nich. Pre porovnanie: robots.txt malo 83 % webov, sitemap 68 %. Sme teda v bode, kde bol kedysi responzívny dizajn či HTTPS — návrh ešte nie je hotový štandard, no prvé veľké platformy ho už nasadili.</p>
   <p>Strednodobo sa však hra mení. Google integruje agentov priamo do Chromu, najrozšírenejšieho prehliadača na svete. Ak sa táto integrácia naplní podľa ohlásení, majitelia webov budú riešiť otázku, ktorú si doteraz klásť nemuseli: <strong>keď agent môjho zákazníka príde na môj web, dokáže s ním pracovať?</strong></p>
   <p>Konkrétne scenáre, ktoré dávajú zmysel už dnes premyslieť:</p>
   <ul>
@@ -95,11 +95,11 @@
   <ol>
     <li><strong>Sémantické HTML a čistý obsah</strong> — základňa. Crawlery aj agenti čítajú HTML; neprehľadný kód škodí všetkým vrstvám nad ním.</li>
     <li><strong>Štruktúrované dáta (schema.org)</strong> — strojovo čitateľný význam: produkty, FAQ, články, definície pojmov.</li>
-    <li><strong>llms.txt</strong> — kurátorovaná mapa webu pre jazykové modely; lacný spôsob, ako AI systémom povedať, čo je na webe podstatné.</li>
+    <li><strong>llms.txt</strong> — doplnková mapa webu pre jazykové modely. Google ju nepoužíva a jej prínos nie je preukázaný, preto ju berte ako drobnosť navyše.</li>
     <li><strong>AEO/GEO optimalizácia obsahu</strong> — formát odpovedí, citovateľnosť, autorita. Písali sme o tom v článkoch <a href="https://starbomedia.sk/geo-vs-seo" title="GEO vs SEO">GEO vs SEO</a> a <a href="https://starbomedia.sk/ai-overviews-kompletny-sprievodca" title="AI Overviews — kompletný sprievodca">AI Overviews — kompletný sprievodca</a>, pojem <a href="https://starbomedia.sk/slovnik-pojmov/aeo" title="Čo je AEO?">AEO</a> máme aj v slovníku.</li>
     <li><strong>WebMCP</strong> — aktívne nástroje pre agentov, ktorí na web prídu konať, nie len čítať.</li>
   </ol>
-  <p>Dôležité poradie: ChatGPT, Perplexity ani AI Overviews dnes WebMCP nečítajú — tie kŕmia vrstvy 1 až 4. WebMCP obsluhuje novú kategóriu návštevníka: agenta v prehliadači. Kto preskočí základy a nasadí len „vrchol", stavia strechu bez domu.</p>
+  <p><strong>Dôležité poradie:</strong> odpovede v ChatGPT, Perplexity či AI Overviews stoja na vrstvách 1 až 4, nie na WebMCP. WebMCP obsluhuje iného návštevníka: agenta, ktorý na webe niečo robí za človeka. Kto preskočí základy a nasadí len „vrchol“, stavia strechu bez domu.</p>
 
   <figure>
     <img src="/blog/diagram_pyramida_agent_readiness.webp" alt="Pyramída pripravenosti webu na AI: sémantické HTML, štruktúrované dáta, llms.txt, AEO/GEO obsah a na vrchole WebMCP" loading="lazy" width="1200" height="678">
@@ -116,7 +116,7 @@
   </ol>
   <p>Celý komponent má približne 170 riadkov TypeScriptu. Pre porovnanie — autor spomínanej freeCodeCamp analýzy uvádza pri svojej implementácii 146 riadkov. Rádovo teda hovoríme o jednotkách hodín práce, nie o projekte na mesiace.</p>
   <h3>Čo sme sa naučili</h3>
-  <p><strong>1. Defenzívne programovanie nie je voliteľné.</strong> Špecifikácia sa hýbe — v obehu sú dve podoby registrácie nástrojov (<code>registerTool</code> aj <code>provideContext</code>), a čo platí dnes, nemusí platiť o kvartál. Náš komponent podporuje obe, všetko balí do feature detection a try/catch. V prehliadači bez WebMCP sa jednoducho nič nestane.</p>
+  <p><strong>1. S údržbou treba rátať od začiatku.</strong> API sa od nášho nasadenia zmenilo dvakrát. Chrome najprv zrušil registráciu cez <code>provideContext</code> a potom presunul celé rozhranie z <code>navigator</code> na <code>document.modelContext</code>. Kto kód neupravil, v nových verziách nezaregistruje nič, a web pritom vyzerá v poriadku. Museli sme preto upraviť aj vlastný komponent. V prehliadači bez WebMCP sa jednoducho nič nestane.</p>
   <p><strong>2. Core Web Vitals nemusia utrpieť — ak na to myslíte.</strong> Najväčšie riziko pre výkon nie je samotné API, ale dáta, s ktorými nástroje pracujú. Slovník pojmov má desiatky kilobajtov; keby sme ho zabalili do hlavného JavaScript bundlu, zaplatil by zaň každý návštevník. Lazy import to rieši. Výsledok po nasadení: <strong>+1 KB gzip v initial JavaScripte, Lighthouse Performance 97/100 pred aj po, kumulatívny layout shift 0</strong> — merané kontrolovaným A/B porovnaním starého a nového buildu.</p>
   <p><strong>3. Nástroje na zápis si zaslúžia dvojnásobnú opatrnosť.</strong> Nástroj, ktorý odosiela formulár, koná v mene používateľa. Nechali sme ho prejsť všetkými ochranami, ktoré máme pre ľudí (honeypot, časová pasca, overenie e-mailu), a doplnili podmienku súhlasu priamo do popisu nástroja. K bezpečnosti sa ešte vrátime.</p>
   <p><strong>4. Otestovať sa to dá aj bez čakania na agentov.</strong> Chrome ponúka flag <code>chrome://flags/#enable-webmcp-testing</code> a oficiálne rozšírenie <strong>Model Context Tool Inspector</strong>, ktoré zobrazí registrované nástroje, umožní ich ručne volať a obsahuje aj vstavaného agenta na test v prirodzenom jazyku. Presný postup je v ďalšej kapitole.</p>
@@ -135,7 +135,7 @@
   <p>Ak chcete WebMCP vyskúšať — či už zo zvedavosti, alebo ako prípravu na agentic web — odporúčame tento postup:</p>
   <p><strong>Krok 1: Najprv základy.</strong> Skontrolujte sémantiku HTML, štruktúrované dáta a zvážte llms.txt. Bez nich WebMCP nemá na čom stáť. (S auditom pripravenosti webu vieme <a href="https://starbomedia.sk/seo" title="SEO optimalizácia od Starbomedia">pomôcť</a>.)</p>
   <p><strong>Krok 2: Vyberte 2-3 nízkorizikové nástroje.</strong> Ideálne čisto na čítanie: vyhľadávanie v obsahu, zoznam produktov či služieb, kontrolu dostupnosti. Zápisové akcie (objednávky, formuláre) nechajte na druhú iteráciu.</p>
-  <p><strong>Krok 3: Implementujte defenzívne.</strong> Feature detection (<code>'modelContext' in navigator</code>), podpora oboch podôb registrácie, try/catch, lazy loading väčších dát. Počítajte s tým, že API sa zmení.</p>
+  <p><strong>Krok 3: Implementujte opatrne.</strong> Overte, či prehliadač rozhranie má (<code>'modelContext' in document</code>), registrujte cez <code>registerTool</code>, chyby zachyťte a väčšie dáta načítajte až pri použití. Raz za mesiac si pozrite zoznam <a href="https://developer.chrome.com/docs/ai/webmcp/updates" title="Zmeny vo WebMCP – Chrome for Developers" target="_blank" rel="noopener noreferrer">zmien v Chrome</a>.</p>
   <p><strong>Krok 4: Otestujte lokálne.</strong></p>
   <ol>
     <li>V Chrome zapnite <code>chrome://flags/#enable-webmcp-testing</code> a reštartujte prehliadač.</li>
@@ -146,9 +146,9 @@
   <p><strong>Krok 6: Merajte dopad na výkon.</strong> Pred nasadením a po ňom si zmerajte Lighthouse/Core Web Vitals. Ako sme ukázali vyššie, pri správnej implementácii by mal byť rozdiel prakticky nulový.</p>
 
   <h2 id="limity">Limity a riziká: čo treba vedieť, kým sa pustíte do práce</h2>
-  <p><strong>Je to experiment, nie hotový štandard.</strong> API môže zmeniť podobu, origin trial môže skončiť, a kým sa nepridajú ďalšie prehliadače, pokrytie používateľov bude obmedzené. Oficiálne termíny podpory mimo Chromu zatiaľ nikto nepotvrdil; Microsoft Edge sa ako spolunavrhovateľ logicky očakáva medzi prvými. Preto: malé, defenzívne implementácie, žiadne závislosti biznis procesov na WebMCP.</p>
+  <p><strong>Je to experiment, nie hotový štandard.</strong> API môže zmeniť podobu, origin trial môže skončiť, a kým sa nepridajú ďalšie prehliadače, pokrytie používateľov bude obmedzené. Microsoft Edge ho ponúka vo vlastnom skúšobnom režime, WebKit (Safari) sa k návrhu stavia odmietavo. Preto: malé, defenzívne implementácie, žiadne závislosti biznis procesov na WebMCP.</p>
   <p><strong>Bezpečnosť je otvorená téma.</strong> Tím Chromu <a href="https://www.searchenginejournal.com/webmcp-can-be-used-to-hijack-ai-agents-chrome-warns/578904/" title="WebMCP bezpečnostné upozornenie" target="_blank" rel="noopener noreferrer">sám upozorňuje na riziká</a>: do popisov nástrojov sa dá schovať prompt injection útočiaci na agenta a výstupy nástrojov môžu agenta zavádzať. Praktici navyše upozorňujú, že otázky autentifikácie nástrojov zostávajú v návrhu zatiaľ otvorené. Z toho plynú praktické zásady: začínajte read-only nástrojmi, zápisové akcie chráňte rovnako ako formuláre pre ľudí a do popisov nástrojov píšte len to, čo by ste pokojne ukázali v zdrojovom kóde — pretože presne tam to je.</p>
-  <p><strong>Agenti zatiaľ nevolajú.</strong> Treba povedať na rovinu: autor freeCodeCamp analýzy za 93 dní od nasadenia nezaznamenal jediné agentické volanie svojich nástrojov. Ani my po prvých dňoch neevidujeme nič iné — a vzhľadom na stav rolloutu Gemini in Chrome to ani neprekvapuje. WebMCP dnes nie je zdroj návštevnosti; je to investícia do pripravenosti a učenia sa.</p>
+  <p><strong>Volaní je zatiaľ málo.</strong> Treba povedať na rovinu: autor freeCodeCamp analýzy za 93 dní od nasadenia nezaznamenal jediné agentické volanie svojich nástrojov. Ani my po prvých dňoch neevidujeme nič iné — a vzhľadom na stav rolloutu Gemini in Chrome to ani neprekvapuje. WebMCP dnes nie je zdroj návštevnosti; je to investícia do pripravenosti a učenia sa.</p>
   <p><strong>Nie je to náhrada SEO.</strong> Klasické vyhľadávanie ani <a href="https://starbomedia.sk/ai-overviews-kompletny-sprievodca" title="AI Overviews — kompletný sprievodca">AI Overviews</a> s WebMCP nepracujú. Rozpočet aj priority patria najprv obsahu, technike a autorite webu — WebMCP je nadstavba pre tých, ktorí majú základy hotové.</p>
 
   <section id="faq">
@@ -167,7 +167,7 @@
     </details>
     <details>
       <summary>Potrebujem WebMCP už dnes?</summary>
-      <p>Pre väčšinu firiem nie je urgentný — žiadny veľký web ho zatiaľ nemá v produkcii a agenti nástroje ešte reálne nevolajú. Dáva zmysel ako nízkonákladový experiment (jednotky hodín práce) pre firmy, ktoré chcú byť pripravené skôr, než Gemini in Chrome a ďalší agenti dorazia k bežným používateľom. Základy — sémantika, štruktúrované dáta, llms.txt, AEO — sú dnes dôležitejšie.</p>
+      <p>Pre väčšinu firiem nie je urgentný. Prvé platformy ako Shopify ho už majú, no bežných používateľov agentov je zatiaľ málo. Zmysel má ako lacný pokus pre firmy, ktoré chcú získať skúsenosť skôr. Základy, teda sémantika, štruktúrované dáta a rýchly web, majú prednosť.</p>
     </details>
     <details>
       <summary>Spomalí WebMCP môj web alebo pokazí Core Web Vitals?</summary>
@@ -184,15 +184,11 @@
   </section>
 
   <h2 id="zaver">Záver: malý experiment dnes, výhoda zajtra</h2>
-  <p>WebMCP je dnes presne tým, čím býva každý webový štandard na začiatku: technicky funkčný, prakticky nevyužitý a strategicky zaujímavý. Adopcia je nulová, agenti ešte nevolajú — a práve preto je vstupné okno také lacné. Pár hodín práce, jeden flag v Chrome — a o agentic webe viete z prvej ruky viac než väčšina trhu.</p>
+  <p>WebMCP je na začiatku: technicky funguje, používa ho málo ľudí a mení sa. Prvé veľké platformy ho už nasadili. Pár hodín práce vám dá vlastnú skúsenosť s webom, na ktorom popri ľuďoch pracujú aj agenti. Rátajte však s tým, že kód budete musieť občas upraviť.</p>
   <p>My v Starbomedia budeme nástroje na vlastnom webe ďalej rozvíjať a skúsenosti prenášať ku klientom — od <a href="https://starbomedia.sk/ai-studio" title="AI Studio od Starbomedia">AI služieb</a> po prípravu webov na AI vyhľadávanie. Ak chcete vedieť, ako je na agentic web pripravený váš web, <a href="https://starbomedia.sk/kontakt" title="Kontaktujte Starbomedia">ozvite sa nám</a> — radi sa pozrieme na celú pyramídu, nie len na jej špičku.</p>
 </article>
 
-<!--
-<title>WebMCP — ako pripraviť web na AI agentov | Starbomedia</title>
-<meta name="description" content="WebMCP mení weby na nástroje pre AI agentov. Čo je, ako funguje navigator.modelContext a čo sme sa naučili pri nasadení na vlastnom webe starbomedia.sk.">
-<link rel="canonical" href="https://starbomedia.sk/webmcp-ako-pripravit-web-na-ai-agentov">
--->
+
 
 <script type="application/ld+json">
 {

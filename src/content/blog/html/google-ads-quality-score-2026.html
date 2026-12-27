@@ -5,11 +5,11 @@
     <ol>
       <li><a href="#tldr">TL;DR – Kľúčové body článku</a></li>
       <li><a href="#co-je-quality-score">Čo je Quality Score v Google Ads</a></li>
-      <li><a href="#preco-je-dolezity">Prečo je Quality Score dôležitý aj v roku 2026</a></li>
+      <li><a href="#preco-je-dolezity">Prečo je Quality Score stále dôležitý</a></li>
       <li><a href="#ako-skontrolovat">Ako skontrolovať a sledovať Quality Score</a></li>
       <li><a href="#ako-zlepsit">7 overených spôsobov, ako zlepšiť Quality Score</a></li>
       <li><a href="#najcastejsie-chyby">Najčastejšie chyby, ktoré znižujú Quality Score</a></li>
-      <li><a href="#nove-funkcie-2026">Quality Score a nové funkcie Google Ads v roku 2026</a></li>
+      <li><a href="#nove-funkcie-2026">Quality Score a automatizácia v Google Ads</a></li>
       <li><a href="#faq">Často kladené otázky</a></li>
     </ol>
   </nav>
@@ -26,8 +26,8 @@
       <li><strong>Quality Score</strong> je diagnostický nástroj Google Ads na škále 1–10. Hodnotí kvalitu reklám na úrovni kľúčového slova.</li>
       <li>Skladá sa z <strong>troch komponentov:</strong> expected CTR, ad relevance a landing page experience.</li>
       <li>Google explicitne uvádza, že QS nie je priamy vstup do aukcie – ale Ad Rank počíta s tými istými faktormi.</li>
-      <li><strong>QS pod 5 vás stojí peniaze:</strong> QS 1 znamená až +400 % prirážku na CPC. QS 8–10 naopak prináša zľavu až 50 %.</li>
-      <li>V roku 2026 QS stráca niečo z diagnostickej hodnoty v automation-heavy účtoch, ale <strong>základné princípy zostávajú rovnaké</strong>.</li>
+      <li><strong>Slabá kvalita vás stojí peniaze:</strong> kvalitnejšie reklamy majú podľa Googlu zvyčajne lepšiu pozíciu a nižšiu cenu. Presné zľavy ani prirážky podľa skóre Google nezverejňuje.</li>
+      <li>V automatizovaných účtoch je QS menej podrobný ukazovateľ, ale <strong>základné princípy zostávajú rovnaké</strong>.</li>
       <li>Odporúčaný cieľ: <strong>QS 7/10</strong> pre non-brand kľúčové slová.</li>
       <li>Automatizované sledovanie QS (sheets + alerty) vám ušetrí čas a peniaze.</li>
     </ul>
@@ -68,63 +68,37 @@
 
     <h3>Ako Google počíta Quality Score</h3>
 
-    <p>Presný vzorec Google nezverejňuje, ale na základe mnohých analýz vieme, že:</p>
+    <p>Presný vzorec ani váhy zložiek Google nezverejňuje. V praxi preto postupujte takto:</p>
 
     <ul>
-      <li><strong>eCTR má najväčšiu váhu</strong> – ak je váš CTR výrazne lepší ako konkurenčný priemer, QS bude vyššie.</li>
-      <li><strong>Landing Page Experience naberal na dôležitosti</strong> – najmä s príchodom AI Max, kde Google aktívne využíva obsah landing page ako signál pre matching.</li>
-      <li><strong>Ad Relevance má najmenšiu váhu</strong>, ale stále je dôležitá – predovšetkým ako indikátor správnej štruktúry ad groups.</li>
+      <li><strong>Začnite zložkou, ktorá je pod priemerom.</strong> Tá má najväčší priestor na zlepšenie.</li>
+      <li><strong>Cieľovú stránku neodkladajte.</strong> AI Max z nej navyše berie texty a podľa jej obsahu vyberá hľadania.</li>
+      <li><strong>Nízka relevantnosť reklamy</strong> zvyčajne znamená, že v jednej reklamnej skupine sú príliš rozdielne slová.</li>
     </ul>
 
-    <p>Zaujímavosťou je, že Google počíta QS odlišne pre rôzne regióny. Ak cielite na viaceré krajiny, Quality Score sa môže líšiť pre rovnaké kľúčové slovo v závislosti od lokality.</p>
+    <p>Skóre nezachytí všetko. Google medzi okolnosti, ktoré menia kvalitu v konkrétnej aukcii, radí aj zariadenie, polohu a čas. To isté slovo preto môže v rôznych krajinách fungovať rôzne, hoci v účte vidíte jedno číslo.</p>
   </section>
 
   <section id="preco-je-dolezity">
-    <h2>Prečo je Quality Score dôležitý aj v roku 2026</h2>
+    <h2>Prečo je Quality Score stále dôležitý</h2>
 
-    <p>Rok 2026 priniesol do Google Ads ďalšiu vlnu automatizácie. AI Max kampane sú dostupné globálne, Performance Max podľa niektorých odhadov tvorí až 62 % všetkých Google ad klikov a Smart Bidding využíva Gemini 3 s 11 novými kontextovými signálmi. V takejto ére sa logicky pýtate: má ešte zmysel sledovať Quality Score?</p>
+    <p>AI Max, Performance Max a Smart Bidding dnes robia veľkú časť práce, ktorú predtým robil správca ručne. Má ešte zmysel sledovať Quality Score? Áno, ako upozornenie, že niečo na reklame alebo stránke nesedí.</p>
 
     <h3>Vplyv na cenu za klik (CPC)</h3>
 
-    <p>Tu sú čísla, ktoré hovoria jasne:</p>
-
-    <table>
-      <thead>
-        <tr>
-          <th>Quality Score</th>
-          <th>Vplyv na CPC</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td>10</td><td>−50 % (zľava)</td></tr>
-        <tr><td>8–9</td><td>−30 až −50 %</td></tr>
-        <tr><td>7</td><td>Základ (neutrálne)</td></tr>
-        <tr><td>6</td><td>+0 až +25 %</td></tr>
-        <tr><td>5</td><td>Baseline</td></tr>
-        <tr><td>4</td><td>+25 %</td></tr>
-        <tr><td>3</td><td>+67 %</td></tr>
-        <tr><td>2</td><td>+150 %</td></tr>
-        <tr><td>1</td><td>+400 %</td></tr>
-      </tbody>
-    </table>
-
-    <p>Preložme to do reálnych čísel. Ak je priemerný CPC vo vašom odvetví 2 €:</p>
-
-    <ul>
-      <li>Pri QS 8–10 platíte <strong>1 až 1,40 €</strong> za klik.</li>
-      <li>Pri QS 3 platíte <strong>3,34 €</strong> za klik.</li>
-      <li>Pri QS 1 platíte <strong>10 €</strong> za klik – päťnásobok oproti inzerentom s vysokým QS.</li>
-    </ul>
-
-    <p>V praxi to znamená, že dva inzerenti s rovnakým rozpočtom, ale rôznym Quality Score, získajú dramaticky odlišný počet klikov a konverzií. Podľa dostupných dát reklamy s QS 9–10 dosahujú CTR okolo 27 % a priemernú cenu za konverziu ~10 $. Reklamy s QS 1–2 majú CTR len 2 % a konverzia stojí ~35 $.</p>
-
-    <h3>Vplyv na Ad Rank a pozíciu reklamy</h3>
+    <p>Na internete nájdete tabuľky, podľa ktorých skóre 10 znamená zľavu 50 % a skóre 1 prirážku 400 %. <strong>Google takéto čísla neuvádza.</strong> Hovorí dve veci:</p>
+<ul>
+<li>samotné skóre 1 až 10 <a href="https://support.google.com/google-ads/answer/6167118" title="O skóre kvality – Google Ads" target="_blank" rel="noopener noreferrer">do aukcie nevstupuje</a>, je to diagnostický nástroj,</li>
+<li>kvalitnejšia reklama má <a href="https://support.google.com/google-ads/answer/156066" title="O kvalite reklamy – Google Ads" target="_blank" rel="noopener noreferrer">zvyčajne lepšiu pozíciu a nižšiu cenu</a>.</li>
+</ul>
+<p>Kvalitu reklamy Google vyhodnocuje pri každom hľadaní znova. O koľko menej zaplatíte vy, zistíte len vo vlastnom účte: porovnajte cenu za klik pred úpravou reklamy a po nej pri rovnakých slovách.</p>
+<h3>Vplyv na Ad Rank a pozíciu reklamy</h3>
 
     <p>Ad Rank určuje, či sa vaša reklama zobrazí a na akej pozícii. Vzorec je v zásade:</p>
 
     <p><strong>Ad Rank = Bid × Quality (eCTR, ad relevance, landing page experience) + ďalšie faktory</strong></p>
 
-    <p>To znamená, že inzerent s vyšším Quality Score a nižším bidom môže prekonať konkurenta s vyšším bidom, ale nižšou kvalitou. Presne na tento princíp bol Quality Score navrhnutý – aby aukcia nebola len o tom, kto zaplatí najviac, ale kto ponúkne najrelevantnejšiu reklamu.</p>
+    <p>Inzerent s kvalitnejšou reklamou a nižšou ponukou preto môže predbehnúť konkurenta, ktorý ponúkne viac, no jeho reklama alebo stránka je slabšia.</p>
 
     <p>Ako to potvrdil Mark Irvine zo SearchLab: <em>„Quality Score is still the same equal factor in ad rank and ad rank still matters if you want to show up at the top."</em></p>
 
@@ -134,13 +108,13 @@
 
     <p><strong>Smart Bidding</strong> optimalizuje <strong>bidy</strong> – rozhoduje, koľko ponúknuť za konkrétnu aukciu na základe konverzných signálov.</p>
 
-    <p><strong>Quality Score</strong> ovplyvňuje <strong>cenu</strong> – určuje, koľko za ten bid skutočne zaplatíte.</p>
+    <p><strong>Kvalita reklamy</strong> ovplyvňuje <strong>cenu a pozíciu</strong> spolu s konkurenciou a okolnosťami hľadania. Quality Score je jej orientačný ukazovateľ.</p>
 
-    <p>Tieto dva mechanizmy nie sú v konflikte. Fungujú ako dve strany tej istej mince. Smart Bidding vám pomôže ponúknuť správnu sumu. Quality Score zabezpečí, že za tú sumu dostanete čo najlepšiu pozíciu.</p>
+    <p>Tieto dva mechanizmy nie sú v konflikte. Smart Bidding pomôže ponúknuť správnu sumu, kvalitná reklama a stránka pomôžu získať za ňu lepšiu pozíciu.</p>
 
     <p>Bežný scenár v roku 2026: máte broad match kľúčové slovo s QS 2–3, ale konvertuje dobre a ROAS je zdravý. Znamená to, že QS je zbytočné? Nie – znamená to len, že Smart Bidding kompenzuje nízke QS vyšším bidom. Platíte viac za každý klik, ako by ste museli.</p>
 
-    <p>V Starbo Media si uvedomujeme tento vzťah veľmi dobre. Aj keď Smart Bidding robí veľkú časť práce, optimalizácia Quality Score nám umožňuje získať rovnaký výkon za nižšie náklady. A to je v konečnom dôsledku to, na čom záleží – nie výška bidu, ale <a href="https://starbomedia.sk/preco-roas-nestaci-poas-vam-odhali-skutocny-zisk-z-reklamy" title="POAS vs ROAS – skutočný zisk z reklamy">efektivita vynaložených prostriedkov a skutočný zisk z reklamy</a>.</p>
+    <p>V Starbo Media si uvedomujeme tento vzťah veľmi dobre. Aj keď Smart Bidding robí veľkú časť práce, optimalizácia Quality Score nám umožňuje získať rovnaký výkon za nižšie náklady. A to je v konečnom dôsledku to, na čom záleží – nie výška bidu, ale <a href="/preco-roas-nestaci-poas-vam-odhali-skutocny-zisk-z-reklamy" title="POAS vs ROAS – skutočný zisk z reklamy">efektivita vynaložených prostriedkov a skutočný zisk z reklamy</a>.</p>
   </section>
 
   <section id="ako-skontrolovat">
@@ -152,7 +126,7 @@
 
     <ol>
       <li>Otvorte svoj Google Ads účet.</li>
-      <li>Prejdite na <strong>Audiences, keywords and content → Search keywords</strong>.</li>
+      <li>V ponuke <strong>Kampane</strong> otvorte <strong>Kľúčové slová</strong> (Keywords).</li>
       <li>Kliknite na <strong>Columns → Modify columns</strong>.</li>
       <li>Rozbaľte sekciu <strong>Quality Score</strong>.</li>
       <li>Pridajte stĺpce: Quality Score, Expected CTR, Ad Relevance, Landing Page Experience.</li>
@@ -195,7 +169,7 @@
 
     <h3>2. Zlepšenie CTR (Expected Click-Through Rate)</h3>
 
-    <p>Expected CTR má najväčšiu váhu v QS. Tu je niekoľko overených taktík:</p>
+    <p>Tu je niekoľko overených spôsobov, ako zvýšiť mieru prekliku:</p>
 
     <ul>
       <li><strong>Silné CTA (Call to Action)</strong> – „Objednajte dnes", „Získajte bezplatnú konzultáciu" je lepšie ako „Viac informácií".</li>
@@ -210,7 +184,7 @@
 
     <p><strong>Kľúčové faktory:</strong></p>
     <ul>
-      <li><strong>Rýchlosť načítania pod 3 sekundy</strong> – pomaly sa načítajúca stránka zabíja QS aj konverzie.</li>
+      <li><strong>Rýchle načítanie</strong> – pomalá stránka zhoršuje skúsenosť návštevníka aj konverzie.</li>
       <li><strong>Mobile-first dizajn</strong> – väčšina klikov prichádza z mobilov.</li>
       <li><strong>Relevantný obsah</strong> – ak reklama sľubuje „letné šaty za 29 €", landing page musí zobrazovať letné šaty za 29 €, nie celý katalóg.</li>
       <li><strong>Jasná navigácia a CTA</strong> – používateľ musí okamžite vedieť, čo má robiť.</li>
@@ -238,7 +212,7 @@
       <li>Sitelinks, callouts a structured snippets zvyšujú vizuálnu veľkosť reklamy a tým aj CTR.</li>
     </ul>
 
-    <p><strong>Tip:</strong> V roku 2026 je ideálne mať minimálne 15 headlinov a 4 descriptions v RSA. Využite AI Max Text Guidelines na definovanie pravidiel pre AI-generované varianty.</p>
+    <p><strong>Tip:</strong> Do responzívnej reklamy môžete zadať <a href="https://support.google.com/google-ads/answer/7684791" title="Responzívne reklamy vo vyhľadávaní – Google Ads" target="_blank" rel="noopener noreferrer">najviac 15 nadpisov a 4 popisy</a>. Pridajte čo najviac naozaj rozdielnych, nie pätnásť obmien tej istej vety.</p>
 
     <h3>6. Práca s negatívnymi kľúčovými slovami</h3>
 
@@ -288,20 +262,20 @@
     <p>Broad match bez adekvátneho zoznamu negatívnych kľúčových slov je recept na nízke QS.</p>
 
     <p><strong>5. Pomalá alebo nefunkčná landing page na mobile</strong></p>
-    <p>Google v roku 2026 hodnotí mobilnú skúsenosť ešte prísnejšie. Ak sa vaša stránka nenačíta do 3 sekúnd, platíte zbytočnú prirážku.</p>
+    <p>Veľa klikov prichádza z mobilu. Ak sa stránka načítava dlho alebo sa na nej zle kliká, prídete o objednávky skôr, než sa pokles ukáže v skóre.</p>
 
     <p><strong>6. Zamieňanie Ad Strength s Quality Score</strong></p>
-    <p>Ad Strength a Quality Score sú dve rôzne metriky. Ad Strength hodnotí, či váš RSA nasleduje best practices (počet headlinov, rozmanitosť), ale nemá žiaden vplyv na výkon v aukcii. Quality Score áno.</p>
+    <p>Ad Strength a Quality Score sú dve rôzne veci. Ad Strength hovorí, či máte v responzívnej reklame dosť rozdielnych nadpisov a popisov. Quality Score hovorí, ako si pri danom slove stojí reklama a stránka. Ani jedno číslo priamo do aukcie nevstupuje.</p>
   </section>
 
   <section id="nove-funkcie-2026">
-    <h2>Quality Score a nové funkcie Google Ads v roku 2026</h2>
+    <h2>Quality Score a automatizácia v Google Ads</h2>
 
     <h3>AI Max kampane a Quality Score</h3>
 
-    <p><a href="https://starbomedia.sk/ai-max-pre-vyhladavanie-revolucia-v-google-reklamach-ktora-cita-myslienky-vasich-zakaznikov" title="AI Max pre vyhľadávanie – revolúcia v Google reklamách">AI Max kampane</a>, dostupné od januára 2026, predstavujú keyword-free prístup k Search reklamám. Systém poháňaný Gemini 3 automaticky generuje reklamy, vyberá match types a spravuje negatívne kľúčové slová.</p>
+    <p><a href="/ai-max-pre-vyhladavanie-revolucia-v-google-reklamach-ktora-cita-myslienky-vasich-zakaznikov" title="AI Max pre vyhľadávanie">AI Max</a> je nastavenie vo vyhľadávacej kampani. Rozšíri zobrazovanie nad rámec vašich kľúčových slov a vie upraviť texty aj cieľovú stránku. Vylučujúce slová spravujete naďalej sami.</p>
 
-    <p>Čo to znamená pre Quality Score? V AI Max kampaniach sa Quality Score zobrazuje menej konzistentne, pretože systém pracuje na úrovni signálov, nie jednotlivých kľúčových slov. Ale princípy zostávajú rovnaké:</p>
+    <p>Quality Score uvidíte naďalej pri kľúčových slovách. Pri hľadaniach, ktoré AI Max získal bez nich, sa opierajte o hľadané výrazy a cenu za konverziu. Na kvalite záleží rovnako:</p>
 
     <ul>
       <li><strong>Kvalita landing page</strong> je ešte dôležitejšia – Google ju aktívne používa ako signál pre matching queries.</li>
@@ -309,21 +283,15 @@
       <li><strong>Rýchlosť a UX</strong> stránky majú priamy dopad na výkon.</li>
     </ul>
 
-    <h3>Smart Bidding s Gemini 3</h3>
-
-    <p>Smart Bidding v roku 2026 podľa dostupných informácií využíva 11 nových kontextových signálov, vrátane analýzy sentimentu landing page a parafrázovania queries pre lepšie porozumenie intent. High-volume účty dosahujú tROAS ciele o 6–9 % bližšie oproti roku 2024.</p>
-
-    <p>To neznamená, že Quality Score je irelevantný. Práve naopak – lepšia kvalita reklám a landing pages pomáha Smart Bidding algoritmom pracovať efektívnejšie.</p>
-
     <h3>AI Overviews a reklamy</h3>
 
-    <p>Kampane využívajúce AI Max sú oprávnené zobrazovať sa v AI Overviews – AI generovaných odpovediach na vrchu SERPu. Ak máte <a href="https://starbomedia.sk/ai-overviews-kompletny-sprievodca" title="AI Overviews – kompletný sprievodca">záujem o viac informácií o AI Overviews</a>, napísali sme o nich podrobného sprievodcu.</p>
+    <p>Kampane využívajúce AI Max sú oprávnené zobrazovať sa v AI Overviews – AI generovaných odpovediach na vrchu SERPu. Ak máte <a href="/ai-overviews-kompletny-sprievodca" title="AI Overviews – kompletný sprievodca">záujem o viac informácií o AI Overviews</a>, napísali sme o nich podrobného sprievodcu.</p>
 
     <h3>Dôležitosť ľudského dohľadu</h3>
 
-    <p>Napriek rastúcej automatizácii dáta ukazujú, že účty, ktoré úplne odstránili manuálny dohľad, zaznamenali pokles revenue o 14 %. Podľa niektorých údajov je optimálny prístup kombinácia automatizácie s pravidelným ľudským auditom – presne to, čo robíme v Starbo Media s naším systémom automatizovaných alertov.</p>
+    <p>Automatizácia potrebuje pravidelnú kontrolu. Overujte hľadané výrazy, cieľové stránky a to, či nameraných konverzií nie je viac ako skutočných objednávok. My na to používame automatické upozornenia.</p>
 
-    <p>Je to podobný princíp ako pri <a href="https://starbomedia.sk/preco-je-dolezite-sledovat-google-ads-konverzie-podla-casu" title="Prečo je dôležité sledovať Google Ads konverzie podľa času">sledovaní konverzií podľa času</a> – automatizácia vám ušetrí čas, ale interpretácia dát a strategické rozhodnutia stále vyžadujú ľudský úsudok.</p>
+    <p>Je to podobný princíp ako pri <a href="/preco-je-dolezite-sledovat-google-ads-konverzie-podla-casu" title="Prečo je dôležité sledovať Google Ads konverzie podľa času">sledovaní konverzií podľa času</a> – automatizácia vám ušetrí čas, ale interpretácia dát a strategické rozhodnutia stále vyžadujú ľudský úsudok.</p>
 
     <figure>
       <img src="/blog/google-ads-quality-score-2026/diagram_qs_smart_bidding_ai_max.webp" alt="Diagram znázorňujúci vzťah medzi Quality Score, Smart Bidding a AI Max v Google Ads v roku 2026" loading="lazy" width="1200" height="675">
@@ -336,7 +304,7 @@
 
     <details>
       <summary>Aké je dobré Quality Score?</summary>
-      <p>Pre non-brand kľúčové slová je odporúčané skóre 7/10. Brandové kľúčové slová by mali dosahovať 9–10. Ak máte QS pod 5, vaše CPC je výrazne vyššie a mali by ste začať optimalizovať.</p>
+      <p>Pri slovách bez vašej značky berieme 7/10 ako dobrý cieľ, pri vlastnej značke 9 až 10. Ak má dôležité slovo skóre pod 5, pozrite sa, ktorá z troch zložiek je pod priemerom.</p>
     </details>
 
     <details>
@@ -356,12 +324,12 @@
 
     <details>
       <summary>Oplatí sa optimalizovať QS, keď používam Smart Bidding?</summary>
-      <p>Áno. Smart Bidding optimalizuje bidy, nie kvalitu reklám. Vyššie QS znamená nižšiu cenu za rovnakú pozíciu. Smart Bidding potom môže dosahovať vaše ciele s nižšími nákladmi.</p>
+      <p>Áno. Smart Bidding upravuje ponuky, reklamu ani stránku za vás nezlepší. Kvalitnejšia reklama mu dá lepšie východisko.</p>
     </details>
 
     <details>
       <summary>Ako Quality Score ovplyvňuje cenu za klik?</summary>
-      <p>QS 8–10 môže znížiť CPC až o 50 %. Naopak, QS 1 zvyšuje CPC až o 400 %. Rozdiel medzi QS 3 a QS 8 môže byť v praxi aj niekoľkonásobný.</p>
+      <p>Samotné číslo cenu neurčuje, do aukcie nevstupuje. Kvalitnejšie reklamy a stránky však majú zvyčajne nižšiu cenu za klik. Presné percentá Google neuvádza.</p>
     </details>
 
     <details>
@@ -370,5 +338,5 @@
     </details>
   </section>
 
-  <p><em>Zdroje: <a href="https://support.google.com/google-ads/answer/6167118?hl=en" title="About Quality Score - Google Ads Help" target="_blank" rel="noopener noreferrer">Google Ads Help</a>, <a href="https://www.optmyzr.com/blog/google-ads-quality-score/" title="Quality Score in 2026 - Optmyzr" target="_blank" rel="noopener noreferrer">Optmyzr</a>, <a href="https://www.wordstream.com/blog/ws/2021/07/19/does-quality-score-still-matter" title="Does Quality Score Still Matter - WordStream" target="_blank" rel="noopener noreferrer">WordStream</a>, <a href="https://www.yellowjackmedia.com/google-ads-in-2026-how-ai-max-performance-max-and-smart-bidding-are-changing-ppc-forever/" title="Google Ads in 2026 - Yellow Jack Media" target="_blank" rel="noopener noreferrer">Yellow Jack Media</a></em></p>
+  <p><em>Zdroje: <a href="https://support.google.com/google-ads/answer/6167118?hl=en" title="About Quality Score - Google Ads Help" target="_blank" rel="noopener noreferrer">Google Ads Help</a>, <a href="https://www.optmyzr.com/blog/google-ads-quality-score/" title="Quality Score in 2026 - Optmyzr" target="_blank" rel="noopener noreferrer">Optmyzr</a>, <a href="https://www.wordstream.com/blog/ws/2021/07/19/does-quality-score-still-matter" title="Does Quality Score Still Matter - WordStream" target="_blank" rel="noopener noreferrer">WordStream</a></em></p>
 </article>

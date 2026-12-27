@@ -9,7 +9,8 @@ import { useEffect } from 'react';
  * agentický prehliadač volať priamo — namiesto klikania po DOM-e. API je v štádiu
  * early preview a jeho tvar sa môže meniť, preto:
  *  - všetko je za feature detection (bežné prehliadače: čistý no-op),
- *  - podporujeme obe navrhované registrácie (provideContext aj registerTool),
+ *  - registrujeme cez document.modelContext.registerTool (staršie verzie: navigator.modelContext),
+ *  - zmeny API sledovať na https://developer.chrome.com/docs/ai/webmcp/updates,
  *  - nástroje sú vystavené aj na window.__starboWebMcp pre ladenie a demo.
  *
  * Výkon: komponent nič nerenderuje; dáta slovníka sa naťahujú lazy importom
@@ -142,22 +143,20 @@ declare global {
 }
 
 function registerTools(): boolean {
-    if (typeof navigator === 'undefined') return false;
-    const mc = (navigator as unknown as { modelContext?: Record<string, unknown> }).modelContext;
+    if (typeof document === 'undefined') return false;
+    // Chrome 150 presunul rozhranie z navigator na document, od verzie 152 je navigator.modelContext preč.
+    const holder = [document, navigator] as unknown as { modelContext?: Record<string, unknown> }[];
+    const mc = holder.map((h) => h.modelContext).find((m) => typeof m?.registerTool === 'function');
     if (!mc) return false;
-    try {
-        if (typeof mc.provideContext === 'function') {
-            (mc.provideContext as (ctx: { tools: Tool[] }) => void)({ tools: TOOLS });
-            return true;
+    TOOLS.forEach((t) => {
+        // registerTool vracia od Chrome 151 Promise, staršie verzie nič; chyba jedného nástroja nesmie zhodiť ostatné.
+        try {
+            Promise.resolve((mc.registerTool as (tool: Tool) => unknown)(t)).catch((e) => console.warn('WebMCP: nástroj sa nezaregistroval', t.name, e));
+        } catch (e) {
+            console.warn('WebMCP: nástroj sa nezaregistroval', t.name, e);
         }
-        if (typeof mc.registerTool === 'function') {
-            TOOLS.forEach((t) => (mc.registerTool as (tool: Tool) => void)(t));
-            return true;
-        }
-    } catch (e) {
-        console.warn('WebMCP: registrácia nástrojov zlyhala', e);
-    }
-    return false;
+    });
+    return true;
 }
 
 export default function WebMcpTools() {

@@ -117,7 +117,7 @@ export default function AnalyticsPage() {
                                 <h3 style={{ fontSize: '1.25rem', margin: 0 }}>Vlastné GA4 Reporty</h3>
                             </div>
                             <p className={styles.text} style={{ fontSize: '0.95rem' }}>
-                                Pripravíme vám "Looker Studio" dashboard, kde uvidíte maržu, ROI podľa kanálov a výkonnosť produktov na jednej obrazovke. Žiadne preklikávanie sa zložitým GA4 rozhraním.
+                                Pripravíme vám "Data Studio" dashboard, kde uvidíte maržu, ROI podľa kanálov a výkonnosť produktov na jednej obrazovke. Žiadne preklikávanie sa zložitým GA4 rozhraním.
                             </p>
                         </div>
                     </div>

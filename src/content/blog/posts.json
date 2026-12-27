@@ -373,9 +373,9 @@
   },
   {
     "slug": "google-ads-quality-score-2026",
-    "title": "Google Ads Quality Score 2026: kompletný sprievodca optimalizáciou",
+    "title": "Google Ads Quality Score: čo znamená a ako ho zlepšiť",
     "date": "2026-07-01T09:00:00+00:00",
-    "modified": "2026-06-24T09:00:00+00:00",
+    "modified": "2026-12-27T00:00:00+00:00",
     "excerpt": "Čo je Quality Score, prečo na ňom záleží aj v ére automatizácie a 7 overených spôsobov, ako ho zlepšiť a znížiť cenu za klik v Google Ads v roku 2026.",
     "category": "PPC reklama",
     "featuredImage": "/blog/google-ads-quality-score-2026/infografika_quality_score_komponenty.webp",
@@ -384,13 +384,14 @@
     "author": "peter-strbo",
     "topics": [
       "google-ads"
-    ]
+    ],
+    "updated": "2026-12-27T00:00:00+00:00"
   },
   {
     "slug": "google-ads-ako-zacat-2026",
-    "title": "Google Ads – ako začať v roku 2026: návod pre začiatočníkov",
+    "title": "Google Ads: ako začať, návod pre začiatočníkov",
     "date": "2026-06-24T14:00:00+00:00",
-    "modified": "2026-06-24T09:00:00+00:00",
+    "modified": "2026-12-27T00:00:00+00:00",
     "excerpt": "Praktický návod, ako začať s Google Ads v roku 2026 – od založenia účtu cez výber typu kampane a tracking konverzií až po prvú kampaň a najčastejšie chyby začiatočníkov.",
     "category": "PPC reklama",
     "featuredImage": "/blog/google-ads-ako-zacat-2026/infografika_typy_kampani_google_ads.webp",
@@ -399,13 +400,14 @@
     "author": "peter-strbo",
     "topics": [
       "google-ads"
-    ]
+    ],
+    "updated": "2026-12-27T00:00:00+00:00"
   },
   {
     "slug": "nano-banana-pro-vs-gpt-image-2",
     "title": "Nano Banana Pro vs GPT Image 2: ktorý AI model je lepší na reklamné vizuály?",
     "date": "2026-06-24T13:00:00+00:00",
-    "modified": "2026-06-24T09:00:00+00:00",
+    "modified": "2026-12-27T00:00:00+00:00",
     "excerpt": "Otestovali sme Nano Banana Pro a GPT Image 2 na reálnych klientskych projektoch. Ktorý model je lepší na produktové vizuály, texty v obrázku, rýchlosť a hromadnú tvorbu kreatív?",
     "category": "Digitálny marketing",
     "featuredImage": "/blog/nano-banana-pro-vs-gpt-image-2/nano-banana-pro-vs-gpt-image-2-hero.webp",
@@ -414,7 +416,8 @@
     "author": "peter-strbo",
     "topics": [
       "ai"
-    ]
+    ],
+    "updated": "2026-12-27T00:00:00+00:00"
   },
   {
     "slug": "najvacsie-novinky-v-online-marketingu-maj-jun-2026-google-ads-meta-seo-geo-a-tiktok",
@@ -435,7 +438,7 @@
     "slug": "webmcp-ako-pripravit-web-na-ai-agentov",
     "title": "WebMCP: ako pripraviť web na AI agentov (a čo sme sa naučili, keď sme to skúsili)",
     "date": "2026-06-12T12:30:00+00:00",
-    "modified": "2026-06-12T12:30:00+00:00",
+    "modified": "2026-12-27T00:00:00+00:00",
     "excerpt": "Google ohlásil éru agentic webu a my sme nečakali: WebMCP sme nasadili na vlastný web ako jedni z prvých. Čo je Web Model Context Protocol, ako funguje navigator.modelContext, čo to znamená pre e-shopy — a kompletný postup aj s kódom, meraniami a poctivým zoznamom limitov.",
     "category": "Digitálny marketing",
     "featuredImage": "/blog/infografika_webmcp_porovnanie.webp",
@@ -445,7 +448,8 @@
     "topics": [
       "ai",
       "seo"
-    ]
+    ],
+    "updated": "2026-12-27T00:00:00+00:00"
   },
   {
     "slug": "optimalizacia-google-merchant-center-a-shopping-feedu-2026",
@@ -485,7 +489,7 @@
     "title": "Ecommerce tracking 2026: Bullshit vs realita merania e-shopov",
     "date": "2026-05-11T12:25:54+00:00",
     "modified": "2026-12-27T00:00:00+00:00",
-    "excerpt": "9. máj 2026 · Čas čítania: 22 min Obsah TL;DR – čo si z článku odniesť za 60 sekúnd Prečo vaše čísla nesedia (a prečo to nie je vaša chyba) 7 najčastejších chýb v meraní e-shopu Atribúcia: kto si pripisuje vašu konverziu Cookies, Consent Mode V2 a tichí zabijaci dát Server-side tagging: kedy to dáva…",
+    "excerpt": "Prečo čísla v Google Analytics a v e-shope nesedia, sedem najčastejších chýb v meraní, cookies a súhlas, atribúcia a kedy sa oplatí server-side.",
     "category": "Digitálny marketing",
     "featuredImage": "/blog/ecommerce-tracking-2026-bullshit-vs-realita-merania-e-shopov/ecommerce-tracking-2026-2000x1116.webp",
     "featuredW": 1280,
@@ -502,7 +506,7 @@
     "title": "Najväčšie novinky v online marketingu (marec–apríl 2026): Google Ads, Meta, SEO, GEO a TikTok",
     "date": "2026-05-07T09:09:43+00:00",
     "modified": "2026-12-27T00:00:00+00:00",
-    "excerpt": "24. apríla 2026 · Čas čítania: 18 min Obsah TL;DR – Najdôležitejšie zmeny od marca 2026 Úvod: prečo je marec 2026 inflexný bod Google Ads – čo priniesla jar 2026 Meta Ads – Adaptive Ranking Model a koniec detailného cielenia SEO v roku 2026 – AI-first realita a March Core Update GEO – Generative Engine…",
+    "excerpt": "Prehľad zmien z marca a apríla 2026: Google Ads, Meta, SEO, AI vyhľadávanie a TikTok s tým, čo znamenajú pre slovenské firmy.",
     "category": "Digitálny marketing",
     "featuredImage": "/blog/najvacsie-novinky-v-online-marketingu-marec-april-2026-google-ads-meta-seo-geo-a-tiktok/novinky-v-online-marketing-april-2026-768x429.webp",
     "featuredW": 768,
@@ -532,10 +536,10 @@
   },
   {
     "slug": "google-moja-firma-kompletny-sprievodca-lokalnym-seo-v-roku-2026",
-    "title": "Google Moja Firma – Kompletný sprievodca lokálnym SEO v roku 2026",
+    "title": "Google Moja Firma: kompletný sprievodca lokálnym SEO",
     "date": "2026-03-31T05:38:14+00:00",
-    "modified": "2026-03-31T05:40:00+00:00",
-    "excerpt": "31. marca 2026 · Čas čítania: 15 min Obsah TL;DR – Kľúčové body v skratke Čo je Google Moja Firma (Google Business Profile)? Prečo je Google Business Profile kľúčový pre lokálne SEO? Ako vytvoriť a nastaviť Google firemný profil Optimalizácia profilu pre maximálnu viditeľnosť Google recenzie – najdôležitejší ranking faktor Príspevky na Google Business Profile…",
+    "modified": "2026-12-27T00:00:00+00:00",
+    "excerpt": "Ako nastaviť firemný profil na Googli: overenie, kategórie, recenzie, príspevky a čo sledovať. S videonávodmi krok za krokom.",
     "category": "Digitálny marketing",
     "featuredImage": "/blog/google-moja-firma-kompletny-sprievodca-lokalnym-seo-v-roku-2026/lokalne-seo-2026-kompletny-sprievodca-2000x1116.webp",
     "featuredW": 1280,
@@ -543,23 +547,25 @@
     "author": "peter-strbo",
     "topics": [
       "seo"
-    ]
+    ],
+    "updated": "2026-12-27T00:00:00+00:00"
   },
   {
     "slug": "kam-smeruje-google-ads-v-roku-2026-trendy-novinky-a-co-caka-inzerentov",
-    "title": "Kam smeruje Google Ads v roku 2026 – trendy, novinky a čo čaká inzerentov",
+    "title": "Google Ads na prelome rokov 2026 a 2027: čo sa mení a čo urobiť",
     "date": "2026-03-25T07:23:12+00:00",
-    "modified": "2026-03-25T07:23:14+00:00",
-    "excerpt": "Google Ads 2026: Trendy, novinky a čo čaká inzerentov Posledná aktualizácia: 25. marca 2026 Rok 2026 prináša do Google Ads najväčšiu vlnu zmien za posledné roky. Umelá inteligencia prestáva byť doplnkom – stáva sa jadrom celej platformy. Od automatizovaného biddingu cez AI-generované reklamy až po úplne nový reklamný kanál v podobe AI Mode – inzerenti,…",
+    "modified": "2026-12-27T00:00:00+00:00",
+    "excerpt": "Overený prehľad zmien v Google Ads: AI Max, ciele CPA a ROAS, reklamy v režime AI a termíny vo februári 2027.",
     "category": "PPC reklama",
-    "featuredImage": "/blog/kam-smeruje-google-ads-v-roku-2026-trendy-novinky-a-co-caka-inzerentov/google-ads-2026-trendy-novinky-1-2000x2000.webp",
-    "featuredW": 1280,
-    "featuredH": 1280,
+    "featuredImage": "/blog/kam-smeruje-google-ads-v-roku-2026-trendy-novinky-a-co-caka-inzerentov/hero-google-ads-2026-2027.webp",
+    "featuredW": 1200,
+    "featuredH": 675,
     "author": "peter-strbo",
     "topics": [
       "google-ads",
       "novinky"
-    ]
+    ],
+    "updated": "2026-12-27T00:00:00+00:00"
   },
   {
     "slug": "platobne-brany-a-dopravcovia-pre-e-commerce-v-strednej-a-vychodnej-europe-velke-porovnanie-2026",
@@ -578,26 +584,27 @@
   },
   {
     "slug": "google-ads-vs-seo-co-je-lepsie-pre-slovensky-biznis-v-roku-2026",
-    "title": "Google Ads vs. SEO – čo je lepšie pre slovenský biznis v roku 2026?",
+    "title": "Google Ads alebo SEO: čo je lepšie pre slovenskú firmu",
     "date": "2026-03-19T10:14:33+00:00",
-    "modified": "2026-03-19T10:33:33+00:00",
-    "excerpt": "Google Ads vs. SEO – čo je lepšie pre slovenský biznis [2026] Stojíte pred rozhodnutím, do ktorého kanála investovať – do platenej reklamy v Google alebo do organickej optimalizácie? Nie ste sami. Tisíce slovenských podnikateľov každý mesiac riešia rovnakú dilemu. Odpoveď však nie je taká jednoduchá, ako by sa mohlo zdať, pretože správna otázka neznie…",
+    "modified": "2026-12-27T00:00:00+00:00",
+    "excerpt": "Porovnanie Google Ads a SEO: ceny na Slovensku, čas do prvých výsledkov, kedy ktoré neodporúčame a plán na prvý rok.",
     "category": "Digitálny marketing",
-    "featuredImage": "/blog/google-ads-vs-seo-co-je-lepsie-pre-slovensky-biznis-v-roku-2026/google-ads-vs-seo-1.webp",
-    "featuredW": 1280,
-    "featuredH": 1280,
+    "featuredImage": "/blog/google-ads-vs-seo-co-je-lepsie-pre-slovensky-biznis-v-roku-2026/hero-google-ads-alebo-seo.webp",
+    "featuredW": 1200,
+    "featuredH": 675,
     "author": "peter-strbo",
     "topics": [
       "google-ads",
       "seo"
-    ]
+    ],
+    "updated": "2026-12-27T00:00:00+00:00"
   },
   {
     "slug": "server-side-tagging-vs-server-side-tracking-aky-je-skutocny-rozdiel",
     "title": "Server Side Tagging vs Server Side Tracking: Aký je skutočný rozdiel?",
     "date": "2026-03-19T10:00:04+00:00",
-    "modified": "2026-03-19T10:00:06+00:00",
-    "excerpt": "16. marca 2026 · Čas čítania: 12 min Obsah TL;DR — Kľúčové body v skratke Čo je server side tracking Čo je server side tagging Server side tagging vs tracking: Hlavné rozdiely Prečo si to ľudia pletú: 3 hlavné dôvody Kedy potrebujete server side tagging Kedy potrebujete server side tracking (bez taggingu) Praktický príklad: GA4…",
+    "modified": "2026-12-27T00:00:00+00:00",
+    "excerpt": "Rozdiel medzi server-side trackingom a taggingom, čo meranie zo servera naozaj vyrieši, čo nie a koľko stojí pre slovenský e-shop.",
     "category": "Digitálny marketing",
     "featuredImage": "/blog/server-side-tagging-vs-server-side-tracking-aky-je-skutocny-rozdiel/server-side-tagging-vs-server-side-tracking.webp",
     "featuredW": 1280,
@@ -605,7 +612,8 @@
     "author": "peter-strbo",
     "topics": [
       "meranie"
-    ]
+    ],
+    "updated": "2026-12-27T00:00:00+00:00"
   },
   {
     "slug": "universal-commerce-protocol-ucp-od-google-co-to-znamena-pre-seo-a-e-commerce-v-roku-2026",
@@ -643,19 +651,20 @@
   },
   {
     "slug": "ai-max-pre-vyhladavanie-revolucia-v-google-reklamach-ktora-cita-myslienky-vasich-zakaznikov",
-    "title": "AI Max pre vyhľadávanie: Revolúcia v Google reklamách",
+    "title": "AI Max pre vyhľadávanie: čo zapnete a kedy sa oplatí",
     "date": "2025-07-03T09:51:23+00:00",
-    "modified": "2025-07-03T09:55:09+00:00",
-    "excerpt": "Čo ak by vaše Google reklamy dokázali čítať myšlienky vašich potenciálnych zákazníkov? Presne to sľubuje nový AI Max for Search – revolučný nástroj, ktorý mení pravidlá hry v platenej reklame. Nejde len o ďalšiu aktualizáciu – ide o úplne nový spôsob, ako sa priblížiť k zákazníkom, ktorí vás hľadajú. Prečo je AI Max pre vás…",
+    "modified": "2026-12-27T00:00:00+00:00",
+    "excerpt": "AI Max v Google Ads zrozumiteľne: tri funkcie, výsledky podľa Googlu, prechod dynamických reklám vo februári 2027 a bezpečný postup testovania.",
     "category": "Digitálny marketing",
-    "featuredImage": "/blog/ai-max-pre-vyhladavanie-revolucia-v-google-reklamach-ktora-cita-myslienky-vasich-zakaznikov/google-search-ai-max.webp",
-    "featuredW": 1280,
-    "featuredH": 853,
+    "featuredImage": "/blog/ai-max-pre-vyhladavanie-revolucia-v-google-reklamach-ktora-cita-myslienky-vasich-zakaznikov/hero-ai-max.webp",
+    "featuredW": 1200,
+    "featuredH": 675,
     "author": "david-barczi",
     "topics": [
       "google-ads",
       "ai"
-    ]
+    ],
+    "updated": "2026-12-27T00:00:00+00:00"
   },
   {
     "slug": "ai-overviews-kompletny-sprievodca",
@@ -678,8 +687,8 @@
     "slug": "preco-je-dolezite-sledovat-google-ads-konverzie-podla-casu",
     "title": "Prečo je dôležité sledovať Google Ads konverzie podľa času?",
     "date": "2025-03-04T09:47:53+00:00",
-    "modified": "2025-03-04T09:55:27+00:00",
-    "excerpt": "Pri investovaní do online reklamy potrebujete mať istotu, že váš rozpočet je využitý čo najefektívnejšie. V Google Ads je jedným z najdôležitejších ukazovateľov úspechu konverzia a konverzná hodnota – teda koľko predajov a dopytov vaše reklamy priniesli a aká bola ich hodnota. Vedeli ste, že Google Ads štandardne nezobrazuje konverzie podľa toho, kedy reálne nastali?…",
+    "modified": "2026-12-27T00:00:00+00:00",
+    "excerpt": "Google Ads pripisuje konverzie ku dňu kliknutia, nie nákupu. Kedy to skresľuje výsledky a kde nájdete konverzie podľa času konverzie.",
     "category": "Digitálny marketing",
     "featuredImage": "/blog/preco-je-dolezite-sledovat-google-ads-konverzie-podla-casu/starbo__A_professional_and_modern_digital_illustration_of_onl_57ad46f0-0a49-4d85-97b8-8579e75d8160_2.webp",
     "featuredW": 1280,
@@ -688,7 +697,8 @@
     "topics": [
       "google-ads",
       "meranie"
-    ]
+    ],
+    "updated": "2026-12-27T00:00:00+00:00"
   },
   {
     "slug": "geo-vs-seo",
@@ -709,10 +719,10 @@
   },
   {
     "slug": "preco-roas-nestaci-poas-vam-odhali-skutocny-zisk-z-reklamy",
-    "title": "Zarábajte viac! Ako POAS prekonáva tradičnú ROAS?",
+    "title": "POAS: prečo ROAS nestačí a ako merať zisk z reklamy",
     "date": "2025-01-31T14:22:31+00:00",
-    "modified": "2025-02-14T09:31:24+00:00",
-    "excerpt": "Loading the Elevenlabs Text to Speech AudioNative Player…   TL;DR Viete, že váš ROAS môže ukazovať pozitívne výsledky kampane, ale v skutočnosti môžete byť v strate? Ak chcete zistiť viac, čítajte ďalej. Prečo klasická ROAS nie je dostatočná? ROAS (Return on Ad Spend) je bežná metrika, ale v skutočnosti sa väčšinou počíta ako „Revenue on…",
+    "modified": "2026-12-27T00:00:00+00:00",
+    "excerpt": "ROAS meria tržby, POAS hrubý zisk z reklamy. Ako ho vypočítať, čo potrebujete a prečo delenie kampaní podľa marže klame.",
     "category": "PPC reklama",
     "featuredImage": "/blog/preco-roas-nestaci-poas-vam-odhali-skutocny-zisk-z-reklamy/poas-vs-roas-starbomedia-blog-768x768.webp",
     "featuredW": 768,
@@ -721,22 +731,24 @@
     "topics": [
       "meranie",
       "eshopy"
-    ]
+    ],
+    "updated": "2026-12-27T00:00:00+00:00"
   },
   {
     "slug": "deepseek-cinska-ai-revolucia-alebo-bezpecnostna-hrozba",
-    "title": "DeepSeek: Čínska AI revolúcia alebo bezpečnostná hrozba?",
+    "title": "DeepSeek pre firmy: čo to je a kam idú vaše údaje",
     "date": "2025-01-29T11:02:24+00:00",
-    "modified": "2025-01-29T12:04:42+00:00",
-    "excerpt": "Loading the Elevenlabs Text to Speech AudioNative Player… Svet umelej inteligencie (AI) sa neustále vyvíja a v posledných rokoch sme svedkami neuveriteľného pokroku. Jedným z najnovších prírastkov do tejto oblasti je DeepSeek, AI nástroj vyvinutý malou čínskou spoločnosťou , ktorý si rýchlo získava pozornosť odborníkov aj biznisu. DeepSeek je považovaný za silného konkurenta pre zavedené…",
+    "modified": "2026-12-27T00:00:00+00:00",
+    "excerpt": "Čo je DeepSeek, kde sa ukladajú údaje, čo na to európske úrady a kedy má pre firmu zmysel.",
     "category": "Digitálny marketing",
-    "featuredImage": "/blog/deepseek-cinska-ai-revolucia-alebo-bezpecnostna-hrozba/starbo__A_colossal_blue_whale_representing_DeepSeek_gliding_thr_4703b831-85e6-4c0a-9125-11e411aa924f-768x430.webp",
-    "featuredW": 768,
-    "featuredH": 430,
+    "featuredImage": "/blog/deepseek-cinska-ai-revolucia-alebo-bezpecnostna-hrozba/hero-deepseek.webp",
+    "featuredW": 1200,
+    "featuredH": 675,
     "author": "peter-strbo",
     "topics": [
       "ai"
-    ]
+    ],
+    "updated": "2026-12-27T00:00:00+00:00"
   },
   {
     "slug": "google-core-update-2024-prirucka",
@@ -757,56 +769,59 @@
   },
   {
     "slug": "gpsr",
-    "title": "Nové nariadenie EÚ o všeobecnej bezpečnosti výrobkov (GPSR) vstupuje do platnosti: Majitelia e-shopov, pripravte sa na zmeny!",
+    "title": "GPSR pre e-shopy: čo musí byť pri produkte",
     "date": "2024-12-16T13:01:17+00:00",
-    "modified": "2024-12-17T12:50:48+00:00",
-    "excerpt": "Loading the Elevenlabs Text to Speech AudioNative Player… Dňa 13. decembra 2024 nadobudlo účinnosť nové nariadenie Európskej únie o všeobecnej bezpečnosti výrobkov (GPSR – General Product Safety Regulation). Toto nariadenie nahrádza predchádzajúcu smernicu o bezpečnosti výrobkov a zavádza jednotné pravidlá pre všetky členské štáty EÚ, vrátane Slovenska. Jeho hlavným cieľom je zabezpečiť, aby spotrebiteľom boli…",
+    "modified": "2026-12-27T00:00:00+00:00",
+    "excerpt": "Nariadenie GPSR z pohľadu e-shopu: povinné údaje pri produkte, výnimky, ako dlho uchovávať údaje a ako ich doplniť do katalógu.",
     "category": "Digitálny marketing",
-    "featuredImage": "/blog/gpsr/cc3c8ba2-6ca9-470c-b76b-50334cc9336e.webp",
-    "featuredW": 1280,
-    "featuredH": 731,
+    "featuredImage": "/blog/gpsr/hero-gpsr.webp",
+    "featuredW": 1200,
+    "featuredH": 675,
     "author": "peter-strbo",
     "topics": [
       "eshopy"
-    ]
+    ],
+    "updated": "2026-12-27T00:00:00+00:00"
   },
   {
     "slug": "gemini-vs-gpt-4-suboj-titanov-umelej-inteligencie",
-    "title": "Gemini vs GPT-4: Súboj Titánov Umelej Inteligencie",
+    "title": "Gemini alebo ChatGPT: čo si vybrať pre firmu",
     "date": "2023-12-08T12:36:41+00:00",
-    "modified": "2023-12-11T07:51:23+00:00",
-    "excerpt": "Vstúpte do arény, kde sa stretávajú dvaja giganti umelej inteligencie – Google DeepMind’s Gemini a OpenAI’s GPT-4. V tomto článku sa ponoríme do porovnania ich unikátnych schopností a multimodálnych prístupov. Zistíme, či technologická všestrannosť Gemini prekoná textovú dominanciu GPT-4.   O jazykovom modeli GPT4 komunita diskutuje minimálne od minulého roka. December 2023 môže byť ďalším…",
+    "modified": "2026-12-27T00:00:00+00:00",
+    "excerpt": "Porovnanie Gemini a ChatGPT pre firmy: kde ktorý funguje, čo sa deje s vašimi údajmi a ako si ich otestovať za hodinu.",
     "category": "Digitálny marketing",
-    "featuredImage": "/blog/gemini-vs-gpt-4-suboj-titanov-umelej-inteligencie/starbo__In_a_futuristic_cityscape_the_AI_entities_GPT-4_and_G_4e2800f7-d1dc-4ade-9dd5-f5884326f100_1.webp",
-    "featuredW": 1280,
-    "featuredH": 717,
+    "featuredImage": "/blog/gemini-vs-gpt-4-suboj-titanov-umelej-inteligencie/hero-gemini-alebo-chatgpt.webp",
+    "featuredW": 1200,
+    "featuredH": 675,
     "author": "peter-strbo",
     "topics": [
       "ai"
-    ]
+    ],
+    "updated": "2026-12-27T00:00:00+00:00"
   },
   {
     "slug": "analyza-klucovych-slov-cesta-k-vasmu-uspesnemu-online-podnikaniu",
-    "title": "Analýza kľúčových slov - cesta k vášmu úspešnému online podnikaniu",
+    "title": "Analýza kľúčových slov: čo to je a ako ju urobiť krok za krokom",
     "date": "2021-07-08T11:06:33+00:00",
-    "modified": "2024-12-17T12:21:05+00:00",
-    "excerpt": "Pokrývate všetky relevantné dopyty? Na ktorých pozíciách sa zobrazujete vo vyhľadávaní Google v porovnaní s konkurenciou? To všetko a ešte viac zistíte vďaka našej analýze kľúčových slov.",
+    "modified": "2026-12-27T00:00:00+00:00",
+    "excerpt": "Analýza kľúčových slov ukáže, čo ľudia hľadajú, koľkokrát a prečo. Postup v siedmich krokoch, nástroje zadarmo a ukážky z našej analýzy.",
     "category": "Digitálny marketing",
-    "featuredImage": "/blog/analyza-klucovych-slov-cesta-k-vasmu-uspesnemu-online-podnikaniu/banner_new.webp",
-    "featuredW": 953,
-    "featuredH": 636,
+    "featuredImage": "/blog/analyza-klucovych-slov-cesta-k-vasmu-uspesnemu-online-podnikaniu/hero-analyza-klucovych-slov.webp",
+    "featuredW": 1200,
+    "featuredH": 675,
     "author": "david-barczi",
     "topics": [
       "seo",
       "google-ads"
-    ]
+    ],
+    "updated": "2026-12-27T00:00:00+00:00"
   },
   {
     "slug": "remarketing-nahanacka-v-online-marketingu",
-    "title": "Remarketing: Naháňačka v online marketingu",
+    "title": "Remarketing: ako funguje a ako ho nastaviť",
     "date": "2018-10-06T21:26:37+00:00",
-    "modified": "2018-10-11T09:05:25+00:00",
-    "excerpt": "Remarketing môže byť kľúčovou zložkou vašich online kampaní. Ako ho využiť vo svoj prospech a akým chybám sa vyhnúť? Poradíme vám.",
+    "modified": "2026-12-27T00:00:00+00:00",
+    "excerpt": "Čo je remarketing, koľko návštevníkov potrebujete, ktoré publiká vytvoriť ako prvé a ako zistiť, či naozaj prináša objednávky.",
     "category": "PPC reklama",
     "featuredImage": "/blog/remarketing-nahanacka-v-online-marketingu/štrbo-creative-e1539248617292.webp",
     "featuredW": 800,
@@ -815,6 +830,7 @@
     "topics": [
       "google-ads",
       "meta-ads"
-    ]
+    ],
+    "updated": "2026-12-27T00:00:00+00:00"
   }
 ]

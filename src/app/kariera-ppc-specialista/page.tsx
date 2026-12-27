@@ -7,7 +7,7 @@ import legalStyles from '../ochrana-osobnych-udajov/gdpr.module.css';
 
 export const metadata = {
     title: 'Senior PPC špecialista (Šaľa) | Kariéra | Starbomedia',
-    description: 'Hľadáme ambiciózneho Senior PPC špecialistu do nášho tímu. Google Ads, Meta Ads, GA4, Looker Studio. Projekty na Slovensku aj v zahraničí.',
+    description: 'Hľadáme ambiciózneho Senior PPC špecialistu do nášho tímu. Google Ads, Meta Ads, GA4, Data Studio. Projekty na Slovensku aj v zahraničí.',
 };
 
 export default function PpcSpecialistaPage() {

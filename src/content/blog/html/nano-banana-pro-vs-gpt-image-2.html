@@ -20,14 +20,15 @@
     </ol>
   </nav>
 
-  <p>V apríli 2026 vyšiel <strong>GPT Image 2</strong> od OpenAI a postavil sa proti <strong>Gemini Nano Banana Pro</strong> od Googlu, ktorý dovtedy platil za najsilnejšiu produkčnú voľbu v AI generovaní obrázkov. Pre marketérov, e-shop majiteľov a agentúry to znamená jediné: voľba modelu na produkčné kreatívy už nie je samozrejmá. My v Starbomedia sme oba modely testovali side-by-side na reálnych klientskych projektoch a v tomto článku zdieľame, čo nám fungovalo, kde každý z modelov sklamal a podľa čoho sa rozhodujeme, ktorý použiť na ktorý use case.</p>
+  <p style="background:#f6f1fa;border-radius:12px;padding:1rem 1.25rem"><strong>Porovnanie je z jari 2026.</strong> Odvtedy vyšli novšie modely <a href="/nano-banana-3" title="Nano Banana 3">Nano Banana 3</a> a GPT Image 2.6 a pôvodný GPT Image 2 v API <a href="https://developers.openai.com/api/docs/deprecations" title="Ukončované modely – OpenAI" target="_blank" rel="noopener noreferrer">skončí 10. februára 2027</a>. Ak sa rozhodujete dnes, začnite naším <a href="/test-ai-modelov-na-obrazky" title="Test AI modelov na obrázky">decembrovým testom siedmich modelov</a>.</p>
+<p>V apríli 2026 vyšiel <strong>GPT Image 2</strong> od OpenAI a postavil sa proti <strong>Gemini Nano Banana Pro</strong> od Googlu, ktorý dovtedy platil za najsilnejšiu produkčnú voľbu v AI generovaní obrázkov. Pre marketérov, e-shop majiteľov a agentúry to znamená jediné: voľba modelu na produkčné kreatívy už nie je samozrejmá. My v Starbomedia sme oba modely testovali side-by-side na reálnych klientskych projektoch a v tomto článku zdieľame, čo nám fungovalo, kde každý z modelov sklamal a podľa čoho sa rozhodujeme, ktorý použiť na ktorý use case.</p>
 
   <h2 id="tldr">TL;DR – ktorý model na čo</h2>
 
   <ul>
-    <li><strong>GPT Image 2</strong> je presnejší v textoch a typografii (~99 % character accuracy v LM Arena testoch). Voľba pre obaly s claims, plagáty, infografiky a banner ady s CTA textom.</li>
+    <li><strong>GPT Image 2</strong> bol v našom porovnaní presnejší v textoch a typografii. Voľba pre obaly s claims, plagáty a bannery s textom.</li>
     <li><strong>Nano Banana Pro (Gemini 3 Pro Image)</strong> je silnejší v multi-reference konzistencii (až 14 referenčných obrázkov) a v edite existujúcich fotiek. Voľba pre produktové hero shoty, lifestyle scény a Photoshop workflow cez Adobe Firefly.</li>
-    <li><strong>Generačná rýchlosť:</strong> GPT Image 2 ~3 s vs. Nano Banana Pro 10–15 s. GPT Image 2 vyhráva na rýchlosti.</li>
+    <li><strong>Rýchlosť:</strong> závisí od veľkosti, kvality a zložitosti zadania. Rátajte s desiatkami sekúnd na obrázok, nie s okamžitým výsledkom.</li>
     <li><strong>Cena:</strong> GPT Image 2 cca $0,053 za 1024×1024 medium quality, Nano Banana Pro cca $0,134 za 1K/2K. Closer pri 4K (vs $0,24).</li>
     <li><strong>Z našej praxe:</strong> ani jeden model sa nezaobíde bez iterácií. Použiteľnosť závisí od kvalitne nastaveného „brainu" (prompt systému + brand DNA), nie iba od modelu samotného.</li>
     <li><strong>Závery:</strong> namiesto „ktorý je lepší" sa pýtame „ktorý vie čo". V agentúrnej praxi používame oba podľa use casu.</li>
@@ -45,9 +46,9 @@
 
   <h3>GPT Image 2: nový hráč s reasoning vrstvou</h3>
 
-  <p>OpenAI vydal <a href="https://developers.openai.com/api/docs/models/gpt-image-2" title="GPT Image 2 model docs" target="_blank" rel="noopener noreferrer">GPT Image 2</a> oficiálne <strong>21. apríla 2026</strong> vo webovom rozhraní ChatGPT, API verzia bola sprístupnená developerom začiatkom mája 2026. Model beží na backbonej GPT-5.4 a OpenAI ho označuje ako prvý pokus integrovať „O-series reasoning" priamo do generatívneho image modelu – znamená to, že pred samotným renderom plánuje kompozíciu, kontroluje konzistenciu a self-reviewuje výstup.</p>
+  <p>OpenAI vydal <strong>GPT Image 2</strong> 21. apríla 2026 v ChatGPT aj v API. Pred vykreslením si vie naplánovať kompozíciu, čo pomáha pri textoch a zložitejších zadaniach.</p>
 
-  <p>Natívne podporuje <strong>rozlíšenia až do 2K</strong> (2048 px), 4K je v beta režime. Z našich testov je výrazne najsilnejší v textoch a typografii – LM Arena testeri uvádzajú <strong>~99 % character-level accuracy</strong> naprieč skriptmi (Latin, čínština, japončina, korejčina, hindčina, bengálčina). 12 hodín po launchi viedol LMArena Image leaderboard s Elo skóre 1 512.</p>
+  <p>Natívne podporuje rozlíšenia až do 2K (2048 px), 4K bolo v čase testu v beta režime. V našich testoch bol výrazne najsilnejší v textoch a typografii vrátane slovenskej diakritiky.</p>
 
   <h3>Nano Banana Pro: production-ready od novembra 2025</h3>
 
@@ -92,30 +93,14 @@
 
   <p>Toto je zďaleka najjasnejšia kategória. <strong>GPT Image 2 jednoznačne vyhráva v renderingu textu</strong> – či už ide o krátky CTA na banneri, claim na obale výživového doplnku alebo viacjazyčný plagát.</p>
 
-  <p>Konkrétne čísla z LM Arena benchmarkov (porovnanie z apríla 2026):</p>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Use case textu</th>
-        <th>GPT Image 2</th>
-        <th>Nano Banana Pro</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td>UI tlačidlá, labels</td><td>5/5</td><td>4/5</td></tr>
-      <tr><td>Krátke titulky, slogany</td><td>5/5</td><td>5/5</td></tr>
-      <tr><td>Obal produktu (packaging)</td><td>5/5</td><td>4/5</td></tr>
-      <tr><td>Dlhý paragraf v infografike</td><td>4/5</td><td>5/5</td></tr>
-    </tbody>
-  </table>
+  <p>Percentá presnosti z verejných rebríčkov sme z článku vypustili, lebo sa rýchlo menia a slovenčinu nemerajú. Rozhodujte sa podľa toho, ako model zvládne váš vlastný text s diakritikou.</p>
 
   <p>Čo to znamená v praxi:</p>
 
   <ul>
-    <li><strong>GPT Image 2 zvláda 99 % character-level accuracy</strong> v krátkych a stredných textoch v latinke, ale aj v čínštine, japončine, korejčine, hindčine, bengálčine a arabčine. Pre slovenský trh (diakritika) sme nezistili problémy s háčikmi a dĺžňami v krátkych textoch (do 8–10 slov).</li>
-    <li><strong>Nano Banana Pro je ~94 % accuracy</strong> – stále veľmi dobrý, ale pri obaloch s viacerými textovými prvkami (názov produktu + claim + množstvo + složenie) sme videli viac iterácií, kým sa text vyrenderoval bez zámen.</li>
-    <li><strong>Nano Banana 2 (Flash) je ~92 % a podľa Apiyi testov dokonca lepší v čínštine</strong> než Pro – pre niektoré ázijské skripty teda treba zvážiť Flash variant.</li>
+    <li><strong>GPT Image 2</strong> zvládol krátke a stredné texty takmer bez chýb. Pri slovenskej diakritike sme nezistili väčšie problémy.</li>
+    <li><strong>Nano Banana Pro</strong> písal text veľmi dobre, no pri obaloch s viacerými textami (názov + claim + množstvo + zloženie) potreboval viac pokusov.</li>
+    <li><strong>Nano Banana 2 (Flash)</strong> robil v dlhších textoch viac chýb. Novší <a href="/nano-banana-3" title="Nano Banana 3">Nano Banana 3</a> je v slovenských textoch lepší.</li>
   </ul>
 
   <p>Pre infografiky s dlhými paragrafmi je situácia rozdelená. GPT Image 2 zvláda vysokú hustotu krátkych textových prvkov (lettering density), Nano Banana Pro je naopak stabilnejší pri zarovnávaní dlhších odsekov. V našej praxi pri infografikách o ingredienciách a benefits výživových doplnkov sme videli vyrovnané výsledky, s miernou prevahou GPT Image 2 pre marketingovo orientované infografiky.</p>
@@ -141,7 +126,7 @@
     <li><strong>Voľba teda nezávisí od „ktorý je realistickejší", ale od „čo je hlavný subjekt"</strong>: produkt → Nano Banana Pro, scéna alebo človek s produktom → GPT Image 2</li>
   </ul>
 
-  <p>Treba dodať, že komunita je skutočne rozdelená. Reddit thread r/ChatGPT a r/Bard z apríla 2026 ukazujú zhruba 50/50 rozdelenie hlasov u praktikov, ktorí porovnávali ten istý prompt. PCMag v máji 2026 publikoval titulok „I Like ChatGPT's New AI Image Generator, But Nano Banana Pro Still Wins" – aj editori bránia každý svoj model. Náš odporúčací rámec preto neformulujeme ako „použite X, Y je horší", ale ako tabuľku „ktorý use case → ktorý model".</p>
+  <p>Používatelia sa v tom, ktorý model je lepší, nezhodnú. Záleží na tom, čo tvoria. Preto si oba vyskúšajte na vlastnom produkte.</p>
 
   <h2 id="porovnanie-4-rychlost-cena">Porovnanie 4: Rýchlosť, cena a dostupnosť</h2>
 
@@ -150,14 +135,14 @@
   <h3>Generačná rýchlosť</h3>
 
   <ul>
-    <li><strong>GPT Image 2 (instant mode):</strong> ~3 sekundy per generácia</li>
+    <li><strong>GPT Image 2:</strong> pri zložitých zadaniach môže podľa <a href="https://developers.openai.com/api/docs/guides/image-generation" title="Generovanie obrázkov – OpenAI" target="_blank" rel="noopener noreferrer">OpenAI</a> trvať až 2 minúty</li>
     <li><strong>GPT Image 2 (thinking mode):</strong> 15–60 sekúnd, podľa zložitosti</li>
     <li><strong>GPT Image 2 cez ChatGPT Plus UI:</strong> 30–60 sekúnd (UI bottleneck, nie modelu)</li>
     <li><strong>Nano Banana Pro:</strong> 10–15 sekúnd, rátané ako defaultný režim</li>
     <li><strong>Nano Banana 2 (Flash):</strong> 4–6 sekúnd</li>
   </ul>
 
-  <p>Prakticky to znamená: ak generujete cez API a máte 100 produktov, ktoré chcete vidieť každý v 5 variantoch (500 generácií), GPT Image 2 v instant móde to zvládne za ~25 minút, Nano Banana Pro za ~85–125 minút. Pri Nano Banana 2 dokonca len ~30–50 minút – preto je Flash variant atraktívny pre bulk produkciu z feedu.</p>
+  <p>Pri stovkách obrázkov rozhoduje viac to, koľko úloh pustíte naraz, ako rýchlosť jedného obrázka. Namerané časy novších modelov nájdete v našom <a href="/test-ai-modelov-na-obrazky" title="Test AI modelov na obrázky">decembrovom teste</a>.</p>
 
   <h3>Cena</h3>
 
@@ -175,14 +160,14 @@
     </tbody>
   </table>
 
-  <p>V tokenoch: GPT Image 2 účtuje $8 za milión input tokenov a $30 za milión output tokenov. Nano Banana Pro $2 / $12 za milión. Pri batch / flex režime má Google 50 % zľavu pre non-real-time spracovanie, čo je atraktívne pre overnight produkciu kreatív z feedu.</p>
+  <p>V tokenoch: za vstup účtuje GPT Image 2 8 $ a Nano Banana Pro 2 $ za milión. Za <strong>obrazový výstup</strong> 30 $ a 120 $ za milión (<a href="https://ai.google.dev/gemini-api/docs/pricing" title="Cenník Gemini API – Google" target="_blank" rel="noopener noreferrer">cenník Googlu</a>). Pri dávkovom spracovaní má Google 50 % zľavu.</p>
 
   <p>Pri reálnom mesačnom rozpočte slovenského e-shopu, ktorý generuje povedzme 1 000 unikátnych vizuálov mesačne (200 produktov × 5 variantov) sú náklady na samotné API:</p>
 
   <ul>
     <li>GPT Image 2 medium: ~$53 mesačne</li>
     <li>Nano Banana Pro 2K: ~$134 mesačne</li>
-    <li>Nano Banana 2 (Flash) 2K: ~$101 mesačne</li>
+    <li>Nano Banana 2 (Flash) 2K: ~$101 mesačne (novší Nano Banana 3 približne polovica)</li>
   </ul>
 
   <p>Tieto čísla pokrývajú iba samotnú generáciu – nezahŕňajú prompt engineering, QA proces, prípadný postretuš a integráciu do CMS/Meta Ads/Google Ads. V agentúrnej praxi je čistý API náklad zvyčajne 10–25 % celkovej hodiny strávenej nad jedným kampaňovým balíkom.</p>
@@ -195,12 +180,12 @@
     </thead>
     <tbody>
       <tr><td>Web UI</td><td>ChatGPT (Plus, Pro, Enterprise)</td><td>Gemini app</td></tr>
-      <tr><td>API</td><td>OpenAI API (od mája 2026)</td><td>Gemini API, Vertex AI, AI Studio</td></tr>
+      <tr><td>API</td><td>OpenAI API (od apríla 2026)</td><td>Gemini API, Vertex AI, AI Studio</td></tr>
       <tr><td>Cloud platform</td><td>Azure OpenAI Service (postupne)</td><td>Google Cloud (Vertex AI)</td></tr>
       <tr><td>Adobe Firefly / Photoshop</td><td>Áno (cez OpenAI partner)</td><td>Áno (natívne, vrátane Generative Fill)</td></tr>
       <tr><td>Google Workspace</td><td>–</td><td>Slides, Vids, Gemini app, NotebookLM</td></tr>
       <tr><td>Google Ads</td><td>–</td><td>Áno (Asset Studio)</td></tr>
-      <tr><td>Watermarking</td><td>Nie verejne deklarované</td><td>SynthID + viditeľný Gemini sparkle (pre free/Pro tier)</td></tr>
+      <tr><td>Watermarking</td><td>C2PA a neviditeľný SynthID</td><td>SynthID + viditeľný Gemini sparkle (pre free/Pro tier)</td></tr>
     </tbody>
   </table>
 
@@ -249,7 +234,7 @@
 
   <h3>1. Ploché výstupy bez upraviteľných vrstiev</h3>
 
-  <p>Tak GPT Image 2, ako aj Nano Banana Pro produkujú <strong>flat PNG/JPEG výstupy</strong>. Nedostanete PSD súbor s oddelenými vrstvami pre produkt, pozadie, text. Ak potrebujete v post-processingu meniť pozadie nezávisle od subjektu (typický workflow v dizajn štúdiu), iterujete znova celú generáciu, alebo si pomáhate Photoshopom + maskou.</p>
+  <p>GPT Image 2 aj Nano Banana Pro vytvoria hotový obrázok bez vrstiev. Ak potrebujete meniť pozadie nezávisle od produktu, buď obrázok vygenerujete znova, alebo ho upravíte v grafickom programe. Od decembra 2026 vie <a href="/nano-banana-3" title="Nano Banana 3">Nano Banana 3</a> obrázok rozložiť na vrstvy.</p>
 
   <p>Kým nepríde nástroj, ktorý dokáže rozložiť AI generovaný obraz do upraviteľných vrstiev, <strong>iterácie sú nevyhnutnou súčasťou workflow</strong>. Pri jednom finálnom vizuáli pre brand kampaň počítajte realisticky s 3–8 iteráciami, kým bude akceptovateľný.</p>
 
@@ -307,9 +292,9 @@
       <tr><td>Infografika (dlhšie texty + grafy)</td><td><strong>Nano Banana Pro</strong></td><td>Stabilnejší pri dlhých paragrafoch, integrácia s Google Search pre fakty</td></tr>
       <tr><td>Produktové hero shot (sólo produkt)</td><td><strong>Nano Banana Pro</strong></td><td>Lepší fotorealizmus textúr a materiálov</td></tr>
       <tr><td>Lifestyle scéna s ľuďmi</td><td><strong>GPT Image 2</strong></td><td>Prirodzenejšie výrazy, kompozícia</td></tr>
-      <tr><td>Editing existujúcej fotografie</td><td><strong>Nano Banana Pro</strong> (cez Photoshop / Firefly)</td><td>Generative Fill workflow</td></tr>
+      <tr><td>Editing existujúcej fotografie</td><td><strong>Nano Banana 3</strong> (dnes), v čase porovnania Nano Banana Pro</td><td>Generative Fill workflow</td></tr>
       <tr><td>Multi-reference workflow (3+ obrázkov)</td><td><strong>Nano Banana Pro</strong></td><td>Až 14 referenčných obrázkov</td></tr>
-      <tr><td>Bulk produkcia z feedu</td><td><strong>Nano Banana 2</strong> alebo <strong>GPT Image 2 medium</strong></td><td>Rýchlosť (4–6 s) a cena ($0,05–0,10)</td></tr>
+      <tr><td>Bulk produkcia z feedu</td><td><strong>Nano Banana 3</strong> (dnes), v čase porovnania Nano Banana 2</td><td>Rýchlosť (4–6 s) a cena ($0,05–0,10)</td></tr>
       <tr><td>Multilingual marketing (CJK, hindčina, arabčina)</td><td><strong>GPT Image 2</strong></td><td>99 % accuracy naprieč skriptmi</td></tr>
       <tr><td>Reklama vyžadujúca aktuálne dáta</td><td><strong>Nano Banana Pro</strong></td><td>Google Search ako tool – fact verification</td></tr>
       <tr><td>B2B vizuály bez watermarku</td><td><strong>GPT Image 2</strong></td><td>Pri Nano Banane Pro je viditeľný Gemini sparkle (free/Pro tier)</td></tr>
@@ -366,7 +351,7 @@
 
     <details>
       <summary>Ktorý model je celkovo presnejší pri textoch?</summary>
-      <p>GPT Image 2 dosahuje v LM Arena testoch <strong>~99 % character-level accuracy</strong>, Nano Banana Pro ~94 %. Pre obaly s claims, plagáty, banner ady s CTA copy a krátke nadpisy je GPT Image 2 jednoznačnou voľbou. Pri dlhších paragrafoch v infografike sa rozdiel zmenšuje a Nano Banana Pro je niekedy stabilnejší.</p>
+      <p>V našom jarnom porovnaní bol v textoch presnejší GPT Image 2. Výsledky novších modelov vrátane slovenskej diakritiky sú v <a href="/test-ai-modelov-na-obrazky" title="Test AI modelov na obrázky">decembrovom teste siedmich modelov</a>.</p>
     </details>
 
     <details>
@@ -381,7 +366,7 @@
 
     <details>
       <summary>Môžem AI vizuály použiť v platených kampaniach?</summary>
-      <p>Áno, tak GPT Image 2 ako aj Nano Banana Pro umožňujú komerčné použitie výstupov. Pri Nano Banana Pro Google poskytuje <strong>copyright indemnification</strong> a všetky výstupy obsahujú neviditeľný <strong>SynthID watermark</strong>. Pri free/Pro Gemini tier je viditeľný Gemini sparkle watermark – pre B2B vizuály bez watermarku potrebujete Ultra tier alebo prácu cez API. GPT Image 2 watermark policy zatiaľ nie je verejne deklarovaná, odporúčame skontrolovať aktuálne licenčné podmienky.</p>
+      <p>Áno, oba modely umožňujú komerčné použitie, podmienky si však overte pre svoj typ účtu. Odškodnenie pri nárokoch z autorských práv ponúka Google pri <a href="https://cloud.google.com/terms/generative-ai-indemnified-services" title="Služby s odškodnením – Google Cloud" target="_blank" rel="noopener noreferrer">vybraných firemných službách</a>, nie pri bežnej aplikácii. Obrázky z oboch modelov nesú neviditeľné označenie: Google používa SynthID, OpenAI <a href="https://help.openai.com/en/articles/8912793-c2pa-and-synthid-in-openai-generated-images" title="C2PA a SynthID v obrázkoch OpenAI" target="_blank" rel="noopener noreferrer">C2PA aj SynthID</a>.</p>
     </details>
 
     <details>
@@ -396,7 +381,7 @@
 
     <details>
       <summary>Ktorý model si mám vybrať, ak musím začať len s jedným?</summary>
-      <p>Ak váš primárny use case sú <strong>paid social ady, banner ady a packaging</strong> s textom: <strong>GPT Image 2</strong>. Ak sú to <strong>produktové hero shoty, lifestyle scény a editing existujúcich fotiek</strong>: <strong>Nano Banana Pro</strong>, najmä ak už používate Adobe stack. Ak ste v rozpočtovo náročnom workflow a chcete <strong>maximum cost-efficiency</strong>: pozrite sa na <strong>Nano Banana 2</strong> (Flash variant).</p>
+      <p>Ak dnes začínate s jedným modelom, vyskúšajte <strong>Nano Banana 3</strong>. Prečo, ukazuje náš <a href="/test-ai-modelov-na-obrazky" title="Test AI modelov na obrázky">decembrový test siedmich modelov</a>. Toto porovnanie berte ako pohľad na modely z jari 2026.</p>
     </details>
   </section>
 </article>

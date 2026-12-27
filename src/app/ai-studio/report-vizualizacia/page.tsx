@@ -4,7 +4,7 @@ import styles from '../../ai-studio.module.css';
 
 export const metadata = {
     title: 'Automatizované reporty a dáta | Starbomedia',
-    description: 'Automatizované týždenné reporty výkonu kampaní, WoW delty, upozornenia na anomálie a interpretácia v ľudskej reči priamo do Slacku. Looker Studio dashboardy napojené na Google Ads a e-shop.',
+    description: 'Automatizované týždenné reporty výkonu kampaní, WoW delty, upozornenia na anomálie a interpretácia v ľudskej reči priamo do Slacku. Data Studio dashboardy napojené na Google Ads a e-shop.',
 };
 
 export default function ReportVisualizationPage() {
@@ -19,7 +19,7 @@ export default function ReportVisualizationPage() {
                         <p className={styles.subtitle}>
                             Každý pondelok konzistentný report výkonu kampaní naprieč všetkými trhmi.
                             WoW delty, automatické upozornenia na anomálie a interpretácia v ľudskej reči
-                            doručené priamo do Slacku. Plus živé Looker Studio dashboardy.
+                            doručené priamo do Slacku. Plus živé Data Studio dashboardy.
                         </p>
                         <div style={{ marginTop: '2rem' }}>
                             <Link href="/kontakt" className="btn btn-primary" style={{ background: 'var(--ai-gradient)' }}>
@@ -74,7 +74,7 @@ export default function ReportVisualizationPage() {
                 <div className={styles.grid} style={{ marginTop: 'var(--space-5)' }}>
                     <div className={styles.card}>
                         <BarChart3 className={styles.cardIcon} />
-                        <h3 className={styles.cardTitle}>Looker Studio dashboardy</h3>
+                        <h3 className={styles.cardTitle}>Data Studio dashboardy</h3>
                         <p className={styles.cardDesc}>Živé dashboardy napojené na Google Ads, e-shop a ďalšie kanály. Aktuálny prehľad na jednom mieste, dostupný kedykoľvek.</p>
                     </div>
                     <div className={styles.card}>

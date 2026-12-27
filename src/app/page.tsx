@@ -65,7 +65,7 @@ export default function Home() {
             Technológie, ktoré ovládame
           </div>
           <div className={styles.marqueeContainer}>
-            {['Google Ads', 'Meta Ads', 'GA4', 'Looker Studio', 'Merchant Center', 'Mergado', 'Heureka', 'TikTok Ads'].map((tech) => (
+            {['Google Ads', 'Meta Ads', 'GA4', 'Data Studio', 'Merchant Center', 'Mergado', 'Heureka', 'TikTok Ads'].map((tech) => (
               <span key={tech} style={{ fontWeight: 700, fontSize: '1.2rem', color: '#64748b' }}>{tech}</span>
             ))}
           </div>
@@ -126,7 +126,7 @@ export default function Home() {
             <div className={`${styles.bentoCard} ${styles.span4}`}>
               <div className={styles.cardIcon} style={{ color: '#f59e0b' }}><BarChart2 size={28} /></div>
               <h3 className={styles.cardTitle}>Dáta & Analytika</h3>
-              <p className={styles.cardDesc}>Meranie, ktoré dáva zmysel. GTM, GA4, Looker Studio dashboardy.</p>
+              <p className={styles.cardDesc}>Meranie, ktoré dáva zmysel. GTM, GA4, Data Studio dashboardy.</p>
               <Link href="/analyza-webu" className={styles.cardLink} style={{ color: '#b45309' }}>
                 Zistiť viac <ArrowRight size={16} />
               </Link>

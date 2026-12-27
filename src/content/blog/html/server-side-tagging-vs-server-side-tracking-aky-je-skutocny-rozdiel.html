@@ -30,7 +30,7 @@
       <li><strong>Server side tagging</strong> = nástroj. Znamená správu trackingových tagov (pixelov, skriptov) na serveri namiesto v prehliadači.</li>
       <li><strong>Tagging je najčastejší spôsob</strong>, ako dosiahnuť tracking. Preto si ich ľudia pletú.</li>
       <li><strong>Nie každý server side tracking je tagging</strong> — existujú aj čisto serverové riešenia (API, data warehouse).</li>
-      <li>V roku 2026 je server side prístup už štandard, nie luxus — ad blockery blokujú viac ako 40 % klientských skriptov.</li>
+      <li>Server side prístup spresní meranie, no <strong>nenahrádza súhlas s cookies</strong> a nezachytí všetko.</li>
     </ul>
   </section>
 
@@ -48,20 +48,20 @@
     <p>Tri hlavné príčiny:</p>
 
     <ol>
-      <li><strong>Ad blockery a prehliadačové blokovanie</strong> — V roku 2026 používa ad blockery viac ako 40 percent používateľov. Tieto nástroje blokujú väčšinu trackingových skriptov, čím znehodnocujú vaše dáta.</li>
+      <li><strong>Blokovače a obmedzenia prehliadačov</strong> — Blokovač reklám používa približne 30 percent ľudí na internete (<a href="https://backlinko.com/ad-blockers-users" title="Štatistiky blokovačov reklám – Backlinko, údaje GWI" target="_blank" rel="noopener noreferrer">GWI</a>). Tieto nástroje môžu zablokovať aj meracie skripty.</li>
       <li><strong>Skrátená životnosť cookies</strong> — Safari cez ITP obmedzuje klientské cookies na 7 dní. Ak sa zákazník vráti po týždni, analytika ho nerozpozná ako vracajúceho sa návštevníka.</li>
-      <li><strong>GDPR a Consent Mode v2</strong> — Od marca 2025 musia európski inzerenti implementovať Consent Mode v2. Bez pokročilého režimu strácate 20 až 40 percent dát o konverziách.</li>
+      <li><strong>Súhlas a Consent Mode v2</strong> — Od marca 2024 musia inzerenti, ktorí oslovujú ľudí v EHP, posielať Googlu <a href="https://support.google.com/google-ads/answer/13695607" title="Režim súhlasu v EHP – Google Ads" target="_blank" rel="noopener noreferrer">signály súhlasu</a>. Toto server nevyrieši, súhlas potrebujete tak či tak.</li>
     </ol>
 
-    <p>Server side tracking tieto problémy rieši tým, že presúva zber dát z prehliadača (ktorý je pod kontrolou používateľa) na server (ktorý je pod vašou kontrolou).</p>
+    <p>Server side tracking prvé dva problémy zmierňuje: údaje zbiera a posiela váš server, nie desať skriptov v prehliadači. Tretí nerieši. Bez súhlasu návštevníka sa jeho údaje na reklamu použiť nesmú, ani keď idú cez server.</p>
 
     <h3>Hlavné výhody</h3>
 
     <ul>
-      <li><strong>Presnejšie dáta:</strong> E-commerce firmy typicky reportujú 20 až 25 percent nárast meraných konverzií po prechode na server side tracking — nie viac predajov, ale lepšie meranie.</li>
-      <li><strong>Dlhšia životnosť cookies:</strong> Serverom nastavené cookies majú životnosť 400 a viac dní oproti 7 dňom v Safari.</li>
-      <li><strong>Rýchlejší web:</strong> Menej skriptov v prehliadači môže ušetriť až 200 milisekúnd na načítaní stránky.</li>
-      <li><strong>Odolnosť voči ad blockerom:</strong> Serverové volania prechádzajú cez vašu doménu, takže ich ad blockery neblokujú.</li>
+      <li><strong>Presnejšie dáta:</strong> Po prechode býva nameraných konverzií viac. O koľko, závisí od webu a súhlasov. Nie sú to nové predaje, len lepšie meranie.</li>
+      <li><strong>Dlhšia životnosť cookies:</strong> Cookies správne nastavené zo servera môžu vydržať až 400 dní. Pri zle nastavenej subdoméne ich Safari <a href="https://webkit.org/tracking-prevention/" title="Ochrana pred sledovaním – WebKit" target="_blank" rel="noopener noreferrer">stále skráti na 7 dní</a>.</li>
+      <li><strong>Rýchlejší web:</strong> Ak z prehliadača naozaj odstránite časť skriptov, stránka sa môže načítať rýchlejšie. Koľko to bude, si zmerajte.</li>
+      <li><strong>Menšia citlivosť na blokovanie:</strong> Vlastná doména blokovanie obmedzí, ale nezabráni mu. Bežné <a href="https://easylist.to/easylist/easyprivacy.txt" title="Zoznam EasyPrivacy" target="_blank" rel="noopener noreferrer">zoznamy blokovačov</a> obsahujú aj serverové subdomény.</li>
     </ul>
   </section>
 
@@ -234,20 +234,20 @@
 
     <h3>Pred implementáciou (klientský model)</h3>
 
-    <p>Zákazník príde na web → prehliadač spustí 8 skriptov (GA4, Meta Pixel, Google Ads remarketing, LinkedIn, TikTok, Hotjar, CRM pixel, Consent Mode) → každý skript posiela dáta priamo na svoju platformu → ad blockery zablokujú 3-4 z nich → dáta sú neúplné.</p>
+    <p>Zákazník príde na web → po súhlase prehliadač spustí 7 skriptov (GA4, Meta Pixel, Google Ads remarketing, LinkedIn, TikTok, Hotjar, CRM pixel) → každý posiela údaje priamo na svoju platformu → blokovač časť z nich zastaví → údaje sú neúplné.</p>
 
     <h3>Po implementácii (server side model)</h3>
 
-    <p>Zákazník príde na web → prehliadač spustí <strong>1 skript</strong> (klientský GTM) → GTM posiela dáta na tracking.vasadomena.sk (váš server) → serverový GTM spracuje dáta a prepošle ich na GA4, Meta CAPI, Google Ads, LinkedIn CAPI → ad blockery neblokujú nič, pretože volanie ide na vašu doménu → dáta sú kompletné.</p>
+    <p>Zákazník príde na web → po súhlase prehliadač spustí 1 skript (klientský GTM) → ten pošle údaje na <em>tracking.vasadomena.sk</em> (váš server) → serverový GTM ich spracuje a prepošle do GA4, Meta CAPI, Google Ads a LinkedIn CAPI → blokovanie sa obmedzí a údaje sú presnejšie. Úplné nebudú nikdy, lebo blokovače a chýbajúci súhlas ostávajú.</p>
 
     <h3>Výsledok v číslach</h3>
 
     <p>Typický e-shop po prechode na server side tagging vidí:</p>
 
     <ul>
-      <li><strong>20 až 25 percent viac meraných konverzií</strong> (nie reálny nárast predajov, ale presnejšie meranie)</li>
-      <li><strong>Predĺženie cookies</strong> zo 7 na 400+ dní → lepšia atribúcia dlhších nákupných ciest</li>
-      <li><strong>Úspora 100 až 200 ms</strong> na načítaní stránky → lepšie Core Web Vitals</li>
+      <li>Viac nameraných konverzií pri rovnakom počte predajov. Rozdiel porovnajte s objednávkami v e-shope.</li>
+      <li>Dlhšia životnosť cookies pri správnom nastavení → lepšie vyhodnotenie dlhších nákupných ciest</li>
+      <li>Menej skriptov v prehliadači → priestor na zlepšenie Core Web Vitals</li>
       <li><strong>Kompletné dáta pre Smart Bidding</strong> → potenciálne lepší ROAS</li>
     </ul>
 
@@ -277,42 +277,34 @@
         </tr>
       </thead>
       <tbody>
-        <tr>
-          <td><strong>Stape</strong></td>
-          <td>$20/mes</td>
-          <td>10K req/mes</td>
-          <td>Globálny</td>
-          <td>Najlacnejšie, najrozšírenejšie</td>
-        </tr>
-        <tr>
-          <td><strong>Addingwell</strong></td>
-          <td>~€20/mes</td>
-          <td>10K req/mes</td>
-          <td>EU</td>
-          <td>Firmy s GDPR požiadavkami</td>
-        </tr>
-        <tr>
-          <td><strong>TAGGRS</strong></td>
-          <td>~€15/mes</td>
-          <td>Áno</td>
-          <td>EU (Holandsko)</td>
-          <td>Jednoduchá správa</td>
-        </tr>
-        <tr>
-          <td><strong>OwnTag</strong></td>
-          <td>~€19/mes</td>
-          <td>Nie</td>
-          <td>EU</td>
-          <td>Open-source friendly</td>
-        </tr>
+        <tr><td><strong>Stape</strong></td>
+<td>od 20 $/mes</td>
+<td>do 10 000 požiadaviek</td>
+<td>Globálny</td>
+<td>Najrozšírenejšie riešenie</td></tr>
+        <tr><td><strong>Addingwell</strong></td>
+<td>90 €/mes za 1 mil. požiadaviek</td>
+<td>do 100 000 požiadaviek</td>
+<td>EÚ</td>
+<td>Firmy, ktoré chcú hosting v EÚ</td></tr>
+        <tr><td><strong>TAGGRS</strong></td>
+<td>od 22 €/mes (ročná platba)</td>
+<td>do 10 000 požiadaviek</td>
+<td>EÚ (Holandsko)</td>
+<td>Jednoduchá správa</td></tr>
+        <tr><td><strong>OwnTag</strong></td>
+<td>100 €/mes za 5 mil. požiadaviek</td>
+<td>skúšobná verzia</td>
+<td>EÚ</td>
+<td>Jedna cena bez balíkov</td></tr>
       </tbody>
     </table>
 
     <h3>DIY na Google Cloud Platform</h3>
 
     <ul>
-      <li><strong>Minimálna produkcia:</strong> 3 servery × $40 = ~$120/mes</li>
-      <li><strong>Vyšší traffic:</strong> 5-6 serverov = $240-300/mes</li>
+      <li><strong>Minimálna produkcia (Cloud Run):</strong> 2 inštancie po približne 45 $ = <a href="https://developers.google.com/tag-platform/tag-manager/server-side/cloud-run-setup-guide" title="Server-side tagging na Cloud Run – Google" target="_blank" rel="noopener noreferrer">okolo 90 $ mesačne</a>, plus logy a prenos</li>
+      <li><strong>Vyššia návštevnosť:</strong> každá ďalšia inštancia približne 45 $ mesačne</li>
       <li><strong>Jednorazový setup:</strong> 50 až 120 hodín práce vývojára</li>
     </ul>
 
@@ -320,10 +312,7 @@
 
     <p>Hosting rieši len beh kontajnera. <a href="/analyza-webu" title="Webová analytika a meranie konverzií">Konfigurácia tagov, triggerov a premenných</a> vyžaduje GTM špecialistu. Managed platforma vám dá server — ale nastaviť, čo server robí, musíte vy (alebo vaša agentúra). Počítajte s dodatočnými 10 až 30 hodinami odbornej práce na správne nastavenie.</p>
 
-    <figure>
-      <img src="/blog/server-side-tagging-vs-server-side-tracking-aky-je-skutocny-rozdiel/porovnanie_nakladov_sst.webp" alt="Porovnanie nákladov na server side tagging — managed hosting Stape od 20 dolárov mesačne vs DIY Google Cloud od 120 dolárov mesačne" width="1280" height="1280" loading="lazy" decoding="async">
-      <figcaption>Porovnanie nákladov: managed hosting vs DIY riešenie</figcaption>
-    </figure>
+    
   </section>
 
   <hr>
@@ -342,11 +331,9 @@
         </tr>
       </thead>
       <tbody>
-        <tr>
-          <td>Stape hosting (Pro)</td>
-          <td>—</td>
-          <td>€20-50</td>
-        </tr>
+        <tr><td>Stape hosting (Business)</td>
+<td>—</td>
+<td>približne 70 – 100 €</td></tr>
         <tr>
           <td>GTM konfigurácia (agentúra)</td>
           <td>€1 000-3 000</td>
@@ -357,11 +344,9 @@
           <td>—</td>
           <td>€100-300</td>
         </tr>
-        <tr>
-          <td><strong>Celkom</strong></td>
-          <td><strong>€1 000-3 000</strong></td>
-          <td><strong>€120-350</strong></td>
-        </tr>
+        <tr><td><strong>Celkom</strong></td>
+<td><strong>€1 000-3 000</strong></td>
+<td><strong>€170-400</strong></td></tr>
       </tbody>
     </table>
 
@@ -376,11 +361,9 @@
         </tr>
       </thead>
       <tbody>
-        <tr>
-          <td>GCP hosting</td>
-          <td>—</td>
-          <td>€120-300</td>
-        </tr>
+        <tr><td>GCP hosting (Cloud Run)</td>
+<td>—</td>
+<td>od približne 80 €</td></tr>
         <tr>
           <td>Setup a konfigurácia</td>
           <td>€3 000-8 000</td>
@@ -391,11 +374,9 @@
           <td>—</td>
           <td>€200-500</td>
         </tr>
-        <tr>
-          <td><strong>Celkom</strong></td>
-          <td><strong>€3 000-8 000</strong></td>
-          <td><strong>€320-800</strong></td>
-        </tr>
+        <tr><td><strong>Celkom</strong></td>
+<td><strong>€3 000-8 000</strong></td>
+<td><strong>€280-600</strong></td></tr>
       </tbody>
     </table>
 
@@ -429,12 +410,12 @@
 
     <details>
       <summary>Koľko stojí server side tagging pre slovenský e-shop?</summary>
-      <p>Pre stredne veľký e-shop počítajte s jednorazovým nákladom 1 000 až 3 000 eur za konfiguráciu a mesačnými nákladmi 120 až 350 eur (hosting + údržba). Managed platformy ako Stape začínajú od 20 dolárov mesačne, ale k tomu pridajte náklady na GTM špecialistu.</p>
+      <p>Pre stredne veľký e-shop počítajte s jednorazovým nákladom 1 000 až 3 000 eur za konfiguráciu a 170 až 400 eur mesačne za hosting a údržbu. Hosting pre malý web stojí od približne 20 eur mesačne, k tomu treba prirátať prácu špecialistu.</p>
     </details>
 
     <details>
       <summary>Ako server side tagging ovplyvní rýchlosť webu?</summary>
-      <p>Pozitívne. Presun skriptov z prehliadača na server môže ušetriť 100 až 200 milisekúnd na načítaní stránky. Menej JavaScript kódu v prehliadači znamená rýchlejšie vykreslenie stránky a lepšie Core Web Vitals — čo nepriamo pomáha aj SEO.</p>
+      <p>Zvyčajne pozitívne, ale len vtedy, keď skripty z webu naozaj odstránite. Ak ostanú popri serverovom meraní, web sa nezrýchli. Rozdiel si overte v PageSpeed Insights pred zmenou a po nej.</p>
     </details>
 
     <details>
@@ -445,7 +426,7 @@
 
   <hr>
 
-  <p><em>Posledná aktualizácia: 16. marca 2026</em></p>
+  <p>Ceny a podmienky overené 27. decembra 2026.</p>
 
   <p><strong>Zdroje:</strong></p>
   <ul>
