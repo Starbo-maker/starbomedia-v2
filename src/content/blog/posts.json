@@ -740,19 +740,20 @@
   },
   {
     "slug": "google-core-update-2024-prirucka",
-    "title": "Google Core Update 12/2024: Všetko, čo potrebujete vedieť",
+    "title": "Google core update: čo to je a čo robiť, keď web klesne",
     "date": "2025-01-29T09:31:20+00:00",
-    "modified": "2025-01-29T09:33:10+00:00",
-    "excerpt": "December 2024 priniesol významné zmeny v oblasti SEO vďaka štvrtej a poslednej Core Update Google v roku 2024. Táto aktualizácia, ktorá prebehla od 12. do 18. decembra, bola mimoriadne rýchla a trvala len šesť dní. Napriek svojej rýchlosti spôsobila značnú volatilitu v rámci vyhľadávania, dokonca väčšiu ako predchádzajúca novembrová aktualizácia. Aké zmeny priniesla a ako…",
+    "modified": "2026-12-27T00:00:00+00:00",
+    "excerpt": "Prehľad Google core updatov 2025 a 2026 vrátane decembrového a januárového. Ako zistiť, či zasiahli váš web, čo zlepšiť a čoho sa vyvarovať.",
     "category": "Digitálny marketing",
-    "featuredImage": "/blog/google-core-update-2024-prirucka/starbo__A_massive_futuristic_search_engine_control_panel_with_a_10d3ec48-8a24-4a15-9706-0922a73afb00-768x430.webp",
-    "featuredW": 768,
-    "featuredH": 430,
+    "featuredImage": "/blog/google-core-update-2024-prirucka/hero-google-core-update.webp",
+    "featuredW": 1200,
+    "featuredH": 675,
     "author": "peter-strbo",
     "topics": [
       "seo",
       "novinky"
-    ]
+    ],
+    "updated": "2026-12-27T00:00:00+00:00"
   },
   {
     "slug": "gpsr",
