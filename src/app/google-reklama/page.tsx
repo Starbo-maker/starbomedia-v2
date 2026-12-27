@@ -5,6 +5,7 @@ import {
     Store, MapPin, Building2, CheckCircle
 } from 'lucide-react';
 import styles from '../service.module.css';
+import ServiceTrust from '../../components/ServiceTrust';
 
 export const metadata = {
     title: 'Google reklama — správa Google Ads kampaní na mieru | Starbomedia',
@@ -322,6 +323,8 @@ export default function GoogleAdsPage() {
                         </details>
                     </div>
                 </section>
+
+                <ServiceTrust priceFor="/google-reklama" clientService="Google Ads" />
 
                 <div className={styles.ctaBox} style={{ marginTop: '3rem' }}>
                     <h2 className={styles.ctaTitle}>Nechajte svoje kampane zarábať</h2>

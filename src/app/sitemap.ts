@@ -15,6 +15,7 @@ const STATIC_PATHS = [
     'sprava-socialnych-sieti',
     'youtube-reklama',
     'seo',
+    'viditelnost-v-ai',
     'cenove-porovnavace',
     'analyza-webu',
     'cennik',
@@ -47,7 +48,7 @@ function priorityFor(p: string): number {
     if (p === '') return 1;
     if (['google-reklama', 'facebook-reklama', 'sprava-socialnych-sieti', 'seo', 'reklama-na-internete', 'ai-studio', 'blog'].includes(p)) return 0.9;
     if (p.startsWith('ai-studio/')) return 0.8;
-    if (['kontakt', 'referencie-2', 'preco-starbomedia', 'cenove-porovnavace', 'youtube-reklama', 'analyza-webu', 'slovnik-pojmov', 'cennik', 'google-ads-audit'].includes(p)) return 0.7;
+    if (['kontakt', 'referencie-2', 'preco-starbomedia', 'cenove-porovnavace', 'youtube-reklama', 'analyza-webu', 'viditelnost-v-ai', 'slovnik-pojmov', 'cennik', 'google-ads-audit'].includes(p)) return 0.7;
     return 0.5;
 }
 

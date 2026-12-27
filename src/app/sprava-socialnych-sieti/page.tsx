@@ -6,6 +6,7 @@ import {
     ShoppingBag, Briefcase
 } from 'lucide-react';
 import styles from '../service.module.css';
+import ServiceTrust from '../../components/ServiceTrust';
 
 // Akcent služby: fuchsiová — vizuálne v rodine s Meta ružovou, ale odlíšená.
 const ACCENT = '#a21caf';
@@ -66,7 +67,7 @@ export default function SocialMediaPage() {
                                 Chcem nezáväznú ponuku
                             </Link>
                             <Link href="/kontakt" className="btn btn-secondary">
-                                Dohodnúť konzultáciu zdarma
+                                Dohodnúť konzultáciu
                             </Link>
                         </div>
                     </div>
@@ -342,6 +343,8 @@ export default function SocialMediaPage() {
                         </details>
                     </div>
                 </section>
+
+                <ServiceTrust priceFor="/sprava-socialnych-sieti" />
 
                 {/* CTA */}
                 <div className={styles.ctaBox} style={{ background: ACCENT_SOFT, borderColor: ACCENT_BORDER, marginTop: '3rem' }}>

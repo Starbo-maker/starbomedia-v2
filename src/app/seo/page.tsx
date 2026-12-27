@@ -5,6 +5,7 @@ import {
     Target, Layers
 } from 'lucide-react';
 import styles from '../service.module.css';
+import ServiceTrust from '../../components/ServiceTrust';
 
 export const metadata = {
     title: 'SEO optimalizácia pre vyhľadávače — technické SEO, obsah a linkbuilding | Starbomedia',
@@ -360,6 +361,8 @@ export default function SeoPage() {
                         </details>
                     </div>
                 </section>
+
+                <ServiceTrust priceFor="/seo" clientService="SEO" />
 
                 <div className={styles.ctaBox} style={{ background: '#ecfdf5', borderColor: '#6ee7b7', marginTop: '3rem' }}>
                     <h2 className={styles.ctaTitle}>Kde sa váš web nachádza dnes?</h2>

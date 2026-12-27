@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { ShoppingBag, Star, RefreshCcw, Globe, Tag, Percent } from 'lucide-react';
 import styles from '../service.module.css';
+import ServiceTrust from '../../components/ServiceTrust';
 
 export const metadata = {
     title: 'Cenové porovnávače (Heureka, Glami) | Starbomedia',
@@ -112,6 +113,8 @@ export default function ComparisonsPage() {
                         Mergado Certified Partner
                     </div>
                 </section>
+
+                <ServiceTrust priceFor="/cenove-porovnavace" clientService="Heureka" />
 
                 <div className={styles.ctaBox} style={{ marginTop: 'var(--space-5)' }}>
                     <h2 className={styles.ctaTitle}>Využite potenciál porovnávačov naplno</h2>

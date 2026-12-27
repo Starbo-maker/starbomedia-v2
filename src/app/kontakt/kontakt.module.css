@@ -1,0 +1,4 @@
+/* .grid má na mobile jeden stĺpec: formulár ide pred kontaktné údaje. */
+@media (max-width: 767px) {
+    .info { order: 2; }
+}

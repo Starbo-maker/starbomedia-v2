@@ -1,5 +1,6 @@
 import { Mail, Phone, MapPin } from 'lucide-react';
 import styles from '../service.module.css';
+import layout from './kontakt.module.css';
 import ContactForm from '../../components/ContactForm';
 
 export const metadata = {
@@ -23,8 +24,8 @@ export default function ContactPage() {
 
             <div className={`container ${styles.content}`}>
                 <section className={styles.grid} style={{ alignItems: 'start' }}>
-                    {/* Contact Info */}
-                    <div>
+                    {/* Contact Info — na mobile až pod formulárom */}
+                    <div className={layout.info}>
                         <div className={styles.card}>
                             <h2 className={styles.cardTitle} style={{ marginBottom: '2rem' }}>Kontaktné údaje</h2>
                             <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>

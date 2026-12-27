@@ -32,6 +32,7 @@ const Footer = () => {
                         <li><Link href="/facebook-reklama">Facebook reklama</Link></li>
                         <li><Link href="/sprava-socialnych-sieti">Správa sociálnych sietí</Link></li>
                         <li><Link href="/seo">SEO optimalizácia</Link></li>
+                        <li><Link href="/viditelnost-v-ai">Viditeľnosť v AI</Link></li>
                         <li><Link href="/youtube-reklama">YouTube reklama</Link></li>
                         <li><Link href="/cenove-porovnavace">Cenové porovnávače</Link></li>
                         <li><Link href="/analyza-webu">Webová analytika</Link></li>
@@ -44,7 +45,7 @@ const Footer = () => {
                         <li><Link href="/tim-starbomedia">O nás</Link></li>
                         <li><Link href="/preco-starbomedia">Prečo Starbomedia</Link></li>
                         <li><Link href="/kariera">Kariéra</Link></li>
-                        <li><Link href="/referencie-2">Prípadové štúdie</Link></li>
+                        <li><Link href="/referencie-2">Referencie</Link></li>
                         <li><Link href="/slovnik-pojmov">Slovník pojmov</Link></li>
                         <li><Link href="/kontakt">Kontakt</Link></li>
                     </ul>

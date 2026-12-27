@@ -3,6 +3,7 @@ import styles from '../service.module.css';
 import GoogleReviews, { ReviewBadge } from '../../components/GoogleReviews';
 import CountryFlags from '../../components/CountryFlags';
 import { REVIEWS, REVIEW_AGGREGATE } from '../../data/reviews';
+import { CLIENTS } from '../../data/clients';
 
 export const metadata = {
     title: 'Referencie a recenzie klientov – PPC a SEO agentúra | Starbomedia',
@@ -17,17 +18,6 @@ const SERVICE_COLORS: Record<string, string> = {
     'Zboží': '#c2410c',
     'Sklik': '#b91c1c',
 };
-
-const CLIENTS: { name: string; note?: string; services: string[]; countries: string[] }[] = [
-    { name: 'Bubulákovo', services: ['Google Ads'], countries: ['SK', 'CZ', 'HU', 'DE', 'HR', 'SI', 'PL', 'AT', 'RO', 'IT', 'FR', 'BE'] },
-    { name: 'Murat', services: ['Google Ads', 'Meta Ads', 'SEO', 'Heureka'], countries: ['SK'] },
-    { name: 'Bežeckepotreby.sk', services: ['Google Ads', 'Meta Ads', 'SEO', 'Heureka'], countries: ['SK', 'CZ', 'HU'] },
-    { name: 'Športrysy', services: ['SEO', 'Google Ads'], countries: ['SK'] },
-    { name: 'Ecoprodukt', note: 'v zahraničí Edimo', services: ['Google Ads', 'Meta Ads', 'Heureka', 'Zboží'], countries: ['SK', 'CZ', 'HU', 'RO', 'AT'] },
-    { name: 'Ecovacs', services: ['Google Ads', 'Meta Ads', 'SEO'], countries: ['SK', 'CZ'] },
-    { name: 'Stadlerform', services: ['Google Ads', 'Meta Ads', 'SEO'], countries: ['SK', 'CZ'] },
-    { name: 'Fabulo', services: ['Google Ads', 'Meta Ads', 'Heureka', 'Sklik'], countries: ['SK', 'CZ', 'RO', 'HU'] },
-];
 
 function ServiceBadge({ service }: { service: string }) {
     const color = SERVICE_COLORS[service] || '#8b5cf6';

@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
 import Script from 'next/script';
 import { Send, CheckCircle, AlertCircle } from 'lucide-react';
 import { CONTACT_SERVICES } from '../data/contactServices';
@@ -150,6 +151,10 @@ export default function ContactForm() {
             <button type="submit" className="btn btn-primary" disabled={status === 'sending'} style={{ marginTop: '1rem', opacity: status === 'sending' ? 0.7 : 1 }}>
                 {status === 'sending' ? 'Odosielam…' : 'Odoslať správu'} <Send size={18} style={{ marginLeft: '0.5rem' }} />
             </button>
+            <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', margin: 0 }}>
+                Ako pracujeme s vašimi údajmi, nájdete na stránke{' '}
+                <Link href="/ochrana-osobnych-udajov" style={{ textDecoration: 'underline' }}>Ochrana osobných údajov</Link>.
+            </p>
         </form>
     );
 }

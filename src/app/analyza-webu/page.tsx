@@ -1,10 +1,11 @@
 import Link from 'next/link';
 import { PieChart, TrendingUp, Search, MousePointer, Activity, Lock, BarChart, CheckSquare, Server, Eye, FileText, Smartphone, Zap } from 'lucide-react';
 import styles from '../service.module.css';
+import ServiceTrust from '../../components/ServiceTrust';
 
 export const metadata = {
-    title: 'Webová analytika a UX | Starbomedia',
-    description: 'Pokročilá implementácia GA4, Server-side GTM a UX audit. Získajte dáta, ktoré konkurencia nemá.',
+    title: 'Webová analytika a meranie konverzií — GA4, GTM | Starbomedia',
+    description: 'Nastavenie merania konverzií v GA4 a Google Tag Manageri, server-side meranie, súhlas s cookies a UX audit. Meranie, podľa ktorého sa dá rozhodovať.',
 };
 
 export default function AnalyticsPage() {
@@ -17,7 +18,7 @@ export default function AnalyticsPage() {
                         <span style={{ color: '#c2410c', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: '1rem', display: 'block' }}>
                             Dáta a analytika
                         </span>
-                        <h1 className={styles.title}>Dáta, nie pocity</h1>
+                        <h1 className={styles.title}>Webová analytika: dáta, nie pocity</h1>
                         <p className={styles.subtitle}>
                             Väčšina firiem má Google Analytics, ale len málokto mu rozumie.
                             Premeňte čísla na zrozumiteľné informácie. Implementujeme pokročilé meranie, ktoré odhalí skryté príležitosti pre rast tržieb.
@@ -52,13 +53,13 @@ export default function AnalyticsPage() {
                 <section className={styles.section} style={{ padding: '2rem 0' }}>
                     <div className={styles.grid} style={{ alignItems: 'center', gap: '4rem' }}>
                         <div>
-                            <h2 style={{ marginBottom: '1.5rem', fontSize: 'var(--fs-h2)' }}>Meráte správne? Pravdepodobne nie.</h2>
+                            <h2 style={{ marginBottom: '1.5rem', fontSize: 'var(--fs-h2)' }}>Viete, z čoho vám chodia objednávky?</h2>
                             <p className={styles.text} style={{ marginBottom: '1.5rem' }}>
-                                S príchodom <strong>Google Analytics 4 (GA4)</strong> sa pravidlá hry zmenili. Staré "Universal Analytics" návyky už nefungujú.
-                                Ak nemáte nastavený <strong>Server-side GTM</strong> a <strong>Consent Mode v2</strong>, môžete prichádzať aj o 20-40 % dát o vašich konverziách kvôli blokovačom reklám a cookie lištám.
+                                Google Analytics nikdy neukáže každú objednávku. Časť ľudí odmietne cookies, časť má blokovanie reklám a niekto zavrie stránku skôr,
+                                než sa nákup zapíše. Rozdiel oproti e-shopu je normálny. Problém je, keď neviete, aký je veľký a prečo.
                             </p>
                             <p className={styles.text} style={{ fontWeight: 600, color: '#c2410c' }}>
-                                Bez presných dát riadite firmu "naslepo". My vám vrátime presný a úplný prehľad o vašich dátach.
+                                Zmeriame, koľko objednávok sa stráca, opravíme, čo sa opraviť dá, a povieme vám, s akým rozdielom rátať.
                             </p>
                         </div>
                         <div style={{ background: '#fff7ed', padding: '2rem', borderRadius: '16px', border: '1px solid #ffedd5' }}>
@@ -96,7 +97,7 @@ export default function AnalyticsPage() {
                                 <h3 style={{ fontSize: '1.25rem', margin: 0 }}>Server-side Tagging</h3>
                             </div>
                             <p className={styles.text} style={{ fontSize: '0.95rem' }}>
-                                Obíďte AdBlockery a predĺžte životnosť cookies. Dáta posielame priamo z vášho servera do Google/Facebooku, nie cez prehliadač užívateľa. Výsledkom je výrazne presnejšie meranie konverzií.
+                                Údaje o nákupe idú do Googlu a Mety cez váš merací server, nielen cez prehliadač zákazníka. Meranie je odolnejšie a máte kontrolu nad tým, čo sa kam posiela. Súhlas zákazníka platí aj tu.
                             </p>
                         </div>
                         {/* Card 2 */}
@@ -106,7 +107,7 @@ export default function AnalyticsPage() {
                                 <h3 style={{ fontSize: '1.25rem', margin: 0 }}>Consent Mode v2 + Lišta</h3>
                             </div>
                             <p className={styles.text} style={{ fontSize: '0.95rem' }}>
-                                Nastavíme cookie lištu tak, aby bola v súlade so zákonom a zároveň maximalizovala mieru udelených súhlasov. S Consent Mode v2 dopočítame modelované konverzie od ľudí, ktorí cookies odmietli.
+                                Prepojíme cookie lištu s meraním tak, aby značky rešpektovali voľbu návštevníka. Pri dostatku dát vie Google časť konverzií od ľudí, ktorí cookies odmietli, odhadnúť. Právne znenie lišty nechajte skontrolovať právnikovi.
                             </p>
                         </div>
                         {/* Card 3 */}
@@ -174,6 +175,77 @@ export default function AnalyticsPage() {
                     </div>
                 </section>
 
+                <section className={styles.section}>
+                    <h2 style={{ textAlign: 'center', marginBottom: '2.5rem' }}>Čo pre vás urobíme</h2>
+                    <div className={styles.cardGrid}>
+                        <div className={styles.card}>
+                            <h3 style={{ color: '#c2410c', fontSize: '1.2rem', marginBottom: '0.5rem' }}>Kontrola dnešného stavu</h3>
+                            <p className={styles.text}>Prejdeme, čo sa meria, čo chýba a čo sa počíta dvakrát. Čísla porovnáme s objednávkami vo vašom e-shope.</p>
+                        </div>
+                        <div className={styles.card}>
+                            <h3 style={{ color: '#c2410c', fontSize: '1.2rem', marginBottom: '0.5rem' }}>Zoznam toho, čo merať</h3>
+                            <p className={styles.text}>Dohodneme sa, ktoré akcie sú pre firmu dôležité: nákup, dopyt, telefonát, registrácia.</p>
+                        </div>
+                        <div className={styles.card}>
+                            <h3 style={{ color: '#c2410c', fontSize: '1.2rem', marginBottom: '0.5rem' }}>Nastavenie</h3>
+                            <p className={styles.text}>Upravíme Google Analytics, Tag Manager, cookie lištu aj prepojenie s Google Ads a Metou.</p>
+                        </div>
+                        <div className={styles.card}>
+                            <h3 style={{ color: '#c2410c', fontSize: '1.2rem', marginBottom: '0.5rem' }}>Test</h3>
+                            <p className={styles.text}>Prejdeme nákup alebo formulár od začiatku po koniec a overíme, že sa zapíše raz a so správnou hodnotou.</p>
+                        </div>
+                        <div className={styles.card}>
+                            <h3 style={{ color: '#c2410c', fontSize: '1.2rem', marginBottom: '0.5rem' }}>Prehľad pre vás</h3>
+                            <p className={styles.text}>Pripravíme report, v ktorom nájdete tržby, náklady a výkon kanálov na jednom mieste.</p>
+                        </div>
+                        <div className={styles.card}>
+                            <h3 style={{ color: '#c2410c', fontSize: '1.2rem', marginBottom: '0.5rem' }}>Priebežná kontrola</h3>
+                            <p className={styles.text}>Po úprave webu sa meranie ľahko pokazí. Pri dlhodobej spolupráci ho sledujeme, aby ste na chybu neprišli až z reportu.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section className={styles.section} style={{ maxWidth: '800px', margin: '0 auto' }}>
+                    <h2 style={{ marginBottom: '2rem' }}>Časté otázky o meraní</h2>
+
+                    <details className={styles.faqItem}>
+                        <summary className={styles.faqQuestion}>Koľko stojí nastavenie merania?</summary>
+                        <div className={styles.faqAnswer}>
+                            Nastavenie merania konverzií začína na 400 € jednorazovo. Je to orientačná cena, konečná závisí od platformy, počtu webov a toho, čo už máte nastavené. Prehľad je v <Link href="/cennik">cenníku</Link>.
+                        </div>
+                    </details>
+
+                    <details className={styles.faqItem}>
+                        <summary className={styles.faqQuestion}>Prečo sa čísla v Google Analytics a v e-shope líšia?</summary>
+                        <div className={styles.faqAnswer}>
+                            Analytics nezapíše objednávky ľudí, ktorí odmietli cookies, blokujú meranie alebo sa nedostali na stránku s poďakovaním. E-shop zas počíta aj zrušené objednávky. Preto obe čísla pravidelne porovnávame a rozhodujeme sa podľa tržieb v e-shope.
+                        </div>
+                    </details>
+
+                    <details className={styles.faqItem}>
+                        <summary className={styles.faqQuestion}>Potrebujem server-side meranie?</summary>
+                        <div className={styles.faqAnswer}>
+                            Nie vždy. Zmysel má najmä pri e-shopoch, ktoré míňajú na reklamu dosť na to, aby sa im oplatilo spresniť údaje, podľa ktorých sa kampane učia. Pri malom webe zvyčajne stačí dobre nastavené základné meranie. Rozdiel vysvetľujeme v článku o <Link href="/server-side-tagging-vs-server-side-tracking-aky-je-skutocny-rozdiel">server-side meraní</Link>.
+                        </div>
+                    </details>
+
+                    <details className={styles.faqItem}>
+                        <summary className={styles.faqQuestion}>Čo je to kľúčová udalosť?</summary>
+                        <div className={styles.faqAnswer}>
+                            Akcia, na ktorej vám záleží: objednávka, odoslaný formulár, telefonát alebo registrácia. Podľa kľúčových udalostí sa učia kampane a hodnotí výkon, preto ich má byť málo a musia byť správne nastavené.
+                        </div>
+                    </details>
+
+                    <details className={styles.faqItem}>
+                        <summary className={styles.faqQuestion}>Komu patria účty a dáta?</summary>
+                        <div className={styles.faqAnswer}>
+                            Vám. Analytics, Tag Manager aj reklamné účty majú byť založené na vašu firmu a prístup k nim vám ostáva aj po skončení spolupráce.
+                        </div>
+                    </details>
+                </section>
+
+                <ServiceTrust priceFor="/analyza-webu" />
+
                 {/* Sticky CTA Bar / Footer Section */}
                 <div className={styles.ctaBox} style={{ background: '#fff7ed', borderColor: '#fdba74', marginTop: '3rem' }}>
                     <h2 className={styles.ctaTitle}>Prestaňte hádať. Začnite merať.</h2>
@@ -185,7 +257,7 @@ export default function AnalyticsPage() {
                     </Link>
                 </div>
             </div>
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "[{\"@context\": \"https://schema.org\", \"@type\": \"Service\", \"name\": \"Webov\u00e1 analytika a meranie\", \"serviceType\": \"Web analytics implementation\", \"description\": \"Pokro\u010dil\u00e1 implement\u00e1cia GA4, Server-side GTM a UX audit. Z\u00edskajte d\u00e1ta, ktor\u00e9 konkurencia nem\u00e1.\", \"provider\": {\"@id\": \"https://starbomedia.sk/#organization\"}, \"areaServed\": \"SK\", \"url\": \"https://starbomedia.sk/analyza-webu\"}, {\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Domov\", \"item\": \"https://starbomedia.sk\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Slu\u017eby\", \"item\": \"https://starbomedia.sk/reklama-na-internete\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Webov\u00e1 analytika\"}]}]" }} />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "[{\"@context\": \"https://schema.org\", \"@type\": \"Service\", \"name\": \"Webová analytika a meranie\", \"serviceType\": \"Web analytics implementation\", \"description\": \"Nastavenie merania konverzií v GA4 a Google Tag Manageri, server-side meranie, súhlas s cookies a UX audit. Meranie, podľa ktorého sa dá rozhodovať.\", \"provider\": {\"@id\": \"https://starbomedia.sk/#organization\"}, \"areaServed\": \"SK\", \"url\": \"https://starbomedia.sk/analyza-webu\"}, {\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Domov\", \"item\": \"https://starbomedia.sk\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Služby\", \"item\": \"https://starbomedia.sk/reklama-na-internete\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Webová analytika\"}]}, {\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Koľko stojí nastavenie merania?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Nastavenie merania konverzií začína na 400 € jednorazovo. Je to orientačná cena, konečná závisí od platformy, počtu webov a toho, čo už máte nastavené. Prehľad je v cenníku.\"}}, {\"@type\": \"Question\", \"name\": \"Prečo sa čísla v Google Analytics a v e-shope líšia?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Analytics nezapíše objednávky ľudí, ktorí odmietli cookies, blokujú meranie alebo sa nedostali na stránku s poďakovaním. E-shop zas počíta aj zrušené objednávky. Preto obe čísla pravidelne porovnávame a rozhodujeme sa podľa tržieb v e-shope.\"}}, {\"@type\": \"Question\", \"name\": \"Potrebujem server-side meranie?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Nie vždy. Zmysel má najmä pri e-shopoch, ktoré míňajú na reklamu dosť na to, aby sa im oplatilo spresniť údaje, podľa ktorých sa kampane učia. Pri malom webe zvyčajne stačí dobre nastavené základné meranie. Rozdiel vysvetľujeme v článku o server-side meraní.\"}}, {\"@type\": \"Question\", \"name\": \"Čo je to kľúčová udalosť?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Akcia, na ktorej vám záleží: objednávka, odoslaný formulár, telefonát alebo registrácia. Podľa kľúčových udalostí sa učia kampane a hodnotí výkon, preto ich má byť málo a musia byť správne nastavené.\"}}, {\"@type\": \"Question\", \"name\": \"Komu patria účty a dáta?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Vám. Analytics, Tag Manager aj reklamné účty majú byť založené na vašu firmu a prístup k nim vám ostáva aj po skončení spolupráce.\"}}]}]" }} />
         </>
     );
 }

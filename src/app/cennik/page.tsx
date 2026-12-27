@@ -4,21 +4,13 @@ import {
     Gauge, CheckCircle, HelpCircle,
 } from 'lucide-react';
 import styles from '../service.module.css';
+import table from './cennik.module.css';
+import { PRICES as cennik } from '../../data/pricing';
 
 export const metadata = {
     title: 'Cenník — koľko stojí správa reklamy a SEO | Starbomedia',
-    description: 'Transparentný cenník: správa Google Ads od 350 €, Meta Ads od 350 €, SEO od 400 € mesačne. Google Ads audit od 250 € (pri spolupráci zdarma). Konkrétne pásma, žiadne „cena na vyžiadanie".',
+    description: 'Transparentný cenník: správa Google Ads od 350 €, Meta Ads od 350 €, SEO od 400 € mesačne. Google Ads audit od 250 € (pri spolupráci ho odpočítame). Orientačné ceny, presnú dohodneme podľa rozsahu.',
 };
-
-const cennik = [
-    { sluzba: 'Google Ads — správa kampaní', cena: 'od 350 € / mes.', detail: 'Search, PMax, Shopping, remarketing. Finálna výška závisí od časovej náročnosti, množstva meetingov a komunikácie a veľkosti projektu.', href: '/google-reklama' },
-    { sluzba: 'Meta Ads (Facebook + Instagram)', cena: 'od 350 € / mes.', detail: 'Kampane, kreatívny testing, Advantage+, CAPI meranie.', href: '/facebook-reklama' },
-    { sluzba: 'Google Ads + Meta Ads spolu', cena: 'od 600 € / mes.', detail: 'Najčastejšia kombinácia pre e-shopy — jeden tím, spoločná atribúcia a rozpočtová stratégia.', href: '/reklama-na-internete' },
-    { sluzba: 'SEO', cena: 'od 400 € / mes.', detail: 'Technické SEO, obsah, interné prelinkovanie, GEO (viditeľnosť v AI odpovediach).', href: '/seo' },
-    { sluzba: 'Heureka a cenové porovnávače', cena: 'od 150 € / mes.', detail: 'Doplnok k správe kampaní — feedy, bidding, dostupnosť produktov.', href: '/cenove-porovnavace' },
-    { sluzba: 'Nastavenie merania konverzií', cena: 'od 400 € jednorazovo', detail: 'GA4, server-side tagging, Enhanced Conversions — základ, bez ktorého sa neoptimalizuje.', href: '/analyza-webu' },
-    { sluzba: 'Google Ads audit (74 bodov)', cena: 'od 250 €', detail: 'Podľa veľkosti účtu. Nájde hlavné nedostatky s dopadom na peniaze — pri následnej spolupráci ho odpočítame z prvej faktúry.', href: '/google-ads-audit' },
-];
 
 const faq = [
     { q: 'Prečo uvádzate ceny „od"?', a: 'Lebo náročnosť správy sa líši: účet s jedným trhom a stovkami produktov je iná práca než účet s ôsmimi trhmi a desaťtisícmi produktov. Pásmo „od" je reálna spodná hranica, presnú cenu dostanete po vstupnom audite — spolu s rozsahom práce, ktorý za ňu dostanete.' },
@@ -39,7 +31,6 @@ const jsonLd = [
             '@type': 'Offer',
             name: c.sluzba,
             description: c.detail,
-            price: c.cena.includes('zdarma') ? '0' : undefined,
             priceCurrency: 'EUR',
             priceSpecification: { '@type': 'PriceSpecification', price: c.cena, priceCurrency: 'EUR' },
             offeredBy: { '@id': 'https://starbomedia.sk/#organization' },
@@ -102,11 +93,12 @@ export default function CennikPage() {
                 <section className={styles.section} style={{ padding: '2rem 0' }}>
                     <h2 style={{ fontSize: 'var(--fs-h2-md)', marginBottom: '0.75rem' }}>Cenník služieb</h2>
                     <p className={styles.text} style={{ marginBottom: '2rem', maxWidth: '46rem' }}>
-                        Ceny sú spodné hranice pásiem — presnú ponuku dostanete po vstupnom audite spolu s rozsahom práce.
+                        Ceny sú orientačné. Sú to spodné hranice, od ktorých začíname, nie záväzná ponuka. Konečná suma sa odvíja od rozsahu práce
+                        a môže vyjsť inak, vždy ju však dohodneme vopred.
                         Mediálny rozpočet (kredit pre Google/Meta) je samostatná platba priamo platformám.
                     </p>
-                    <div style={{ overflowX: 'auto' }}>
-                        <table style={{ width: '100%', borderCollapse: 'collapse', background: 'white', borderRadius: '12px', overflow: 'hidden', boxShadow: '0 1px 3px rgba(0,0,0,0.08)' }}>
+                    <div className={table.wrap}>
+                        <table className={table.table} style={{ width: '100%', borderCollapse: 'collapse', background: 'white', borderRadius: '12px', overflow: 'hidden', boxShadow: '0 1px 3px rgba(0,0,0,0.08)' }}>
                             <thead>
                                 <tr style={{ background: '#5B2C7F', color: 'white', textAlign: 'left' }}>
                                     <th style={{ padding: '0.9rem 1.1rem' }}>Služba</th>
@@ -120,7 +112,7 @@ export default function CennikPage() {
                                         <td style={{ padding: '0.9rem 1.1rem', fontWeight: 600 }}>
                                             <Link href={c.href} style={{ color: '#0f172a' }}>{c.sluzba}</Link>
                                         </td>
-                                        <td style={{ padding: '0.9rem 1.1rem', whiteSpace: 'nowrap', fontWeight: 700, color: c.cena === 'zdarma' ? '#047857' : '#c2410c' }}>{c.cena}</td>
+                                        <td className={table.price} style={{ padding: '0.9rem 1.1rem', fontWeight: 700, color: '#c2410c' }}>{c.cena}</td>
                                         <td style={{ padding: '0.9rem 1.1rem', color: '#475569' }}>{c.detail}</td>
                                     </tr>
                                 ))}

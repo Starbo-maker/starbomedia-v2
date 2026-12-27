@@ -6,7 +6,7 @@ import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import {
     Menu, X, ChevronDown, Globe, Search, Share2, Clapperboard,
-    Youtube, TrendingUp, ShoppingBag, BarChart3,
+    Youtube, TrendingUp, ShoppingBag, BarChart3, Bot,
 } from 'lucide-react';
 import styles from './Header.module.css';
 
@@ -18,6 +18,7 @@ const services = [
     { name: 'Sociálne siete a obsah', desc: 'Správa profilov, Reels a videá', href: '/sprava-socialnych-sieti', icon: Clapperboard },
     { name: 'YouTube reklama', desc: 'Video kampane', href: '/youtube-reklama', icon: Youtube },
     { name: 'SEO optimalizácia', desc: 'Organická viditeľnosť', href: '/seo', icon: TrendingUp },
+    { name: 'Viditeľnosť v AI', desc: 'ChatGPT, Gemini, AI v Googli', href: '/viditelnost-v-ai', icon: Bot },
     { name: 'Cenové porovnávače', desc: 'Heureka a produktové feedy', href: '/cenove-porovnavace', icon: ShoppingBag },
     { name: 'Webová analytika', desc: 'GA4, GTM, server-side meranie', href: '/analyza-webu', icon: BarChart3 },
     { name: 'Google Ads audit', desc: '74-bodová kontrola účtu', href: '/google-ads-audit', icon: Search },

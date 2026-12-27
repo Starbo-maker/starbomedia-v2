@@ -32,11 +32,11 @@ const nalezy = [
 ];
 
 const faq = [
-    { q: 'Koľko audit stojí a ako dlho trvá?', a: 'Cena začína na 250 € a závisí od veľkosti účtu (spend, počet kampaní a trhov) — dohodneme ju vopred, žiadne prekvapenia. Ak sa po audite rozhodnete pre spoluprácu s nami, sumu auditu odpočítame z prvej faktúry — audit tak máte efektívne zdarma. Výstup dostanete do 3 – 5 pracovných dní.' },
+    { q: 'Koľko audit stojí a ako dlho trvá?', a: 'Cena začína na 250 € a závisí od veľkosti účtu (spend, počet kampaní a trhov) — dohodneme ju vopred, žiadne prekvapenia. Ak sa po audite rozhodnete pre spoluprácu s nami, sumu auditu odpočítame z prvej faktúry. Výstup dostanete do 3 – 5 pracovných dní.' },
     { q: 'Aký prístup k účtu potrebujete?', a: 'Stačí prístup na čítanie (read-only) do Google Ads, ideálne aj do GA4. Nič v účte nemeníme — audit je čisto analytický.' },
     { q: 'Čo presne dostanem na konci?', a: 'Zoznam konkrétnych nálezov zoradených podľa dopadu na peniaze: čo uniká, prečo a ako to opraviť. V ľudskej reči, nie 40 strán exportov. Súčasťou je aj odhad potenciálu účtu.' },
     { q: 'Môj účet spravuje iná agentúra. Je to problém?', a: 'Nie — nezávislá kontrola je bežná prax, presne ako druhý názor u lekára. Audit robíme diskrétne a výstup patrí vám. Ak agentúra pracuje dobre, povieme vám to tiež.' },
-    { q: 'Prečo audit nerobíte zadarmo?', a: 'Lebo poctivý audit je niekoľko dní práce senior špecialistu — a „audity zdarma“ na trhu bývajú v skutočnosti predajný formulár. Náš audit má za úlohu nájsť hlavné nedostatky s reálnym dopadom na peniaze, nie vyrábať zoznam kozmetických pripomienok. Férová poistka: pri následnej spolupráci ho máte zdarma, lebo sa odpočíta z prvej faktúry.' },
+    { q: 'Prečo audit nerobíte zadarmo?', a: 'Lebo poctivý audit je niekoľko dní práce senior špecialistu — a „audity zdarma“ na trhu bývajú v skutočnosti predajný formulár. Náš audit má za úlohu nájsť hlavné nedostatky s reálnym dopadom na peniaze, nie vyrábať zoznam kozmetických pripomienok. Férová poistka: pri následnej spolupráci sa odpočíta z prvej faktúry.' },
     { q: 'Čo ak audit nič nenájde?', a: 'Stáva sa to — a povieme vám to na rovinu. Dobre spravovaný účet je dobrá správa; nebudeme vymýšľať problémy, aby sme predali službu.' },
 ];
 
@@ -46,7 +46,7 @@ const jsonLd = [
         '@type': 'Service',
         name: 'Google Ads audit',
         serviceType: 'Google Ads account audit',
-        description: 'Nezávislý audit Google Ads účtu: 74 kontrolných bodov v 9 oblastiach — meranie konverzií, premrhaný spend, štruktúra, kľúčové slová, Quality Score, PMax, bidding a nastavenia. Od 250 € podľa veľkosti účtu, pri následnej spolupráci zdarma.',
+        description: 'Nezávislý audit Google Ads účtu: 74 kontrolných bodov v 9 oblastiach — meranie konverzií, premrhaný spend, štruktúra, kľúčové slová, Quality Score, PMax, bidding a nastavenia. Od 250 € podľa veľkosti účtu, pri následnej spolupráci ho odpočítame z prvej faktúry.',
         provider: { '@id': 'https://starbomedia.sk/#organization' },
         areaServed: 'SK',
         url: 'https://starbomedia.sk/google-ads-audit',
@@ -81,7 +81,7 @@ export default function AuditPage() {
                     <div className={styles.headerContent}>
                         <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', background: '#ecfdf5', padding: '0.3rem 0.8rem', borderRadius: '50px', marginBottom: '1.5rem', border: '1px solid #d1fae5' }}>
                             <ShieldCheck size={16} color="#10b981" />
-                            <span style={{ color: '#047857', fontWeight: 600, fontSize: '0.85rem' }}>PRI NÁSLEDNEJ SPOLUPRÁCI ZDARMA</span>
+                            <span style={{ color: '#047857', fontWeight: 600, fontSize: '0.85rem' }}>PRI SPOLUPRÁCI HO ODPOČÍTAME</span>
                         </div>
                         <h1 className={styles.title}>Google Ads audit: 74-bodová kontrola, ktorá nájde, kadiaľ utekajú peniaze.</h1>
                         <p className={styles.subtitle}>

@@ -1,0 +1,26 @@
+.wrap {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+    gap: 1.5rem;
+    margin-top: 3rem;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.9rem;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    padding: 2rem;
+}
+
+.heading { font-size: 1.25rem; margin: 0; }
+.price { font-size: 1.9rem; font-weight: 800; color: #5b2c7f; line-height: 1.15; margin: 0; }
+.text { color: #475569; line-height: 1.6; margin: 0; }
+.link { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 600; color: #7c3aed; margin-top: auto; padding-top: 0.4rem; }
+.link:hover { text-decoration: underline; }
+
+.clients { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; padding: 0; margin: 0; }
+.clients li { background: #f5f3ff; color: #5b2c7f; font-weight: 600; font-size: 0.95rem; padding: 0.35rem 0.8rem; border-radius: 10px; }

@@ -1,10 +1,10 @@
 # Starbomedia
 
-> Starbomedia je slovenská online marketingová agentúra zameraná na výkonnostný marketing pre e-shopy a firmy. Pôsobí od roku 2012, spravuje reklamné rozpočty vyše 10 mil. € ročne naprieč 13 trhmi strednej a východnej Európy (SK, CZ, HU, PL, RO, DE, AT, HR, SI, IT, FR, BE, BG). Služby: Google Ads, Meta Ads, správa sociálnych sietí a tvorba obsahu, SEO, YouTube reklama, cenové porovnávače, webová analytika a AI Studio.
+> Starbomedia je slovenská online marketingová agentúra zameraná na výkonnostný marketing pre e-shopy a firmy. Pôsobí od roku 2012, spravuje reklamné rozpočty vyše 10 mil. € ročne naprieč 13 trhmi strednej a východnej Európy (SK, CZ, HU, PL, RO, DE, AT, HR, SI, IT, FR, BE, BG). Služby: Google Ads, Meta Ads, správa sociálnych sietí a tvorba obsahu, SEO, viditeľnosť v AI, YouTube reklama, cenové porovnávače, webová analytika a AI Studio.
 
 Web je v slovenčine. Meranie výsledkov staviame na reálnych tržbách klienta, nie na číslach z reklamných platforiem.
 
-Kontakt: marketing@starbomedia.sk, +421 940 782 070, Dlhá nad Váhom 446, Slovensko.
+Kontakt: marketing@starbomedia.sk, +421 940 782 070, kancelária Dlhá nad Váhom 268, 927 05, Slovensko. Sídlo spoločnosti: Dlhá nad Váhom 446.
 Nezáväzný audit kampaní a konzultácia: https://starbomedia.sk/kontakt
 
 ## Služby
@@ -15,8 +15,19 @@ Nezáväzný audit kampaní a konzultácia: https://starbomedia.sk/kontakt
 - [Správa sociálnych sietí a tvorba obsahu](https://starbomedia.sk/sprava-socialnych-sieti): Obsah na kľúč — stratégia, natáčanie u klienta, Reels a TikTok videá, publikovanie, vyhodnotenie.
 - [YouTube reklama](https://starbomedia.sk/youtube-reklama): Videokampane — in-stream, bumper, Shorts.
 - [SEO optimalizácia](https://starbomedia.sk/seo): Technické SEO, obsah a autorita; pripravené aj na AI vyhľadávanie (AEO/GEO).
+- [Viditeľnosť v AI (GEO)](https://starbomedia.sk/viditelnost-v-ai): Meranie, či firmu citujú ChatGPT, Gemini, Perplexity a AI v Googli, a návrh úprav webu.
 - [Cenové porovnávače](https://starbomedia.sk/cenove-porovnavace): Heureka a produktové feedy pre e-shopy.
 - [Webová analytika](https://starbomedia.sk/analyza-webu): GA4, Google Tag Manager, server-side meranie, Consent Mode v2.
+
+## Ceny
+
+Ceny sú orientačné spodné hranice, konečná suma závisí od rozsahu práce.
+
+- [Cenník](https://starbomedia.sk/cennik): Správa Google Ads od 350 € mesačne, Meta Ads od 350 €, obe spolu od 600 €, SEO od 400 €, porovnávače od 150 €, nastavenie merania od 400 € jednorazovo.
+- [Google Ads audit](https://starbomedia.sk/google-ads-audit): 74 kontrolných bodov, od 250 € podľa veľkosti účtu; pri spolupráci sa odpočíta z prvej faktúry.
+- [Koľko stojí Google Ads na Slovensku](https://starbomedia.sk/kolko-stoji-google-ads-reklama-na-slovensku-2026): Ceny za klik a rozpočty z reálnych dát.
+- [Koľko stojí reklama na Facebooku a Instagrame](https://starbomedia.sk/kolko-stoji-reklama-na-facebooku-instagrame-2026): Ceny z reálnych účtov.
+- [Koľko stojí SEO na Slovensku](https://starbomedia.sk/kolko-stoji-seo-na-slovensku-2026): Trhové rozpätia cien správy, auditu a linkbuildingu.
 
 ## AI Studio
 
@@ -45,13 +56,15 @@ Nezáväzný audit kampaní a konzultácia: https://starbomedia.sk/kontakt
 - [E-commerce tracking 2026: bullshit vs. realita merania](https://starbomedia.sk/ecommerce-tracking-2026-bullshit-vs-realita-merania-e-shopov): Atribúcia, cookies, server-side tagging.
 - [AI Overviews — kompletný sprievodca](https://starbomedia.sk/ai-overviews-kompletny-sprievodca): Ako AI prehľady menia vyhľadávanie.
 - [Google Ads vs SEO — čo je lepšie pre slovenský biznis](https://starbomedia.sk/google-ads-vs-seo-co-je-lepsie-pre-slovensky-biznis-v-roku-2026): Porovnanie kanálov.
+- [Režim AI v Google](https://starbomedia.sk/rezim-ai-google): Čo je AI Mode, ako ho zapnúť a čo znamená pre firmy.
+- [Návštevnosť z AI](https://starbomedia.sk/navstevnost-z-ai): Dáta z 50 webov — kliky z AI v Googli a návštevy z ChatGPT.
 - [GEO vs SEO](https://starbomedia.sk/geo-vs-seo): Optimalizácia pre generatívne vyhľadávače.
 - [Google Moja Firma — sprievodca lokálnym SEO](https://starbomedia.sk/google-moja-firma-kompletny-sprievodca-lokalnym-seo-v-roku-2026): Lokálne SEO pre prevádzky.
 
 ## O firme
 
 - [Tím Starbomedia](https://starbomedia.sk/tim-starbomedia): Kto sme a ako pracujeme.
-- [Prípadové štúdie a referencie](https://starbomedia.sk/referencie-2): Výsledky pre klientov.
+- [Referencie](https://starbomedia.sk/referencie-2): Výber klientov, služby a krajiny, recenzie z Googlu.
 - [Kariéra](https://starbomedia.sk/kariera): Otvorené pozície.
 - [Kontakt](https://starbomedia.sk/kontakt): Nezáväzná konzultácia a audit.
 
