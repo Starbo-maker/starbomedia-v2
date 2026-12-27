@@ -90,7 +90,7 @@ export default function Home() {
                 <h3 className={styles.cardTitle}>Google Ads & Performance</h3>
                 <p className={styles.cardDesc}>
                   Maximalizujte návratnosť s kampaňami, ktoré cielia na ľudí pripravených nakupovať.
-                  Search, Shopping a PMax nastavené podľa marže a PNO, nie podľa počtu preklikov.
+                  Search, Shopping a PMax riadené podľa tržieb a PNO, nie podľa počtu preklikov.
                 </p>
               </div>
               <div style={{ marginTop: '2rem', display: 'flex', gap: '2rem' }}>

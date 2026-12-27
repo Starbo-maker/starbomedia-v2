@@ -1,15 +1,21 @@
 import Link from 'next/link';
 import {
-    Search, TrendingUp, FileText, Link2, Globe, Gauge,
-    MapPin, BarChart2, ShieldCheck, Bot, Sparkles, CheckCircle,
-    Target, Layers
+    Search, TrendingUp, Link2, Globe,
+    MapPin, BarChart2, ShieldCheck, Sparkles, CheckCircle,
+    Layers
 } from 'lucide-react';
 import styles from '../service.module.css';
 import ServiceTrust from '../../components/ServiceTrust';
+import ServiceGuide from '../../components/ServiceGuide';
+import ServiceEdge from '../../components/ServiceEdge';
+import { SEO_EDGE } from '../../data/guides/edges';
+import ServiceDeliverables from '../../components/ServiceDeliverables';
+import { SEO_DELIVERABLES, SEO_GEO } from '../../data/guides/seoDeliverables';
+import { SEO_GUIDE } from '../../data/guides/seo';
 
 export const metadata = {
     title: 'SEO optimalizácia pre vyhľadávače — technické SEO, obsah a linkbuilding | Starbomedia',
-    description: 'SEO, ktoré sa meria v tržbách, nie v pozíciách. Technický audit, obsahová stratégia, linkbuilding a lokálne SEO pripravené aj na AI Overviews. Skúsenosti naprieč 13 trhmi CEE od roku 2012.',
+    description: 'SEO, ktoré sa meria v tržbách. Technický a obsahový audit, content plán s hľadanosťou, články, linkbuilding a GEO, aby vás citovala aj AI.',
 };
 
 export default function SeoPage() {
@@ -25,8 +31,7 @@ export default function SeoPage() {
                         </div>
                         <h1 className={styles.title}>SEO, ktoré sa meria v tržbách.</h1>
                         <p className={styles.subtitle}>
-                            Organická návštevnosť je najlacnejší zdroj konverzií — ak viete, čo robíte. V roku 2026 už SEO nie je len o kľúčových
-                            slovách a odkazoch. Je to o tom, aby váš web dával odpovede, ktorým Google aj AI dôverujú.
+                            Organická návštevnosť je najlacnejší zdroj konverzií — ak viete, čo robíte. Nestačia na ňu kľúčové slová a odkazy. Váš web musí dávať odpovede, ktorým Google aj AI dôverujú.
                         </p>
                         <div style={{ marginTop: '2rem' }}>
                             <Link href="/kontakt" className="btn btn-primary" style={{ background: '#047857', boxShadow: '0 4px 14px 0 rgba(16, 185, 129, 0.4)' }}>
@@ -58,14 +63,12 @@ export default function SeoPage() {
                 <section className={styles.section} style={{ padding: '2rem 0' }}>
                     <div className={styles.grid} style={{ gap: '3rem', alignItems: 'center' }}>
                         <div>
-                            <h2 style={{ fontSize: 'var(--fs-h2)', marginBottom: '1.5rem' }}>Čo sa v SEO zmenilo</h2>
+                            <h2 style={{ fontSize: 'var(--fs-h2)', marginBottom: '1.5rem' }}>Prečo web v Googli nerastie</h2>
                             <p className={styles.text} style={{ marginBottom: '1rem' }}>
-                                Google ročne robí tisíce úprav a niekoľko veľkých core aktualizácií. Pribudli AI Overviews, prísnejšie
-                                hodnotenie dôveryhodnosti a tvrdší postih voči nečítanému obsahu. Generický text prepísaný z konkurencie
-                                už nestačí — vyhľadávač aj AI hľadajú weby, ktoré dávajú jasné, faktické a originálne odpovede.
+                                Google aj AI hľadajú stránky, ktoré dávajú jasnú a overiteľnú odpoveď. Text prepísaný z konkurencie ju nedáva. Často však problém nie je v texte, ale v tom, že Google stránku nevidí celú alebo si nevie vybrať medzi niekoľkými podobnými.
                             </p>
                             <p className={styles.text}>
-                                Najčastejšie príčiny, prečo web nerastie:
+                                Najčastejšie nájdeme toto:
                             </p>
                             <ul style={{ marginTop: '1rem', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
                                 <li className={styles.featureItem}><span style={{ color: '#ef4444', fontWeight: 800 }}>✖</span> Pomalé LCP a CLS, vysoké INP (Core Web Vitals)</li>
@@ -102,27 +105,21 @@ export default function SeoPage() {
                     </div>
                 </section>
 
+                {/* Čím sa odlišujeme */}
+                <ServiceEdge edge={SEO_EDGE} />
+
+                {/* Audity, content plán, články a GEO */}
+                <ServiceDeliverables data={SEO_DELIVERABLES} />
+                <ServiceDeliverables data={SEO_GEO} />
+
                 {/* What SEO includes - 6 pillars */}
                 <section className={styles.section} style={{ background: '#fff', padding: '0' }}>
-                    <h2 style={{ textAlign: 'center', marginBottom: '1rem' }}>Čo v rámci SEO riešime</h2>
+                    <h2 style={{ textAlign: 'center', marginBottom: '1rem' }}>Čo ešte v rámci SEO riešime</h2>
                     <p className={styles.text} style={{ textAlign: 'center', maxWidth: '640px', margin: '0 auto 3rem' }}>
-                        Technické SEO, obsah a odkazy nie sú oddelené disciplíny. Staviame ich tak, aby každá stránka mala jasný dôvod
-                        existencie a dopyt, na ktorý odpovedá.
+                        Audit a obsah sú základ. Podľa typu webu k nim pridávame odkazy z iných webov, lokálne vyhľadávanie alebo
+                        úpravy pre veľké e-shopy.
                     </p>
-                    <div className={styles.cardGrid}>
-                        {/* Technical SEO */}
-                        <div className={styles.card}>
-                            <Gauge className={styles.cardIcon} style={{ color: '#059669' }} />
-                            <h3 style={{ fontSize: '1.3rem', fontWeight: 700, marginBottom: '0.5rem' }}>Technické SEO a audit</h3>
-                            <p className={styles.text} style={{ fontSize: '0.9rem', marginBottom: '1rem' }}>
-                                Bez čistého technického základu obsah nepomôže. Ideme do hĺbky kódu, nie len do online SEO skóre.
-                            </p>
-                            <ul style={{ fontSize: '0.9rem', color: '#475569', display: 'flex', flexDirection: 'column', gap: '0.4rem', listStyle: 'none', paddingLeft: 0, margin: 0 }}>
-                                <li>• Crawlability, indexácia, server-side rendering</li>
-                                <li>• Core Web Vitals (LCP, CLS, INP)</li>
-                                <li>• Štruktúrované dáta a hreflang pre viac trhov</li>
-                            </ul>
-                        </div>
+                    <div className={styles.cardGrid} style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(min(420px, 100%), 1fr))' }}>
                         {/* Keywords & intent */}
                         <div className={styles.card}>
                             <Search className={styles.cardIcon} style={{ color: '#2563eb' }} />
@@ -134,19 +131,6 @@ export default function SeoPage() {
                                 <li>• Informačný, navigačný, komerčný a transakčný zámer</li>
                                 <li>• Analýza medzery oproti konkurencii</li>
                                 <li>• Priradenie dopytov ku konkrétnym URL</li>
-                            </ul>
-                        </div>
-                        {/* Content */}
-                        <div className={styles.card}>
-                            <FileText className={styles.cardIcon} style={{ color: '#8b5cf6' }} />
-                            <h3 style={{ fontSize: '1.3rem', fontWeight: 700, marginBottom: '0.5rem' }}>Obsahová stratégia</h3>
-                            <p className={styles.text} style={{ fontSize: '0.9rem', marginBottom: '1rem' }}>
-                                Obsah s originálnymi údajmi, vlastnými skúsenosťami a konkrétnymi benchmarkmi — nie prepísaný z konkurencie.
-                            </p>
-                            <ul style={{ fontSize: '0.9rem', color: '#475569', display: 'flex', flexDirection: 'column', gap: '0.4rem', listStyle: 'none', paddingLeft: 0, margin: 0 }}>
-                                <li>• Obsahový kalendár a cluster stratégia</li>
-                                <li>• Pillar stránky a podporné články</li>
-                                <li>• Interné prelinkovanie a topická autorita</li>
                             </ul>
                         </div>
                         {/* Linkbuilding */}
@@ -191,6 +175,9 @@ export default function SeoPage() {
                     </div>
                 </section>
 
+                {/* Vysvetlenie služby: čo to je, ako funguje, cena, kedy sa neoplatí */}
+                <ServiceGuide sections={SEO_GUIDE} />
+
                 {/* What we do differently - 2x2 */}
                 <section className={styles.section}>
                     <h2 style={{ textAlign: 'center', marginBottom: '1rem' }}>Čo robíme inak</h2>
@@ -204,22 +191,6 @@ export default function SeoPage() {
                             <p className={styles.text} style={{ fontSize: '0.92rem' }}>
                                 Namiesto reportu o 500 kľúčových slovách sledujeme organickú tržbu, konverzie z organickej návštevnosti a podiel
                                 na celkovom výkone. Pozície sú len prostriedok, nie cieľ.
-                            </p>
-                        </div>
-                        <div className={styles.card}>
-                            <Target className={styles.cardIcon} style={{ color: '#2563eb' }} />
-                            <h3 style={{ fontSize: '1.2rem', fontWeight: 700, marginBottom: '0.5rem' }}>SEO neoddeľujeme od platených kanálov</h3>
-                            <p className={styles.text} style={{ fontSize: '0.92rem' }}>
-                                Spravujeme aj Google Ads a Meta Ads, takže poznatky z PPC prenášame do SEO. Ak kľúčové slovo konvertuje v reklame,
-                                má zmysel naň robiť aj SEO — a stabilná organická pozícia zasa šetrí rozpočet v platenom.
-                            </p>
-                        </div>
-                        <div className={styles.card}>
-                            <Bot className={styles.cardIcon} style={{ color: '#8b5cf6' }} />
-                            <h3 style={{ fontSize: '1.2rem', fontWeight: 700, marginBottom: '0.5rem' }}>Obsah pripravený na AI</h3>
-                            <p className={styles.text} style={{ fontSize: '0.92rem' }}>
-                                Google v AI Overviews skladá odpovede z webov, ktorým dôveruje. Optimalizujeme nielen pre klasické vyhľadávanie,
-                                ale aj pre generatívne výsledky — sémantickou štruktúrou, Schema.org a jasnými faktickými tvrdeniami.
                             </p>
                         </div>
                         <div className={styles.card}>
@@ -260,7 +231,7 @@ export default function SeoPage() {
                             </div>
                             <div style={{ background: 'white', padding: '1.5rem', borderRadius: '16px', border: '1px solid #d1fae5' }}>
                                 <div style={{ color: '#059669', fontWeight: 800, fontSize: '1.4rem', marginBottom: '0.5rem' }}>06. Priebežné ladenie</div>
-                                <p style={{ fontSize: '0.95rem', color: '#64748b' }}>SEO nie je jednorazová akcia. Reagujeme na core aktualizácie, konkurenciu a vývoj dopytov v čase.</p>
+                                <p style={{ fontSize: '0.95rem', color: '#64748b' }}>SEO nie je jednorazová akcia. Reagujeme na aktualizácie Googlu, na konkurenciu a na to, ako sa mení dopyt.</p>
                             </div>
                         </div>
                     </div>
@@ -337,8 +308,7 @@ export default function SeoPage() {
                         <details className={styles.faqItem}>
                             <summary className={styles.faqQuestion}>Čo ak mám na webe veľa starého obsahu?</summary>
                             <p className={styles.faqAnswer}>
-                                Starý, neaktuálny obsah môže aktívne škodiť — Helpful Content Update postihuje weby s veľkým podielom nízkohodnotných
-                                stránok. V audite vyhodnotíme každú stránku: čo aktualizovať, čo zlúčiť a čo odstrániť. Vyčistenie obsahu (content
+                                Starý, neaktuálny obsah môže aktívne škodiť — Google znevýhodňuje weby, na ktorých je veľa stránok bez úžitku pre čitateľa. V audite vyhodnotíme každú stránku: čo aktualizovať, čo zlúčiť a čo odstrániť. Vyčistenie obsahu (content
                                 pruning) býva jedným z najrýchlejších spôsobov, ako zlepšiť viditeľnosť.
                             </p>
                         </details>
@@ -371,7 +341,7 @@ export default function SeoPage() {
                     </Link>
                 </div>
             </div>
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "[{\"@context\": \"https://schema.org\", \"@type\": \"Service\", \"name\": \"SEO optimaliz\u00e1cia\", \"serviceType\": \"Search engine optimization\", \"description\": \"SEO, ktor\u00e9 sa meria v tr\u017eb\u00e1ch, nie v poz\u00edci\u00e1ch. Technick\u00fd audit, obsahov\u00e1 strat\u00e9gia, linkbuilding a lok\u00e1lne SEO pripraven\u00e9 aj na AI Overviews. Sk\u00fasenosti naprie\u010d 13 trhmi CEE od roku 2012.\", \"provider\": {\"@id\": \"https://starbomedia.sk/#organization\"}, \"areaServed\": \"SK\", \"url\": \"https://starbomedia.sk/seo\"}, {\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Domov\", \"item\": \"https://starbomedia.sk\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Slu\u017eby\", \"item\": \"https://starbomedia.sk/reklama-na-internete\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"SEO optimaliz\u00e1cia\"}]}, {\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Za ako dlho uvid\u00edm v\u00fdsledky zo SEO?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Pri na\u0161ich klientoch zvy\u010dajne hovor\u00edme o 4\u20136 mesiacoch do prv\u00fdch merate\u013en\u00fdch zlep\u0161en\u00ed v organickej n\u00e1v\u0161tevnosti. Z\u00e1vis\u00ed to od stavu webu, konkuren\u010dnosti segmentu a r\u00fdchlosti implement\u00e1cie. Technick\u00e9 opravy (index\u00e1cia, r\u00fdchlos\u0165) sa prejavia sk\u00f4r, obsahov\u00e1 a linkov\u00e1 strat\u00e9gia si vy\u017eaduje \u010das.\"}}, {\"@type\": \"Question\", \"name\": \"Garantujete prv\u00fa poz\u00edciu v Google?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Nie. Nikto, kto to garantuje, nehovor\u00ed pravdu \u2014 Google pou\u017e\u00edva stovky rankingov\u00fdch faktorov a algoritmus sa neust\u00e1le vyv\u00edja. Garantujeme transparentn\u00fd postup, merate\u013en\u00e9 v\u00fdsledky a pravideln\u00fd reporting na vyhodnotenie n\u00e1vratnosti.\"}}, {\"@type\": \"Question\", \"name\": \"Ako SEO ovplyvn\u00ed AI Overviews v Google?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"AI Overviews \u010derpaj\u00fa z webov, ktor\u00e9 Google pova\u017euje za d\u00f4veryhodn\u00e9 zdroje. Origin\u00e1lne, \u0161trukt\u00farovan\u00e9 a fakticky presn\u00e9 inform\u00e1cie zvy\u0161uj\u00fa \u0161ancu na zaradenie do AI odpovede \u2014 a t\u00fdm aj vidite\u013enos\u0165 bez tradi\u010dnej poz\u00edcie v top 10. Generick\u00fd obsah bez pridanej hodnoty generat\u00edvne v\u00fdsledky spravidla obch\u00e1dzaj\u00fa.\"}}, {\"@type\": \"Question\", \"name\": \"Oplat\u00ed sa robi\u0165 SEO, aj ke\u010f be\u017eia Google Ads?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u00c1no, ide\u00e1lne s\u00fa\u010dasne. Google Ads d\u00e1va okam\u017eit\u00fa n\u00e1v\u0161tevnos\u0165 a d\u00e1ta o konverzi\u00e1ch, SEO buduje dlhodob\u00fd organick\u00fd kan\u00e1l. Kombin\u00e1cia oboch zvy\u010dajne zni\u017euje celkov\u00fa cenu za z\u00edskanie z\u00e1kazn\u00edka, preto\u017ee sa navz\u00e1jom dop\u013a\u0148aj\u00fa a delia sa o d\u00e1ta.\"}}, {\"@type\": \"Question\", \"name\": \"\u010co ak m\u00e1m na webe ve\u013ea star\u00e9ho obsahu?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Star\u00fd, neaktu\u00e1lny obsah m\u00f4\u017ee akt\u00edvne \u0161kodi\u0165 \u2014 Helpful Content Update postihuje weby s ve\u013ek\u00fdm podielom n\u00edzkohodnotn\u00fdch str\u00e1nok. V audite vyhodnot\u00edme ka\u017ed\u00fa str\u00e1nku: \u010do aktualizova\u0165, \u010do zl\u00fa\u010di\u0165 a \u010do odstr\u00e1ni\u0165. Vy\u010distenie obsahu (content pruning) b\u00fdva jedn\u00fdm z najr\u00fdchlej\u0161\u00edch sp\u00f4sobov, ako zlep\u0161i\u0165 vidite\u013enos\u0165.\"}}, {\"@type\": \"Question\", \"name\": \"Rob\u00edte SEO aj pre zahrani\u010dn\u00e9 trhy?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u00c1no. M\u00e1me sk\u00fasenosti s medzin\u00e1rodn\u00fdm SEO vr\u00e1tane hreflang konfigur\u00e1cie, lokaliz\u00e1cie obsahu a technickej optimaliz\u00e1cie pre viacer\u00e9 jazykov\u00e9 mut\u00e1cie. P\u00f4sob\u00edme naprie\u010d 13 trhmi strednej a v\u00fdchodnej Eur\u00f3py \u2014 okrem SK a CZ napr\u00edklad aj HU, PL, RO, DE, AT, HR a SI.\"}}, {\"@type\": \"Question\", \"name\": \"Ko\u013eko stoj\u00ed SEO?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Cena je individu\u00e1lna a z\u00e1vis\u00ed od ve\u013ekosti webu, konkuren\u010dnosti segmentu a rozsahu pr\u00e1c. Jednorazov\u00fd audit pre men\u0161\u00ed web za\u010d\u00edna na stovk\u00e1ch eur; dlhodob\u00e1 mesa\u010dn\u00e1 spolupr\u00e1ca pokr\u00fdva technick\u00fa optimaliz\u00e1ciu, obsahov\u00fa produkciu aj linkbuilding. Re\u00e1lne trhov\u00e9 rozp\u00e4tia cien na Slovensku \u2013 spr\u00e1va, audit aj linkbuilding \u2013 sme zverejnili v \u010dl\u00e1nku Ko\u013eko stoj\u00ed SEO na Slovensku. Konkr\u00e9tnu ponuku s v\u00e4zbou na o\u010dak\u00e1van\u00fd biznisov\u00fd pr\u00ednos priprav\u00edme po \u00favodnej anal\u00fdze.\"}}]}]" }} />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "[{\"@context\": \"https://schema.org\", \"@type\": \"Service\", \"name\": \"SEO optimaliz\u00e1cia\", \"serviceType\": \"Search engine optimization\", \"description\": \"SEO, ktor\u00e9 sa meria v tr\u017eb\u00e1ch, nie v poz\u00edci\u00e1ch. Technick\u00fd audit, obsahov\u00e1 strat\u00e9gia, linkbuilding a lok\u00e1lne SEO pripraven\u00e9 aj na AI Overviews. Sk\u00fasenosti naprie\u010d 13 trhmi CEE od roku 2012.\", \"provider\": {\"@id\": \"https://starbomedia.sk/#organization\"}, \"areaServed\": \"SK\", \"url\": \"https://starbomedia.sk/seo\"}, {\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Domov\", \"item\": \"https://starbomedia.sk\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Slu\u017eby\", \"item\": \"https://starbomedia.sk/reklama-na-internete\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"SEO optimaliz\u00e1cia\"}]}, {\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Za ako dlho uvid\u00edm v\u00fdsledky zo SEO?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Pri na\u0161ich klientoch zvy\u010dajne hovor\u00edme o 4\u20136 mesiacoch do prv\u00fdch merate\u013en\u00fdch zlep\u0161en\u00ed v organickej n\u00e1v\u0161tevnosti. Z\u00e1vis\u00ed to od stavu webu, konkuren\u010dnosti segmentu a r\u00fdchlosti implement\u00e1cie. Technick\u00e9 opravy (index\u00e1cia, r\u00fdchlos\u0165) sa prejavia sk\u00f4r, obsahov\u00e1 a linkov\u00e1 strat\u00e9gia si vy\u017eaduje \u010das.\"}}, {\"@type\": \"Question\", \"name\": \"Garantujete prv\u00fa poz\u00edciu v Google?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Nie. Nikto, kto to garantuje, nehovor\u00ed pravdu \u2014 Google pou\u017e\u00edva stovky rankingov\u00fdch faktorov a algoritmus sa neust\u00e1le vyv\u00edja. Garantujeme transparentn\u00fd postup, merate\u013en\u00e9 v\u00fdsledky a pravideln\u00fd reporting na vyhodnotenie n\u00e1vratnosti.\"}}, {\"@type\": \"Question\", \"name\": \"Ako SEO ovplyvn\u00ed AI Overviews v Google?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"AI Overviews \u010derpaj\u00fa z webov, ktor\u00e9 Google pova\u017euje za d\u00f4veryhodn\u00e9 zdroje. Origin\u00e1lne, \u0161trukt\u00farovan\u00e9 a fakticky presn\u00e9 inform\u00e1cie zvy\u0161uj\u00fa \u0161ancu na zaradenie do AI odpovede \u2014 a t\u00fdm aj vidite\u013enos\u0165 bez tradi\u010dnej poz\u00edcie v top 10. Generick\u00fd obsah bez pridanej hodnoty generat\u00edvne v\u00fdsledky spravidla obch\u00e1dzaj\u00fa.\"}}, {\"@type\": \"Question\", \"name\": \"Oplat\u00ed sa robi\u0165 SEO, aj ke\u010f be\u017eia Google Ads?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u00c1no, ide\u00e1lne s\u00fa\u010dasne. Google Ads d\u00e1va okam\u017eit\u00fa n\u00e1v\u0161tevnos\u0165 a d\u00e1ta o konverzi\u00e1ch, SEO buduje dlhodob\u00fd organick\u00fd kan\u00e1l. Kombin\u00e1cia oboch zvy\u010dajne zni\u017euje celkov\u00fa cenu za z\u00edskanie z\u00e1kazn\u00edka, preto\u017ee sa navz\u00e1jom dop\u013a\u0148aj\u00fa a delia sa o d\u00e1ta.\"}}, {\"@type\": \"Question\", \"name\": \"\u010co ak m\u00e1m na webe ve\u013ea star\u00e9ho obsahu?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Star\u00fd, neaktu\u00e1lny obsah m\u00f4\u017ee akt\u00edvne \u0161kodi\u0165 \u2014 Google znev\u00fdhod\u0148uje weby, na ktor\u00fdch je ve\u013ea str\u00e1nok bez \u00fa\u017eitku pre \u010ditate\u013ea. V audite vyhodnot\u00edme ka\u017ed\u00fa str\u00e1nku: \u010do aktualizova\u0165, \u010do zl\u00fa\u010di\u0165 a \u010do odstr\u00e1ni\u0165. Vy\u010distenie obsahu (content pruning) b\u00fdva jedn\u00fdm z najr\u00fdchlej\u0161\u00edch sp\u00f4sobov, ako zlep\u0161i\u0165 vidite\u013enos\u0165.\"}}, {\"@type\": \"Question\", \"name\": \"Rob\u00edte SEO aj pre zahrani\u010dn\u00e9 trhy?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u00c1no. M\u00e1me sk\u00fasenosti s medzin\u00e1rodn\u00fdm SEO vr\u00e1tane hreflang konfigur\u00e1cie, lokaliz\u00e1cie obsahu a technickej optimaliz\u00e1cie pre viacer\u00e9 jazykov\u00e9 mut\u00e1cie. P\u00f4sob\u00edme naprie\u010d 13 trhmi strednej a v\u00fdchodnej Eur\u00f3py \u2014 okrem SK a CZ napr\u00edklad aj HU, PL, RO, DE, AT, HR a SI.\"}}, {\"@type\": \"Question\", \"name\": \"Ko\u013eko stoj\u00ed SEO?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Cena je individu\u00e1lna a z\u00e1vis\u00ed od ve\u013ekosti webu, konkuren\u010dnosti segmentu a rozsahu pr\u00e1c. Jednorazov\u00fd audit pre men\u0161\u00ed web za\u010d\u00edna na stovk\u00e1ch eur; dlhodob\u00e1 mesa\u010dn\u00e1 spolupr\u00e1ca pokr\u00fdva technick\u00fa optimaliz\u00e1ciu, obsahov\u00fa produkciu aj linkbuilding. Re\u00e1lne trhov\u00e9 rozp\u00e4tia cien na Slovensku \u2013 spr\u00e1va, audit aj linkbuilding \u2013 sme zverejnili v \u010dl\u00e1nku Ko\u013eko stoj\u00ed SEO na Slovensku. Konkr\u00e9tnu ponuku s v\u00e4zbou na o\u010dak\u00e1van\u00fd biznisov\u00fd pr\u00ednos priprav\u00edme po \u00favodnej anal\u00fdze.\"}}]}]" }} />
         </>
     );
 }

@@ -220,8 +220,8 @@ export default function ReklamaNaInternetePage() {
                             <Scale className={styles.cardIcon} style={{ color: '#c2410c' }} />
                             <h3 style={{ fontSize: '1.2rem', fontWeight: 700, marginBottom: '0.5rem' }}>Ekonomika pred cieľmi</h3>
                             <p className={styles.text} style={{ fontSize: '0.92rem' }}>
-                                Skôr než nastavíme ciele, analyzujeme vaše marže, fixné náklady a bod zvratu. Nepozeráme len na ROAS, ale
-                                na POAS — skutočný zisk z reklamy po odpočítaní marže a nákladov. Cieľom nie je nízka cena za klik, ale
+                                Skôr než nastavíme ciele, prejdeme s vami marže a bod zvratu. Ak nám sprístupníte nákupné ceny, sledujeme
+                                popri ROAS aj POAS, teda koľko hrubého zisku prinesie jedno euro v reklame. Cieľom nie je nízka cena za klik, ale
                                 zisk na konci mesiaca.
                             </p>
                         </div>
@@ -267,7 +267,7 @@ export default function ReklamaNaInternetePage() {
                             </div>
                             <div style={{ background: 'white', padding: '1.5rem', borderRadius: '16px', border: '1px solid #ede9fe' }}>
                                 <div style={{ color: '#8b5cf6', fontWeight: 800, fontSize: '1.4rem', marginBottom: '0.5rem' }}>05. Reporting a validácia</div>
-                                <p style={{ fontSize: '0.95rem', color: '#64748b' }}>Reportujeme tržby, maržu, náklady na akvizíciu a POAS. Každý mesiac validujeme dáta voči reálnym tržbám z e-shopu.</p>
+                                <p style={{ fontSize: '0.95rem', color: '#64748b' }}>Reportujeme tržby, náklady na akvizíciu a PNO, pri dostupných nákupných cenách aj POAS. Každý mesiac validujeme dáta voči reálnym tržbám z e-shopu.</p>
                             </div>
                         </div>
                     </div>

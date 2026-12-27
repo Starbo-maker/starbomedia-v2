@@ -6,6 +6,10 @@ import {
 } from 'lucide-react';
 import styles from '../service.module.css';
 import ServiceTrust from '../../components/ServiceTrust';
+import ServiceGuide from '../../components/ServiceGuide';
+import ServiceEdge from '../../components/ServiceEdge';
+import { GOOGLE_EDGE } from '../../data/guides/edges';
+import { GOOGLE_GUIDE } from '../../data/guides/google';
 
 export const metadata = {
     title: 'Google reklama — správa Google Ads kampaní na mieru | Starbomedia',
@@ -98,6 +102,9 @@ export default function GoogleAdsPage() {
                     </div>
                 </section>
 
+                {/* Čím sa odlišujeme */}
+                <ServiceEdge edge={GOOGLE_EDGE} />
+
                 {/* Campaign Types - 6 cards */}
                 <section className={styles.section} style={{ background: '#fff', padding: '0' }}>
                     <h2 style={{ textAlign: 'center', marginBottom: '1rem' }}>Typy Google Ads kampaní, ktoré spravujeme</h2>
@@ -123,7 +130,7 @@ export default function GoogleAdsPage() {
                             <Target className={styles.cardIcon} />
                             <h3 style={{ fontSize: '1.3rem', fontWeight: 700, marginBottom: '0.5rem' }}>Performance Max (PMax)</h3>
                             <p className={styles.text} style={{ fontSize: '0.9rem', marginBottom: '1rem' }}>
-                                Pre e-shopy dominantný formát roku 2026 — pokrýva Search, Shopping, Display, YouTube, Gmail aj Discover naraz.
+                                Jedna kampaň pokryje Search, Shopping, Display, YouTube, Gmail aj Discover. Pre e-shopy býva základom účtu.
                             </p>
                             <ul style={{ fontSize: '0.9rem', color: '#475569', display: 'flex', flexDirection: 'column', gap: '0.4rem', listStyle: 'none', paddingLeft: 0, margin: 0 }}>
                                 <li>• Kvalitný produktový feed a asset groups</li>
@@ -141,6 +148,7 @@ export default function GoogleAdsPage() {
                             <ul style={{ fontSize: '0.9rem', color: '#475569', display: 'flex', flexDirection: 'column', gap: '0.4rem', listStyle: 'none', paddingLeft: 0, margin: 0 }}>
                                 <li>• Optimalizácia feedu v Merchant Center</li>
                                 <li>• Názvy a kategorizácia produktov</li>
+                                <li>• Triedenie produktov vlastným skriptom</li>
                                 <li>• Kampane pre viacero krajín naraz</li>
                             </ul>
                         </div>
@@ -175,7 +183,7 @@ export default function GoogleAdsPage() {
                             <Youtube className={styles.cardIcon} />
                             <h3 style={{ fontSize: '1.3rem', fontWeight: 700, marginBottom: '0.5rem' }}>YouTube reklama (video)</h3>
                             <p className={styles.text} style={{ fontSize: '0.9rem', marginBottom: '1rem' }}>
-                                Najrýchlejšie rastúci formát v Google Ads. Platíte len za zhliadnutia, ktoré divák nepreskočí.
+                                Video na YouTube vrátane Shorts. Ukáže produkt v akcii ľuďom, ktorí vás ešte nepoznajú.
                             </p>
                             <ul style={{ fontSize: '0.9rem', color: '#475569', display: 'flex', flexDirection: 'column', gap: '0.4rem', listStyle: 'none', paddingLeft: 0, margin: 0 }}>
                                 <li>• Video kampane v celom ekosystéme Google</li>
@@ -185,6 +193,9 @@ export default function GoogleAdsPage() {
                         </div>
                     </div>
                 </section>
+
+                {/* Vysvetlenie služby: čo to je, ako funguje, cena, kedy sa neoplatí */}
+                <ServiceGuide sections={GOOGLE_GUIDE} />
 
                 {/* What we do differently - E-E-A-T */}
                 <section className={styles.section}>
@@ -205,8 +216,8 @@ export default function GoogleAdsPage() {
                             <Scale className={styles.cardIcon} style={{ color: '#059669' }} />
                             <h3 style={{ fontSize: '1.2rem', fontWeight: 700, marginBottom: '0.5rem' }}>Ekonomika pred cieľmi</h3>
                             <p className={styles.text} style={{ fontSize: '0.92rem' }}>
-                                Skôr než nastavíme ciele, analyzujeme vaše marže, fixné náklady a bod zvratu. Nepozeráme len na ROAS, ale na
-                                POAS — skutočný zisk z reklamy po odpočítaní marže a nákladov.
+                                Skôr než nastavíme ciele, prejdeme s vami marže a bod zvratu. Ak nám sprístupníte nákupné ceny, sledujeme
+                                popri ROAS aj POAS, teda koľko hrubého zisku prinesie jedno euro v reklame.
                             </p>
                         </div>
                         <div className={styles.card}>
@@ -239,7 +250,7 @@ export default function GoogleAdsPage() {
                             </div>
                             <div style={{ background: 'white', padding: '1.5rem', borderRadius: '16px', border: '1px solid #dbeafe' }}>
                                 <div style={{ color: '#2563eb', fontWeight: 800, fontSize: '1.5rem', marginBottom: '0.5rem' }}>02. Nastavenie</div>
-                                <p style={{ fontSize: '0.95rem', color: '#64748b' }}>Nastavenie merania konverzií, prepojenie s GA4 a štruktúra kampaní podľa maržovosti produktov.</p>
+                                <p style={{ fontSize: '0.95rem', color: '#64748b' }}>Nastavenie merania konverzií, prepojenie s GA4 a štruktúra kampaní podľa sortimentu a cieľov.</p>
                             </div>
                             <div style={{ background: 'white', padding: '1.5rem', borderRadius: '16px', border: '1px solid #dbeafe' }}>
                                 <div style={{ color: '#2563eb', fontWeight: 800, fontSize: '1.5rem', marginBottom: '0.5rem' }}>03. Škálovanie</div>
@@ -287,8 +298,7 @@ export default function GoogleAdsPage() {
                         <details className={styles.faqItem}>
                             <summary className={styles.faqQuestion}>Koľko stojí Google reklama?</summary>
                             <p className={styles.faqAnswer}>
-                                Cena má dve časti: mediálny rozpočet, ktorý ide priamo Googlu, a odmena za správu kampaní. Menšie e-shopy
-                                zvyčajne začínajú na 300–500 € mesačne, väčšie projekty sa pohybujú v tisícoch. Reálne čísla z 23 miliónov €
+                                Cena má dve časti: mediálny rozpočet, ktorý ide priamo Googlu, a odmena za správu kampaní. Zmysluplné minimum je približne 300 – 600 € mesačne, menší e-shop zvyčajne začína na 600 – 1 500 €, väčšie projekty sa pohybujú v tisícoch. Reálne čísla z 23 miliónov €
                                 preinvestovaných v našich účtoch – CPC, sezónnosť aj cenník správy – nájdete v článku{' '}
                                 <Link href="/kolko-stoji-google-ads-reklama-na-slovensku-2026">Koľko stojí Google Ads reklama na Slovensku</Link>.
                                 Presný odhad dostanete po vstupnom audite účtu.
@@ -333,7 +343,7 @@ export default function GoogleAdsPage() {
                     </Link>
                 </div>
             </div>
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "[{\"@context\": \"https://schema.org\", \"@type\": \"Service\", \"name\": \"Google reklama \u2014 spr\u00e1va Google Ads kampan\u00ed\", \"serviceType\": \"Google Ads management\", \"description\": \"Google Ads spravujeme od roku 2012, ro\u010dne cez ne preinvestujeme viac ne\u017e 10 mil. \u20ac naprie\u010d 13 trhmi CEE. Search, PMax, Shopping a remarketing s d\u00f4razom na re\u00e1lne tr\u017eby. Certifikovan\u00fd Google Partner.\", \"provider\": {\"@id\": \"https://starbomedia.sk/#organization\"}, \"areaServed\": \"SK\", \"url\": \"https://starbomedia.sk/google-reklama\"}, {\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Domov\", \"item\": \"https://starbomedia.sk\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Slu\u017eby\", \"item\": \"https://starbomedia.sk/reklama-na-internete\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Google reklama\"}]}, {\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Ko\u013eko stoj\u00ed Google reklama?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Cena m\u00e1 dve \u010dasti: medi\u00e1lny rozpo\u010det, ktor\u00fd ide priamo Googlu, a odmena za spr\u00e1vu kampan\u00ed. Men\u0161ie e-shopy zvy\u010dajne za\u010d\u00ednaj\u00fa na 300\u2013500 \u20ac mesa\u010dne, v\u00e4\u010d\u0161ie projekty sa pohybuj\u00fa v tis\u00edcoch. Re\u00e1lne \u010d\u00edsla z 23 mili\u00f3nov \u20ac preinvestovan\u00fdch v na\u0161ich \u00fa\u010dtoch n\u00e1jdete v \u010dl\u00e1nku Ko\u013eko stoj\u00ed Google Ads reklama na Slovensku. Presn\u00fd odhad dostanete po vstupnom audite \u00fa\u010dtu.\"}}, {\"@type\": \"Question\", \"name\": \"Ako dlho trv\u00e1, k\u00fdm za\u010dne prin\u00e1\u0161a\u0165 v\u00fdsledky?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Prv\u00e9 prekliky pr\u00eddu okam\u017eite. Re\u00e1lna optimaliz\u00e1cia trv\u00e1 2\u20134 t\u00fd\u017edne, k\u00fdm Smart Bidding nazbiera d\u00e1ta; pri dlh\u0161om rozhodovacom cykle (B2B, pr\u00e9miov\u00e9 produkty) to m\u00f4\u017ee by\u0165 4\u20138 t\u00fd\u017ed\u0148ov.\"}}, {\"@type\": \"Question\", \"name\": \"Ak\u00fd je rozdiel medzi Google Ads a SEO?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Google Ads prin\u00e1\u0161a vidite\u013enos\u0165 okam\u017eite (platen\u00e1 poz\u00edcia), SEO je dlhodob\u00e1 invest\u00edcia do organick\u00e9ho rastu. Najlep\u0161ie v\u00fdsledky zvy\u010dajne prin\u00e1\u0161a ich kombin\u00e1cia.\"}}, {\"@type\": \"Question\", \"name\": \"Spravujete kampane aj pre zahrani\u010dn\u00e9 trhy?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u00c1no. Inzerujeme naprie\u010d regi\u00f3nom CEE \u2014 SK, CZ, HU, PL, RO, DE, AT, HR, SI, IT, FR, BE aj BG \u2014 vr\u00e1tane lokaliz\u00e1cie feedu a znalosti miestnych trhov.\"}}, {\"@type\": \"Question\", \"name\": \"Potrebujem nastaven\u00fd tracking?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u00c1no, je to z\u00e1klad. Sk\u00f4r ne\u017e spust\u00edme kampane, chceme meranie, ktor\u00e9 zachyt\u00ed aspo\u0148 90 % re\u00e1lnych tr\u017eieb. Bez toho by sme optimalizovali naslepo.\"}}]}]" }} />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "[{\"@context\": \"https://schema.org\", \"@type\": \"Service\", \"name\": \"Google reklama — správa Google Ads kampaní\", \"serviceType\": \"Google Ads management\", \"description\": \"Google Ads spravujeme od roku 2012, ročne cez ne preinvestujeme viac než 10 mil. € naprieč 13 trhmi CEE. Search, PMax, Shopping a remarketing s dôrazom na reálne tržby. Certifikovaný Google Partner.\", \"provider\": {\"@id\": \"https://starbomedia.sk/#organization\"}, \"areaServed\": \"SK\", \"url\": \"https://starbomedia.sk/google-reklama\"}, {\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Domov\", \"item\": \"https://starbomedia.sk\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Služby\", \"item\": \"https://starbomedia.sk/reklama-na-internete\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Google reklama\"}]}, {\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Koľko stojí Google reklama?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Cena má dve časti: mediálny rozpočet, ktorý ide priamo Googlu, a odmena za správu kampaní. Zmysluplné minimum je približne 300 – 600 € mesačne, menší e-shop zvyčajne začína na 600 – 1 500 €, väčšie projekty sa pohybujú v tisícoch. Reálne čísla z 23 miliónov € preinvestovaných v našich účtoch nájdete v článku Koľko stojí Google Ads reklama na Slovensku. Presný odhad dostanete po vstupnom audite účtu.\"}}, {\"@type\": \"Question\", \"name\": \"Ako dlho trvá, kým začne prinášať výsledky?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Prvé prekliky prídu okamžite. Reálna optimalizácia trvá 2–4 týždne, kým Smart Bidding nazbiera dáta; pri dlhšom rozhodovacom cykle (B2B, prémiové produkty) to môže byť 4–8 týždňov.\"}}, {\"@type\": \"Question\", \"name\": \"Aký je rozdiel medzi Google Ads a SEO?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Google Ads prináša viditeľnosť okamžite (platená pozícia), SEO je dlhodobá investícia do organického rastu. Najlepšie výsledky zvyčajne prináša ich kombinácia.\"}}, {\"@type\": \"Question\", \"name\": \"Spravujete kampane aj pre zahraničné trhy?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Áno. Inzerujeme naprieč regiónom CEE — SK, CZ, HU, PL, RO, DE, AT, HR, SI, IT, FR, BE aj BG — vrátane lokalizácie feedu a znalosti miestnych trhov.\"}}, {\"@type\": \"Question\", \"name\": \"Potrebujem nastavený tracking?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Áno, je to základ. Skôr než spustíme kampane, chceme meranie, ktoré zachytí aspoň 90 % reálnych tržieb. Bez toho by sme optimalizovali naslepo.\"}}]}]" }} />
         </>
     );
 }

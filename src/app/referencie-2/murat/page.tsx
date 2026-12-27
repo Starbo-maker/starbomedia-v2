@@ -20,7 +20,7 @@ const vysledky = [
 ];
 
 const kroky = [
-    { t: 'Reklama podľa marže', d: 'Kampane v Google Ads sme rozdelili podľa toho, na čom e-shop zarába, nie podľa obratu. Tovar bez predaja dostal samostatné kampane.' },
+    { t: 'Reklama podľa výkonu produktov', d: 'Upravili sme produktový feed. Náš vlastný skript vyhodnocuje, ako sa jednotlivým produktom v reklame darí, a podľa toho s nimi v kampaniach pracujeme.' },
     { t: 'Meranie, ktorému sa dá veriť', d: 'Meranie beží aj cez server a dáta sme vyčistili. Google Analytics dnes zachytí 96 % reálnych tržieb.' },
     { t: 'Web, ktorý Google prečíta celý', d: 'Časť obsahu vyhľadávače predtým nevideli. Dnes čítajú celé stránky. Upravili sme aj vyše 200 kategórií.' },
     { t: 'Odpovede na otázky zákazníkov', d: 'Vybraným kategóriám sme doplnili odpovede na to, čo ľudia pred nákupom naozaj riešia: aký prierez, aký istič, koľko metrov.' },

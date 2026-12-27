@@ -1,0 +1,17 @@
+.wrap { padding: 2.5rem 0; }
+.wrap h2 { font-size: var(--fs-h2); margin-bottom: 1rem; }
+.intro { color: #475569; font-size: 1.1rem; line-height: 1.7; max-width: 60ch; margin-bottom: 2.25rem; }
+.note { background: #f6f1fa; color: #334155; line-height: 1.65; max-width: 68ch; padding: 1rem 1.25rem; border-radius: 12px; margin: -0.75rem 0 2.25rem; }
+.points { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 1.75rem 3rem; margin-bottom: 2.5rem; }
+.points > div { border-top: 2px solid #5b2c7f; padding-top: 1rem; }
+.points h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
+.points p { color: #475569; line-height: 1.65; }
+.wrap a { color: #7c3aed; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+.example { background: #1f3d4d; color: #e2e8f0; border-radius: 20px; padding: clamp(1.5rem, 4vw, 2.5rem); }
+.example .label { font-weight: 700; color: #f4a55f; margin-bottom: 1.25rem; }
+.numbers { display: flex; flex-wrap: wrap; gap: 1.25rem 3rem; margin-bottom: 1.25rem; }
+.numbers strong { display: block; font-size: clamp(1.9rem, 4vw, 2.6rem); font-weight: 800; color: #fff; line-height: 1.1; }
+.numbers span { font-size: 0.95rem; color: #cbd5e1; }
+.example .text { color: #e2e8f0; line-height: 1.7; max-width: 68ch; }
+.example a { color: #fff; }

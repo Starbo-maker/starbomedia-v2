@@ -14,7 +14,7 @@ export const metadata = {
 const oblasti = [
     { icon: Gauge, t: 'Meranie konverzií', d: 'Zachytáva účet reálne tržby? Enhanced Conversions, server-side tagging, Consent Mode v2, duplicity konverzií.' },
     { icon: Euro, t: 'Premrhaný spend', d: 'Vyhľadávacie výrazy bez šance konvertovať, chýbajúce negatíva, plytvanie v broad match, prekryvy kampaní.' },
-    { icon: Layers, t: 'Štruktúra účtu', d: 'Oddelenie brand vs. non-brand, logika kampaní podľa marže, rozpočty tam, kde zarábajú.' },
+    { icon: Layers, t: 'Štruktúra účtu', d: 'Oddelenie brand vs. non-brand, triedenie produktov podľa výkonu, rozpočty tam, kde zarábajú.' },
     { icon: KeyRound, t: 'Kľúčové slová', d: 'Typy zhody, pokrytie dopytu, kanibalizácia, dlhý chvost.' },
     { icon: Star, t: 'Quality Score', d: 'Relevancia reklám, očakávané CTR, skúsenosť so vstupnou stránkou — a čo z toho reálne predražuje kliky.' },
     { icon: ImageIcon, t: 'Reklamy a assety', d: 'Sila RSA, rozšírenia, testovanie textov, kreatíva v PMax asset groups.' },

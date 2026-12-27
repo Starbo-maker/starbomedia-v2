@@ -148,7 +148,7 @@ export default function CennikPage() {
                     <div className={styles.grid} style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.5rem' }}>
                         {[
                             { icon: <Gauge size={22} color="#8b5cf6" />, t: 'Meranie, ktorému sa dá veriť', d: 'Server-side tagging a Enhanced Conversions — cielime na zachytenie 90 %+ reálnych tržieb, mesačne validované voči e-shopu.' },
-                            { icon: <TrendingUp size={22} color="#8b5cf6" />, t: 'Optimalizácia na zisk', d: 'PNO/POAS po produktových kategóriách, nie vanity metriky. Ekonomika kampaní od marže, nie od preklikov.' },
+                            { icon: <TrendingUp size={22} color="#8b5cf6" />, t: 'Výsledok, nie prekliky', d: 'Kampane riadime podľa tržieb a PNO. Ak nám sprístupníte nákupné ceny, vieme ich riadiť aj na zisk (POAS).' },
                             { icon: <Search size={22} color="#8b5cf6" />, t: 'Priebežná práca na účte', d: 'Vylučujúce slová, testovanie reklám, správa feedov, sezónne plánovanie rozpočtov (november je o tretinu drahší než priemer roka).' },
                             { icon: <Share2 size={22} color="#8b5cf6" />, t: 'Pohľad naprieč kanálmi', d: 'Google, Meta a organika sa vyhodnocujú spolu — atribúciu riešime celkovo, nie izolovane.' },
                             { icon: <ShoppingBag size={22} color="#8b5cf6" />, t: 'Skúsenosť z 13 trhov CEE', d: 'Ročne preinvestujeme 10 M€+ naprieč SK, CZ, HU, PL, RO a ďalšími trhmi — vrátane lokalizácie feedov a porovnávačov.' },
